@@ -1,3 +1,7 @@
+import { faqsDec02A } from './faqs-dec02-a.mjs';
+import { faqsDec02B } from './faqs-dec02-b.mjs';
+import { faqsDec02C } from './faqs-dec02-c.mjs';
+
 // slug → 자주 묻는 질문. 검색에서 실제로 붙는 질의를 다루고,
 // 본문에서 못 다룬 실질 정보를 담는다. FAQPage 구조화 데이터로도 쓰인다.
 
@@ -1070,3 +1074,5 @@ export const faqs = {
     { q: '버츄오 팝+ 보증과 교환 기준은 무엇인가요?', a: '무상 보증 1년이며 구매 후 30일 이내 정품 등록하면 1년이 추가됩니다. 구매 후 10일 이내 초기 불량은 교환 또는 환불, 30일 이내는 교환입니다(공식 제품 페이지, 2026년 11월 15일 확인).' },
   ],
 };
+
+Object.assign(faqs, faqsDec02A, faqsDec02B, faqsDec02C);
