@@ -293,7 +293,7 @@ ${items}
 
 /** 제휴 링크에 rel="sponsored nofollow" 표시 (Google 스팸 정책·쿠팡 파트너스 요건) */
 function markSponsored(html) {
-  return html.replace(/<a ([^>]*href="https?:\/\/(?:link\.coupang\.com|lpweb\.kr)[^"]*"[^>]*)>/g, (m, attrs) =>
+  return html.replace(/<a ([^>]*href="https?:\/\/(?:link\.coupang\.com|lpweb\.kr|naver\.me)[^"]*"[^>]*)>/g, (m, attrs) =>
     /rel=/.test(attrs)
       ? m.replace(/rel="([^"]*)"/, (_, r) => `rel="${/sponsored/.test(r) ? r : `sponsored nofollow ${r}`}"`)
       : `<a ${attrs} rel="sponsored nofollow noopener">`
@@ -302,8 +302,10 @@ function markSponsored(html) {
 
 /** 제휴 링크가 들어 있는 글 상단 고지 */
 function affiliateTop(body) {
-  if (!/link\.coupang\.com/.test(body)) return '';
-  return `<div class="notice" role="note"><strong>제휴 고지</strong> — 이 글에는 쿠팡 파트너스 제휴 링크가 포함되어 있으며, 링크를 통해 구매하시면 사이트가 일정액의 수수료를 받을 수 있습니다. 수수료는 구매 가격에 영향을 주지 않으며 글의 결론에도 영향을 주지 않습니다. <a href="/guide/disclosure/">자세히 보기</a></div>`;
+  const hasCoupang = /link\.coupang\.com/.test(body), hasNaver = /href="https?:\/\/naver\.me\//.test(body);
+  if (!hasCoupang && !hasNaver) return '';
+  const prog = hasCoupang && hasNaver ? '쿠팡 파트너스와 네이버 쇼핑 커넥트' : hasNaver ? '네이버 쇼핑 커넥트' : '쿠팡 파트너스';
+  return `<div class="notice" role="note"><strong>제휴 고지</strong> — 이 글에는 ${prog} 제휴 링크가 포함되어 있으며, 링크를 통해 구매하시면 사이트가 일정액의 수수료를 받을 수 있습니다. 수수료는 구매 가격에 영향을 주지 않으며 글의 결론에도 영향을 주지 않습니다. <a href="/guide/disclosure/">자세히 보기</a></div>`;
 }
 
 /** 글 상세 페이지 */

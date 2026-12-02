@@ -728,6 +728,13 @@ export const washerPosts = [
   <li><a href="/guide/air-styler-guide/">스타일러 선택 가이드</a>에서 용량과 설치 공간을 먼저 정했는지</li>
 </ul>
 
+<div class="box tip">
+  <div class="bt">제휴 링크 안내</div>
+  <p style="margin:0">아래 링크는 네이버 쇼핑 커넥트 활동의 일환으로, 구매가 이뤄지면 일정액의 수수료를 받을 수 있는 링크입니다. 구매자가 내는 가격은 달라지지 않습니다.</p>
+</div>
+<p>전기요금 계산법을 봤다면, 구매를 고민하는 제품의 소비전력 표기를 같은 식에 넣어 보면 됩니다. 예로 5벌 용량의 LG 오브제컬렉션 스타일러(SC5MBR42S, 2026년 12월 2일 확인 시점 표시가 1,548,000원)의 상세 사양을 확인할 수 있습니다. 가격은 수시로 바뀝니다.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://naver.me/5l2vckVz" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="네이버 쇼핑에서 LG 스타일러 5벌 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 <h2>결론</h2>
 <p>시험한 제품 기준으로 한 번 돌릴 때 전기요금은 60원 안팎입니다. 월 몇 천 원을 걱정하기보다 사용하는 코스의 전력량과 우리 집 누진 구간을 확인하는 쪽이 정확합니다.</p>
 <div class="box tip">

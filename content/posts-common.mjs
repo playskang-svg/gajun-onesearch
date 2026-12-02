@@ -613,6 +613,13 @@ export const commonPosts = [
 <h2>전기요금은 모드별로 나눠서 계산합니다</h2>
 <p>겸용기의 전기요금은 "하루 몇 시간 켜느냐"가 아니라 "제습으로 몇 시간, 청정으로 몇 시간 켜느냐"로 계산해야 실제에 가깝습니다. 계산식은 모드별 소비전력(kW) × 그 모드로 쓴 시간(h) = 사용 전력량(kWh)이고, 여기에 kWh당 단가를 곱합니다. 단가는 주택용 저압/고압, 계절, 그리고 그 달 누적 사용량에 따른 누진 구간에 따라 달라지므로 고정값을 쓸 수 없습니다. 본인 집의 평균 단가는 최근 고지서의 청구금액을 사용량으로 나눠 구하는 것이 가장 정확합니다. 자세한 순서는 <a href="/guide/electricity-cost/">가전 전기요금 계산법</a>에 있습니다.</p>
 
+<div class="box tip">
+  <div class="bt">제휴 링크 안내</div>
+  <p style="margin:0">아래 링크는 네이버 쇼핑 커넥트 활동의 일환으로, 구매가 이뤄지면 일정액의 수수료를 받을 수 있는 링크입니다. 구매자가 내는 가격은 달라지지 않습니다.</p>
+</div>
+<p>제습기를 따로 사는 쪽이라면, 위 사양표에서 확인할 숫자를 그대로 대조할 후보가 필요합니다. 예로 1등급 16L 연속배수형 제습기(캐리어, 2026년 12월 2일 확인 시점 표시가 258,900원)의 사양과 구성을 같은 표로 비교해 보세요. 가격과 쿠폰은 수시로 바뀝니다.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://naver.me/Fhuz3Buh" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="네이버 쇼핑에서 캐리어 16L 1등급 제습기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 <h2>정리</h2>
 <p>겸용은 <strong>공간을 사는 선택</strong>이고, 분리는 <strong>가동 시기와 자리를 사는 선택</strong>입니다. 집이 한 칸이면 겸용이 합리적이고, 방마다 필요가 다르면 한 대를 늘리는 쪽이 결국 덜 아쉽습니다. 어느 쪽이든 구매 전에 청정 단독 모드 유무, 모드별 소비전력, 연속배수 가능 여부 이 세 가지는 사양표에서 직접 확인하세요.</p>
 `,
@@ -743,6 +750,13 @@ export const commonPosts = [
 <p>내부 오일을 전기로 가열하면 <strong>라디에이터 핀 전체가 서서히 뜨거워지며</strong> 복사열과 대류열을 동시에 냅니다.</p>
 <p><strong>장점:</strong> 소음이 없고, 전원을 꺼도 잔열이 30분~1시간 유지됩니다. 공기를 직접 가열하지 않아 건조함이 적습니다.<br>
 <strong>단점:</strong> 예열에 15~30분 걸려 <strong>급하게 따뜻해져야 할 때는 부적합</strong>합니다. 무게가 7~15kg으로 이동이 불편합니다.</p>
+
+<div class="box tip">
+  <div class="bt">제휴 링크 안내</div>
+  <p style="margin:0">아래 링크는 네이버 쇼핑 커넥트 활동의 일환으로, 구매가 이뤄지면 일정액의 수수료를 받을 수 있는 링크입니다. 구매자가 내는 가격은 달라지지 않습니다.</p>
+</div>
+<p>오일 라디에이터를 후보로 두었다면 핀 수, 소비전력(W), 타이머 유무를 위 비교 기준으로 확인하세요. 예로 24시간 타이머가 있는 7핀 모델(신일, 2026년 12월 2일 확인 시점 표시가 68,000원)의 상세 사양을 확인할 수 있습니다. 가격은 수시로 바뀝니다.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://naver.me/x4lSN16s" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="네이버 쇼핑에서 신일 7핀 오일 라디에이터 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 
 <h2>공간별 추천 정리</h2>
 <div class="tscroll">
