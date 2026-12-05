@@ -770,6 +770,9 @@ export const commonPosts = [
 </table>
 </div>
 
+<p>전기히터는 방식마다 전기요금과 안전 기준이 달라서, 고르기 전에 계산법부터 보고 싶다면 아래 글이 도움이 됩니다.</p>
+<p style="text-align:center;margin:14px 0"><a href="https://blog.naver.com/topclassbiz/224485275340" target="_blank" rel="noopener nofollow">전기히터 추천, 세라믹·카본·오일 뭐가 맞을까? 전기요금 계산법과 안전 기준 (네이버 블로그)</a></p>
+
 <h2>안전하게 사용하는 5가지 원칙</h2>
 <ol>
   <li><strong>30cm 이내 가연물 금지</strong> — 커튼, 이불, 종이, 빨래를 멀리 둡니다.</li>

@@ -468,6 +468,9 @@ export const heatingPosts = [
 <p>삼성전자서비스는 무상 보증기간 안이라도 제품 고장이 아닌 경우(사용법 설명 등) 서비스를 요청하면 별도 요금이 부과될 수 있다고 적어 두었습니다. 방문 전에 위 순서를 먼저 해 보면 불필요한 비용을 줄일 수 있습니다. 수리 비용 기준이나 동파 시 보증 처리 여부는 이번에 확인하지 못했으므로, 고객센터에 접수할 때 직접 물어보세요.</p>
 <p>얼지 않더라도 겨울에는 세탁물 냄새가 나기 쉽습니다. 냄새 원인은 <a href="/guide/washer-smell-remove/">세탁기 냄새 제거 글</a>에서, 고무패킹 관리는 <a href="/guide/washer-gasket-clean/">고무패킹 청소 글</a>에서 이어서 볼 수 있고, 겨울 빨래를 어디서 말릴지는 <a href="/guide/winter-laundry-dryer-vs-indoor-drying/">겨울 빨래 건조 글</a>이 도움이 됩니다.</p>
 
+<p>영하 5℃, 10℃, 15℃ 단계별로 미리 해 둘 일을 나눠 정리한 글도 함께 보시면 준비하기 수월합니다.</p>
+<p style="text-align:center;margin:14px 0"><a href="https://blog.naver.com/topclassbiz/224446363064" target="_blank" rel="noopener nofollow">수도계량기 동파 방지, 영하 5·10·15℃ 단계별 할 일과 얼었을 때 대처법 (네이버 블로그)</a></p>
+
 <h2>결론</h2>
 <div class="box tip">
   <div class="bt">✅ 한 줄 정리</div>
