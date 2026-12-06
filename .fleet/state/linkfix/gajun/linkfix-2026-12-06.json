@@ -3,16 +3,16 @@
   "label": "가전비교연구소",
   "domain": "gajun.kr",
   "repo": "playskang-svg/gajun-onesearch",
-  "scannedAt": "2026-11-21T04:09:34.045Z",
-  "pagesCrawled": 99,
-  "sitemapUrls": 98,
-  "externalChecked": 108,
+  "scannedAt": "2026-12-06T04:18:12.715Z",
+  "pagesCrawled": 107,
+  "sitemapUrls": 106,
+  "externalChecked": 142,
   "summary": {
     "high": 1,
-    "medium": 21,
-    "low": 2
+    "medium": 22,
+    "low": 9
   },
-  "occurrences": 24,
+  "occurrences": 32,
   "findings": [
     {
       "severity": "high",
@@ -70,6 +70,36 @@
     {
       "severity": "medium",
       "kind": "dead-external-link",
+      "page": "https://gajun.kr/guide/bathroom-heater-electricity-cost",
+      "href": "https://www.law.go.kr/flDownload.do?flSeq=160132559",
+      "status": 404,
+      "refs": 1,
+      "text": "law.go.kr",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://gajun.kr/guide/vacuum-cleaner-power-consumption",
+      "href": "https://eep.energy.or.kr/certification/certi_view_115.aspx?no=265260002",
+      "status": 404,
+      "refs": 1,
+      "text": "효율등급 제품검색: 전기진공청소기 상세(롯데하이마트 CC-2D10B16)",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://gajun.kr/guide/humidifier-dehumidifier-combo",
+      "href": "https://www.kmecnews.co.kr/news/articleView.html?idxno=42138",
+      "status": 404,
+      "refs": 1,
+      "text": "kmecnews.co.kr",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
       "page": "https://gajun.kr/guide/mini-dehumidifier-guide",
       "href": "https://eep.energy.or.kr/certification/certi_list_145.aspx",
       "status": 404,
@@ -92,6 +122,16 @@
       "kind": "dead-external-link",
       "page": "https://gajun.kr/guide/heating-mat-compare",
       "href": "https://eep.energy.or.kr/more/knowhow7.aspx",
+      "status": 404,
+      "refs": 2,
+      "text": "eep.energy.or.kr",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://gajun.kr/guide/baby-washer-guide",
+      "href": "https://eep.energy.or.kr/certification/certi_list_298.aspx",
       "status": 404,
       "refs": 2,
       "text": "eep.energy.or.kr",
@@ -141,20 +181,20 @@
       "severity": "medium",
       "kind": "dead-external-link",
       "page": "https://gajun.kr/guide/dehumidifier-air-purifier-combo",
-      "href": "https://eep.energy.or.kr",
+      "href": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000236196&chrClsCd=010201",
       "status": 404,
-      "refs": 2,
-      "text": "한국에너지공단 효율관리제도",
+      "refs": 4,
+      "text": "www.law.go.kr",
       "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
       "severity": "medium",
       "kind": "dead-external-link",
-      "page": "https://gajun.kr/guide/dehumidifier-air-purifier-combo",
-      "href": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000236196&chrClsCd=010201",
+      "page": "https://gajun.kr/guide/dishwasher-capacity-guide",
+      "href": "https://eep.energy.or.kr/certification/certi_list_292.aspx",
       "status": 404,
-      "refs": 4,
-      "text": "www.law.go.kr",
+      "refs": 1,
+      "text": "eep.energy.or.kr",
       "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
@@ -171,40 +211,10 @@
       "severity": "medium",
       "kind": "dead-external-link",
       "page": "https://gajun.kr/guide/energy-grade1-aircon",
-      "href": "https://eep.energy.or.kr/more/compare_efficiency.aspx",
-      "status": 404,
-      "refs": 4,
-      "text": "eep.energy.or.kr",
-      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
-    },
-    {
-      "severity": "medium",
-      "kind": "dead-external-link",
-      "page": "https://gajun.kr/guide/energy-grade1-aircon",
       "href": "https://eep.energy.or.kr/certification/certi_list_260.aspx",
       "status": 404,
       "refs": 2,
       "text": "eep.energy.or.kr",
-      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
-    },
-    {
-      "severity": "medium",
-      "kind": "dead-external-link",
-      "page": "https://gajun.kr/guide/mini-fridge-guide",
-      "href": "https://eep.energy.or.kr/certification/certi_list_252.aspx",
-      "status": 404,
-      "refs": 1,
-      "text": "eep.energy.or.kr",
-      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
-    },
-    {
-      "severity": "medium",
-      "kind": "dead-external-link",
-      "page": "https://gajun.kr/guide/tv-as-monitor-guide",
-      "href": "https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000185801&chrClsCd=010201",
-      "status": 404,
-      "refs": 1,
-      "text": "www.law.go.kr",
       "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
@@ -230,11 +240,74 @@
     {
       "severity": "low",
       "kind": "external-unreachable",
-      "page": "https://gajun.kr/guide/water-purifier-rental-vs-buy",
-      "href": "https://easylaw.go.kr/CSP/CnpClsMain.laf?csmSeq=1455&ccfNo=1&cciNo=2&cnpClsNo=1",
-      "status": 503,
+      "page": "https://gajun.kr/guide/obang-heater-electricity-cost",
+      "href": "https://online.kepco.co.kr/PRM005D00",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://gajun.kr/guide/air-purifier-electricity-cost",
+      "href": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/H/C/CYHCHP00206.jsp",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://gajun.kr/guide/washer-freeze-prevention-guide",
+      "href": "https://www.samsungsvc.co.kr/solution/540620",
+      "status": 502,
       "error": null,
-      "note": "503 — 일시적일 수 있어 다음 회차에 다시 본다"
+      "note": "502 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://gajun.kr/guide/washer-freeze-prevention-guide",
+      "href": "https://www.samsungsvc.co.kr/solution/38005",
+      "status": 502,
+      "error": null,
+      "note": "502 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://gajun.kr/guide/home-fan-heater-electricity-cost",
+      "href": "https://cyber.kepco.co.kr/ckepco/front/jsp/CY/E/E/CYEEHP00101.jsp",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://gajun.kr/guide/vacuum-spec-reading",
+      "href": "https://eep.energy.or.kr/certification/certi_list_115.aspx",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://gajun.kr/guide/dehumidifier-air-purifier-combo",
+      "href": "https://www.samsungsvc.co.kr/info/fee?tab=conflict",
+      "status": 502,
+      "error": null,
+      "note": "502 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://gajun.kr/guide/electric-range-vs-induction",
+      "href": "https://cyber.kepco.co.kr",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
     },
     {
       "severity": "low",
