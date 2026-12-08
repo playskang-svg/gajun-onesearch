@@ -1,0 +1,920 @@
+{
+  "site": "gajun",
+  "scoredAt": "2026-12-08T06:49:53.468Z",
+  "rows": [
+    {
+      "keyword": "공기청정기가습기",
+      "from": "가습기",
+      "volume": 1420,
+      "volumePc": 290,
+      "volumeMobile": 1130,
+      "adComp": "높음",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.lge.co.kr",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 0,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "1위가능",
+      "why": "질의어를 정면으로 겨냥한 글이 없다 · 1위 전문사이트(www.lge.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "통돌이세탁기10KG",
+      "from": "세탁기",
+      "volume": 1500,
+      "volumePc": 310,
+      "volumeMobile": 1190,
+      "adComp": "높음",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.lge.co.kr",
+          2
+        ],
+        [
+          "m.enuri.com",
+          3
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 2,
+      "ourRank": null,
+      "domainCount": 2,
+      "grade": "상위가능",
+      "why": "겨냥한 글 2건 · 1위 전문사이트(www.lge.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "통돌이세탁기15KG",
+      "from": "세탁기",
+      "volume": 1390,
+      "volumePc": 270,
+      "volumeMobile": 1120,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.lge.co.kr",
+          4
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 1,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "상위가능",
+      "why": "겨냥한 글 1건 · 1위 전문사이트(www.lge.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "뚜껑식김치냉장고",
+      "from": "가습기",
+      "volume": 1440,
+      "volumePc": 170,
+      "volumeMobile": 1270,
+      "adComp": "높음",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.lge.co.kr",
+          13
+        ],
+        [
+          "shop.danawa.com",
+          14
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 9,
+      "ourRank": null,
+      "domainCount": 2,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 9건 · 1위 전문사이트(www.lge.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "에어컨필터청소",
+      "from": "에어컨",
+      "volume": 1480,
+      "volumePc": 210,
+      "volumeMobile": 1270,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.lge.co.kr",
+          3
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 28,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 28건 · 1위 전문사이트(www.lge.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "에어컨청소업체",
+      "from": "에어컨",
+      "volume": 1440,
+      "volumePc": 380,
+      "volumeMobile": 1060,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "soomgo.com",
+          1
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 7,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 7건 · 1위 대형플랫폼(soomgo.com)",
+      "incumbent": "대형플랫폼"
+    },
+    {
+      "keyword": "빔프로젝터대여",
+      "from": "평수별에어컨",
+      "volume": 1440,
+      "volumePc": 560,
+      "volumeMobile": 880,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "pjplus.com",
+          1
+        ],
+        [
+          "keyrental.co.kr",
+          1
+        ],
+        [
+          "www.beamrental.com",
+          2
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 12,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 12건 · 1위 전문사이트(pjplus.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "작은김치냉장고",
+      "from": "가습기",
+      "volume": 1420,
+      "volumePc": 140,
+      "volumeMobile": 1280,
+      "adComp": "높음",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 5,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 5건"
+    },
+    {
+      "keyword": "로봇청소기렌탈",
+      "from": "프로젝터",
+      "volume": 1420,
+      "volumePc": 230,
+      "volumeMobile": 1190,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "rental.lghellovision.net",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 25,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 25건 · 1위 전문사이트(rental.lghellovision.net)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "세탁기분해청소",
+      "from": "에어컨청소",
+      "volume": 1400,
+      "volumePc": 240,
+      "volumeMobile": 1160,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.lge.co.kr",
+          2
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 12,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 12건 · 1위 전문사이트(www.lge.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "에너지효율등급",
+      "from": "전기요금",
+      "volume": 1390,
+      "volumePc": 570,
+      "volumeMobile": 820,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "ko.wikipedia.org",
+          1
+        ],
+        [
+          "namu.wiki",
+          2
+        ],
+        [
+          "eep.energy.or.kr",
+          3
+        ],
+        [
+          "www.ktr.or.kr",
+          4
+        ]
+      ],
+      "bigCount": 2,
+      "targeted": 16,
+      "ourRank": null,
+      "domainCount": 4,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 16건 · 1위 백과(ko.wikipedia.org)",
+      "incumbent": "백과"
+    },
+    {
+      "keyword": "핸디형청소기",
+      "from": "프로젝터",
+      "volume": 1460,
+      "volumePc": 450,
+      "volumeMobile": 1010,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.10x10.co.kr",
+          1
+        ],
+        [
+          "support.kr.dyson.com",
+          2
+        ],
+        [
+          "www.navimro.com",
+          2
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 7,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 7건 · 1위 전문사이트(www.10x10.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "직수형정수기",
+      "from": "가습기",
+      "volume": 1390,
+      "volumePc": 460,
+      "volumeMobile": 930,
+      "adComp": "높음",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.pureal.co.kr",
+          2
+        ],
+        [
+          "alivingtime.com",
+          3
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 17,
+      "ourRank": null,
+      "domainCount": 2,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 17건 · 1위 전문사이트(www.pureal.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천정형에어컨",
+      "from": "에어컨",
+      "volume": 1350,
+      "volumePc": 390,
+      "volumeMobile": 960,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.lge.co.kr",
+          1
+        ],
+        [
+          "www.samsungsvc.co.kr",
+          3
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 8,
+      "ourRank": null,
+      "domainCount": 2,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 8건 · 1위 전문사이트(www.lge.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "인덕션청소",
+      "from": "식기세척기",
+      "volume": 1470,
+      "volumePc": 240,
+      "volumeMobile": 1230,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.lge.co.kr",
+          1
+        ],
+        [
+          "www.wikifoodie.co.kr",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 27,
+      "ourRank": null,
+      "domainCount": 2,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 27건 · 1위 전문사이트(www.lge.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "이불건조기",
+      "from": "세탁기",
+      "volume": 1450,
+      "volumePc": 130,
+      "volumeMobile": 1320,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 8,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 8건"
+    },
+    {
+      "keyword": "TV모니터",
+      "from": "스타일러",
+      "volume": 1440,
+      "volumePc": 420,
+      "volumeMobile": 1020,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "ko.wikihow.com",
+          1
+        ],
+        [
+          "www.lge.co.kr",
+          2
+        ],
+        [
+          "www.11st.co.kr",
+          3
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 8,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 8건 · 1위 전문사이트(ko.wikihow.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "살균가습기",
+      "from": "가습기",
+      "volume": 1390,
+      "volumePc": 620,
+      "volumeMobile": 770,
+      "adComp": "높음",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "ko.wikipedia.org",
+          1
+        ],
+        [
+          "www.healthrelief.or.kr",
+          1
+        ],
+        [
+          "namu.wiki",
+          2
+        ]
+      ],
+      "bigCount": 2,
+      "targeted": 11,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 11건 · 1위 백과(ko.wikipedia.org)",
+      "incumbent": "백과"
+    },
+    {
+      "keyword": "인덕션설치",
+      "from": "식기세척기",
+      "volume": 1360,
+      "volumePc": 310,
+      "volumeMobile": 1050,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "quote.info-myview.co.kr",
+          3
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 29,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 29건 · 1위 전문사이트(quote.info-myview.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "단초점빔프로젝터",
+      "from": "스타일러",
+      "volume": 1420,
+      "volumePc": 430,
+      "volumeMobile": 990,
+      "adComp": "높음",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "shop.danawa.com",
+          2
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 3,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "의도불일치",
+      "why": "1위 쇼핑(shop.danawa.com) — 상품을 사려는 질의다. 정보 글로 1위를 해도 전환되지 않는다.",
+      "incumbent": "쇼핑"
+    },
+    {
+      "keyword": "인버터냉온풍기",
+      "from": "에어컨",
+      "volume": 1440,
+      "volumePc": 270,
+      "volumeMobile": 1170,
+      "adComp": "높음",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.lotteon.com",
+          1
+        ],
+        [
+          "www.coupang.com",
+          2
+        ],
+        [
+          "rety4989.com",
+          4
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 6,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "의도불일치",
+      "why": "1위 쇼핑(www.lotteon.com) — 상품을 사려는 질의다. 정보 글로 1위를 해도 전환되지 않는다.",
+      "incumbent": "쇼핑"
+    },
+    {
+      "keyword": "컴퓨터사운드바",
+      "from": "스타일러",
+      "volume": 1420,
+      "volumePc": 610,
+      "volumeMobile": 810,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.11st.co.kr",
+          6
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 2,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "의도불일치",
+      "why": "1위 쇼핑(www.11st.co.kr) — 상품을 사려는 질의다. 정보 글로 1위를 해도 전환되지 않는다.",
+      "incumbent": "쇼핑"
+    },
+    {
+      "keyword": "제습기10리터",
+      "from": "에어컨",
+      "volume": 1390,
+      "volumePc": 270,
+      "volumeMobile": 1120,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "m.enuri.com",
+          4
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 9,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "의도불일치",
+      "why": "1위 쇼핑(m.enuri.com) — 상품을 사려는 질의다. 정보 글로 1위를 해도 전환되지 않는다.",
+      "incumbent": "쇼핑"
+    },
+    {
+      "keyword": "미니의류관리기",
+      "from": "에어컨",
+      "volume": 1370,
+      "volumePc": 470,
+      "volumeMobile": 900,
+      "adComp": "높음",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.coupang.com",
+          3
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 21,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "의도불일치",
+      "why": "1위 쇼핑(www.coupang.com) — 상품을 사려는 질의다. 정보 글로 1위를 해도 전환되지 않는다.",
+      "incumbent": "쇼핑"
+    },
+    {
+      "keyword": "핸드청소기",
+      "from": "프로젝터",
+      "volume": 1470,
+      "volumePc": 450,
+      "volumeMobile": 1020,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.coupang.com",
+          5
+        ],
+        [
+          "misssun.co.kr",
+          9
+        ],
+        [
+          "www.hbmagnet.com",
+          10
+        ],
+        [
+          "www.10x10.co.kr",
+          11
+        ],
+        [
+          "support.kr.dyson.com",
+          12
+        ],
+        [
+          "www.navimro.com",
+          13
+        ],
+        [
+          "www.11st.co.kr",
+          14
+        ]
+      ],
+      "bigCount": 2,
+      "targeted": 10,
+      "ourRank": null,
+      "domainCount": 7,
+      "grade": "의도불일치",
+      "why": "1위 쇼핑(www.coupang.com) — 상품을 사려는 질의다. 정보 글로 1위를 해도 전환되지 않는다.",
+      "incumbent": "쇼핑"
+    },
+    {
+      "keyword": "BLDC무선청소기",
+      "from": "프로젝터",
+      "volume": 1500,
+      "volumePc": 180,
+      "volumeMobile": 1320,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 15,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "가정용정수기추천",
+      "from": "가습기",
+      "volume": 1410,
+      "volumePc": 230,
+      "volumeMobile": 1180,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 14,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "키친핏김치냉장고",
+      "from": "가습기",
+      "volume": 1400,
+      "volumePc": 220,
+      "volumeMobile": 1180,
+      "adComp": "높음",
+      "adDepth": 8,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 10,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "가벼운무선청소기",
+      "from": "프로젝터",
+      "volume": 1390,
+      "volumePc": 270,
+      "volumeMobile": 1120,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 5,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "사무실책상가습기",
+      "from": "가습기",
+      "volume": 1360,
+      "volumePc": 610,
+      "volumeMobile": 750,
+      "adComp": "높음",
+      "adDepth": 8,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 5,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "필터없는가습기",
+      "from": "가습기",
+      "volume": 1500,
+      "volumePc": 530,
+      "volumeMobile": 970,
+      "adComp": "높음",
+      "adDepth": 9,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 9,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "스텐가열가습기",
+      "from": "가습기",
+      "volume": 1500,
+      "volumePc": 250,
+      "volumeMobile": 1250,
+      "adComp": "높음",
+      "adDepth": 9,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 0,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "비스포크인덕션",
+      "from": "식기세척기",
+      "volume": 1320,
+      "volumePc": 150,
+      "volumeMobile": 1170,
+      "adComp": "높음",
+      "adDepth": 8,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 13,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "건습식청소기",
+      "from": "프로젝터",
+      "volume": 1380,
+      "volumePc": 440,
+      "volumeMobile": 940,
+      "adComp": "높음",
+      "adDepth": 8,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 18,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "유아가습기",
+      "from": "가습기",
+      "volume": 1500,
+      "volumePc": 490,
+      "volumeMobile": 1010,
+      "adComp": "높음",
+      "adDepth": 8,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 5,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "밥솥가습기",
+      "from": "가습기",
+      "volume": 1490,
+      "volumePc": 280,
+      "volumeMobile": 1210,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 13,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "듀얼가습기",
+      "from": "가습기",
+      "volume": 1390,
+      "volumePc": 450,
+      "volumeMobile": 940,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 7,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "에어컨할인",
+      "from": "에어컨",
+      "volume": 1360,
+      "volumePc": 410,
+      "volumeMobile": 950,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 5,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "정수기비교",
+      "from": "가습기",
+      "volume": 1340,
+      "volumePc": 540,
+      "volumeMobile": 800,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 14,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "대형TV",
+      "from": "스타일러",
+      "volume": 1350,
+      "volumePc": 350,
+      "volumeMobile": 1000,
+      "adComp": "높음",
+      "adDepth": 8,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 19,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    }
+  ]
+}
