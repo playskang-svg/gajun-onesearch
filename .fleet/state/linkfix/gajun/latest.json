@@ -3,16 +3,16 @@
   "label": "가전비교연구소",
   "domain": "gajun.kr",
   "repo": "playskang-svg/gajun-onesearch",
-  "scannedAt": "2026-12-08T08:26:58.162Z",
+  "scannedAt": "2026-12-09T07:51:36.889Z",
   "pagesCrawled": 107,
   "sitemapUrls": 106,
   "externalChecked": 142,
   "summary": {
     "high": 1,
     "medium": 28,
-    "low": 3
+    "low": 2
   },
-  "occurrences": 32,
+  "occurrences": 31,
   "findings": [
     {
       "severity": "high",
@@ -302,15 +302,6 @@
       "kind": "external-unreachable",
       "page": "https://gajun.kr/guide/obang-heater-electricity-cost",
       "href": "https://online.kepco.co.kr/PRM005D00",
-      "status": 0,
-      "error": "fetch failed",
-      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
-    },
-    {
-      "severity": "low",
-      "kind": "external-unreachable",
-      "page": "https://gajun.kr/guide/heating-mat-compare",
-      "href": "https://v.daum.net/v/PbYoZ1YCCj?f=p",
       "status": 0,
       "error": "fetch failed",
       "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
