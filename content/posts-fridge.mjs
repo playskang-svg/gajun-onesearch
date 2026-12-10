@@ -444,6 +444,9 @@ export const fridgePosts = [
     body: `
 <p>업소용 냉장고는 같은 용량이라면 가정용보다 싸 보여서 집에 들이려는 분이 많습니다. 이 글은 공식 자료로 확인되는 사실만 정리했습니다. 이전 글에 있던 "단열재가 얇다", "소음이 크다", "가정에서 쓰면 전기요금이 더 나온다"는 서술은 근거 자료를 찾지 못해 삭제했습니다. 확인일은 2026년 10월 20일입니다. 가정용 보조 냉장고가 궁금하다면 <a href="/guide/mini-fridge-guide/">1인 가구 작은 냉장고</a> 글을 먼저 보세요.</p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">업소용 쇼케이스를 집에 둘 계획이라면 소비전력과 설치 배송 조건을 먼저 확인하세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6gWd1uxw" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 업소용 음료 쇼케이스 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>업소용 냉장고도 효율등급 목록이 있습니다</h2>
 <p>이전 글은 업소용이 에너지소비효율등급 표시 대상에서 제외될 수 있다고 썼지만, 한국에너지공단 효율등급제도 제품검색에는 '상업용전기냉장고' 목록이 별도로 있습니다. 공단 제도 소개 페이지도 효율등급 담당 품목에 상업용전기냉장고와 냉동냉장진열장을 올려 두었습니다.</p>
 <p>다만 모든 업소용 제품이 대상은 아닙니다. 공단 효율기술실장 인터뷰(콜드체인뉴스, 2025년 9월 2일)에 따르면 적용범위는 유효내용적 300L 이상 2,000L 이하의 냉장고·냉동고, 그리고 300L 이상 1,500L 이하의 음료수용 직립형 냉장진열대입니다. 같은 기사는 쇼케이스 같은 상업용 콜드체인 설비에는 효율관리 적용이 거의 없는 상태라고도 설명합니다. 공식 고시 원문은 이번에 열어 보지 못했으므로, 이 범위는 언론 인터뷰에 근거한 것입니다. 300L 미만의 소형 업소용 제품은 목록에 없을 수 있고, 그런 제품은 신고 값으로 비교할 수 없습니다.</p>
@@ -471,6 +474,9 @@ export const fridgePosts = [
   <li>설치 공간의 소음 민감도는 제품 소음 표기(dB)가 있는지 확인합니다. 없으면 비교가 어렵습니다.</li>
 </ol>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">업소용 쇼케이스를 집에 둘 계획이라면 소비전력과 설치 배송 조건을 먼저 확인하세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6gWd1uxw" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 업소용 음료 쇼케이스 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>결론</h2>
 <p>업소용 냉장고를 가정에서 써도 되는지는 공식 자료만으로 단정할 수 없습니다. 확인되는 것은 업소용 중 일부(대략 300L 이상)는 효율등급 목록이 있어 소비전력과 등급을 모델별로 조회할 수 있다는 점입니다. 용량 대비 가격만 보지 말고 소비전력량과 품질보증 조건을 같이 확인하세요.</p>
 <div class="box tip">

@@ -11,6 +11,24 @@ export interface GuidePost {
 
 export const GUIDE_POSTS: GuidePost[] = [
   {
+    "slug": "electric-blanket-electricity-cost",
+    "title": "전기장판 전기세, 밤새 8시간씩 한 달 켜면 얼마? 싱글·더블 W별 계산 (2026년 12월 기준)",
+    "summary": "싱글 59W 전기장판을 하루 8시간 한 달 켜면 약 14kWh, 평소 250kWh 쓰는 집은 청구액이 약 3,650원 늘어납니다. 더블 118W·150W 제품과 한국소비자원 탄소매트 시험값으로 한 달 전기세를 계산했습니다.",
+    "category": "common",
+    "categoryName": "가전 공통 상식",
+    "keyword": "전기장판전기세",
+    "date": "2026.12.10"
+  },
+  {
+    "slug": "pipe-freeze-heating-cable-guide",
+    "title": "동파방지 열선, 수도관에 어떻게 감아야 불이 안 날까? 설치 순서와 한 달 전기세",
+    "summary": "동파방지 열선은 겹치지 않게 한 겹으로, 끝은 절연 마감하고, 보온재는 난연 재질로 덮어야 합니다. 1m당 약 15W 열선 2m를 하루 종일 켜면 한 달 약 22kWh, 평소 250kWh 집 기준 약 5,560원이 늘어납니다.",
+    "category": "common",
+    "categoryName": "가전 공통 상식",
+    "keyword": "동파방지열선",
+    "date": "2026.12.10"
+  },
+  {
     "slug": "obang-heater-electricity-cost",
     "title": "오방난로 전기세, 하루 8시간 틀면 한 달 얼마? (2026년 12월 기준)",
     "summary": "2,000W 오방난로를 하루 8시간 한 달 켜면 480kWh가 늘고, 평소 250kWh 쓰는 집은 청구액이 약 16만 4천 원 오릅니다. 켜는 면 수(W)와 시간별 한 달 요금을 2026년 12월 한전 누진 요금으로 계산했습니다.",
@@ -192,7 +210,7 @@ export const GUIDE_POSTS: GuidePost[] = [
   },
   {
     "slug": "rechargeable-hand-warmer-guide",
-    "title": "충전식 손난로 고르는 법, 왜 표면온도 60℃·KC 인증번호부터 봐야 할까?",
+    "title": "충전식 손난로 고를 때, 몇 도까지 오르고 몇 시간 가는지 먼저 봐야 하는 이유",
     "summary": "충전식 손난로는 리튬 배터리로 열을 냅니다. 한국소비자원이 26개 제품을 조사했을 때 3개가 표면온도 60℃를 넘었고 6개는 KC 인증번호가 없었습니다. 사기 전에 볼 4가지와 저온화상을 피하는 사용법을 정리했습니다.",
     "category": "common",
     "categoryName": "가전 공통 상식",
@@ -282,7 +300,7 @@ export const GUIDE_POSTS: GuidePost[] = [
   },
   {
     "slug": "humidifier-newborn-safety",
-    "title": "신생아가습기 고를 때, 브랜드보다 먼저 볼 인증 기준",
+    "title": "신생아 가습기, 가열식·초음파 중 무엇이 안전할까? 브랜드보다 먼저 볼 인증 기준",
     "summary": "아기방 가습기는 디자인이나 브랜드가 아니라 안전 인증과 위생 관리 편의성으로 먼저 걸러야 합니다. 확인할 표시와 구조를 정리했습니다.",
     "category": "common",
     "categoryName": "가전 공통 상식",
@@ -345,7 +363,7 @@ export const GUIDE_POSTS: GuidePost[] = [
   },
   {
     "slug": "humidifier-hygiene",
-    "title": "가습기 안 씻고 그냥 트셨다면, 매일 청소해야 하는 이유",
+    "title": "가습기 안 씻고 틀어도 될까? 매일 청소해야 하는 이유와 세척 순서",
     "summary": "가습기 물통에 남은 물은 하루만 지나도 세균이 번식하기 좋은 환경이 됩니다. 방치된 가습기가 그 세균을 공기 중으로 그대로 내보낼 수 있다는 점에서 관리 주기는 선택이 아닙니다.",
     "category": "common",
     "categoryName": "가전 공통 상식",
@@ -453,7 +471,7 @@ export const GUIDE_POSTS: GuidePost[] = [
   },
   {
     "slug": "air-styler-guide",
-    "title": "의류관리기(에어스타일러), 세탁기를 대신할 수 있을까? 소비자원 시험으로 확인한 것",
+    "title": "의류관리기(스타일러), 세탁기 대신 쓸 수 있을까? 소비자원 시험으로 본 효과와 한계",
     "summary": "한국소비자원이 2026년 9월 의류관리기 3개 제품을 시험한 결과, 탈취·살균·건조는 제품 간 차이가 작았지만 구김제거는 다림질 수준이 아니었습니다. 시험으로 확인된 것과 확인하지 못한 것을 나누어 정리했습니다.",
     "category": "washer",
     "categoryName": "세탁기·건조기",
@@ -624,7 +642,7 @@ export const GUIDE_POSTS: GuidePost[] = [
   },
   {
     "slug": "energy-grade",
-    "title": "에너지 소비효율 등급, 1등급이 항상 이득은 아닌 이유",
+    "title": "에너지효율 1등급 가전, 비싸게 사도 전기요금으로 돌려받을 수 있을까?",
     "summary": "등급은 같은 용량대 안에서 매기는 상대 평가입니다. 등급만 보면 실제 전기요금을 잘못 예상하게 되는데, 함께 봐야 할 숫자를 정리했습니다.",
     "category": "common",
     "categoryName": "가전 공통 상식",
@@ -804,7 +822,7 @@ export const GUIDE_POSTS: GuidePost[] = [
   },
   {
     "slug": "aircon-clean-cost",
-    "title": "에어컨 청소 비용, 무엇을 기준으로 견적을 비교해야 하나",
+    "title": "에어컨 청소 비용, 견적이 업체마다 다른 이유와 비교할 항목",
     "summary": "같은 \"분해 세척\"이라도 업체마다 뜯는 범위가 다릅니다. 가격만 비교하면 실제로 받은 서비스가 달라집니다. 확인할 항목을 정리했습니다.",
     "category": "aircon",
     "categoryName": "에어컨",
@@ -877,6 +895,6 @@ export const GUIDE_CATEGORIES = [
     "name": "가전 공통 상식",
     "desc": "효율등급, 소비전력, 고르는 기준",
     "intro": "어떤 가전을 사든 공통으로 알아야 하는 기준을 모았습니다. 에너지소비효율등급 라벨을 읽는 법, 소비전력(W)과 전력량(kWh)의 차이, 전기요금 누진 구간이 가전 사용에 미치는 영향, KC 인증 확인 방법, 보증 기간과 무상 수리 범위, 제습기·가습기·온풍기처럼 계절 가전을 고를 때 보는 항목이 여기에 들어갑니다. 한국에너지공단, 한국소비자원, 국가기술표준원 등 공공기관 자료를 1차 근거로 삼았고 확인한 날짜를 글마다 적었습니다. 특정 브랜드를 추천하기보다 어떤 수치를 어떤 순서로 확인해야 실패를 줄일 수 있는지에 초점을 맞췄습니다.",
-    "count": 26
+    "count": 28
   }
 ];

@@ -4,7 +4,7 @@ export const commonPosts = [
     category: 'common',
     date: '2026.09.02',
     keywords: ['에너지효율등급', '가전에너지등급', '소비전력'],
-    title: '에너지 소비효율 등급, 1등급이 항상 이득은 아닌 이유',
+    title: '에너지효율 1등급 가전, 비싸게 사도 전기요금으로 돌려받을 수 있을까?',
     summary:
       '등급은 같은 용량대 안에서 매기는 상대 평가입니다. 등급만 보면 실제 전기요금을 잘못 예상하게 되는데, 함께 봐야 할 숫자를 정리했습니다.',
     body: `
@@ -127,6 +127,9 @@ export const commonPosts = [
     body: `
 <p>장마철이면 "에어컨 제습으로 돌릴까, 제습기를 살까" 하는 고민이 생깁니다. 둘은 습도를 낮춘다는 결과는 같지만 <strong>과정과 부작용이 다릅니다.</strong></p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">제습기를 따로 들이기로 했다면 하루 제습량(L)과 소비전력을 같이 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6j8tHWY8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 12L 제습기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>원리는 사실 비슷하다</h2>
 <p>둘 다 <strong>공기를 차갑게 만들어 수분을 응결시키는</strong> 방식입니다. 차이는 그 다음입니다.</p>
 <div class="tscroll">
@@ -174,6 +177,9 @@ export const commonPosts = [
   <li><strong>벽에서 띄우기</strong> — 공기 흡입·배출구를 막지 않게</li>
 </ul>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">제습기를 따로 들이기로 했다면 하루 제습량(L)과 소비전력을 같이 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6j8tHWY8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 12L 제습기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>적정 습도</h2>
 <p>실내 쾌적 습도는 일반적으로 <strong>40~60%</strong> 범위로 봅니다. 너무 낮추면 호흡기가 건조해지고 전력도 낭비됩니다. 습도계를 두고 확인하면서 쓰는 편이 좋습니다.</p>
 <p>습기로 인한 빨래 냄새가 고민이라면 <a href="/guide/laundry-sour-smell/">빨래 쉰내 제거</a>도 함께 보세요.</p>
@@ -252,6 +258,9 @@ export const commonPosts = [
     body: `
 <p>밤에 방에서 틀어놓을 제습기를 고르다 보면 스펙표의 데시벨 숫자부터 비교하게 됩니다. 그런데 한국소비자원이 제습기 9개 제품을 직접 재 보니 <strong>소음은 어떤 풍량에서 재느냐에 따라 숫자가 크게 달라졌고, 제품 간 차이도 컸습니다.</strong> 소비자원 시험평가(2024년 7월 공개)를 2026년 10월 20일에 직접 열어 확인한 내용으로 정리합니다.</p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">소음 수치는 제품 상세의 dB 표기와 측정 모드를 함께 확인하세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6j8tHWY8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 12L 제습기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>소비자원이 잰 제습기 소음</h2>
 <p>소음은 음향파워레벨(KS C IEC 60704-1 준용)로 측정했습니다. 결과는 아래와 같습니다.</p>
 <table>
@@ -285,6 +294,9 @@ export const commonPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 침실용이라면 "최소 풍량 소음 + 자동모드 제습량"을 사양표에서 확인하고, 3dB 이상 차이는 귀로 느껴진다고 보면 됩니다.</p>
 </div>
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">소음 수치는 제품 상세의 dB 표기와 측정 모드를 함께 확인하세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6j8tHWY8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 12L 제습기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>자주 묻는 질문</h2>
 <p><strong>Q. 40dB대 제습기는 거의 안 들리나요?</strong><br>소비자원 시험에서 제습기 소음은 43~57dB 범위였습니다. 사양표의 숫자가 이보다 훨씬 낮다면 어떤 조건에서 쟀는지 설명서에서 확인하세요.</p>
 <p><strong>Q. 소음 시험은 어떤 기준인가요?</strong><br>소비자원은 음향파워레벨을 KS C IEC 60704-1 방식으로 측정했습니다. 집에서 귀로 듣는 소리와는 단위가 달라 절대 크기 대신 제품 간 비교용으로 보는 것이 적절합니다.</p>
@@ -302,6 +314,9 @@ export const commonPosts = [
     body: `
 <p>제습기 라벨에도 에너지소비효율 1~5등급이 붙습니다. 그런데 등급 하나만 믿고 골랐다가 <strong>"표시된 제습량만큼 안 말린다"</strong>는 얘기가 나오는 이유는 따로 있습니다. 이 글은 한국에너지공단 제도 설명과 한국소비자원의 제습기 시험평가(2024)를 직접 열어 확인한 내용으로, 등급을 읽는 순서를 정리했습니다.</p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">등급과 함께 하루 제습량·소비전력을 같은 표에서 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6j8tHWY8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 12L 제습기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>1등급이라는 말이 뜻하는 것</h2>
 <p>한국에너지공단은 에너지소비효율등급 표시제도를 이렇게 설명합니다. 제품의 효율에 따라 <strong>1~5등급으로 나누어 라벨에 표시하고, 1등급에 가까울수록 에너지절약형 제품</strong>이라고 합니다. 최저소비효율기준에 못 미치는 제품은 생산·판매가 금지됩니다.</p>
 <p>즉 등급은 "같은 일을 하는 데 전기를 얼마나 덜 쓰는가"의 순위입니다. 제습기에서 "같은 일"은 하루에 빼내는 물의 양(1일 제습량)입니다. 그래서 제습량이 다른 제품끼리 등급만 놓고 비교하면 헷갈립니다.</p>
@@ -340,6 +355,9 @@ export const commonPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 제습량(방 크기) → 등급·월간 소비전력량 → 소음 순서로 비교하고, 광고 제습량은 공단 사이트에서 한 번 더 확인하세요.</p>
 </div>
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">등급과 함께 하루 제습량·소비전력을 같은 표에서 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6j8tHWY8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 12L 제습기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>자주 묻는 질문</h2>
 <p><strong>Q. 1등급이면 무조건 전기요금이 가장 적게 나오나요?</strong><br>같은 제습량대에서는 유리하지만, 제습량이 큰 1등급이 작은 제품의 낮은 등급보다 절대 소비전력은 클 수 있습니다. 월간 소비전력량 숫자로 비교하세요.</p>
 <p><strong>Q. 등급은 시간이 지나도 같은가요?</strong><br>한국에너지공단은 신고제품 현황 변화와 기준 강화에 따라 에너지절약 효과가 달라질 수 있다고 안내합니다. 구매 시점의 라벨을 기준으로 보세요.</p>
@@ -397,12 +415,15 @@ export const commonPosts = [
     category: 'common',
     date: '2026.09.15',
     keywords: ['가습기청소', '가습기세균', '가습기물때'],
-    title: '가습기 안 씻고 그냥 트셨다면, 매일 청소해야 하는 이유',
+    title: '가습기 안 씻고 틀어도 될까? 매일 청소해야 하는 이유와 세척 순서',
     summary:
       '가습기 물통에 남은 물은 하루만 지나도 세균이 번식하기 좋은 환경이 됩니다. 방치된 가습기가 그 세균을 공기 중으로 그대로 내보낼 수 있다는 점에서 관리 주기는 선택이 아닙니다.',
     body: `
 <p>가습기를 켜기 전, 어제 넣어둔 물이 그대로 남아 있지는 않나요? <strong>물통에 고인 물은 실온에서 하루이틀 만에 물때와 세균막(바이오필름)이 자리 잡기 좋은 환경</strong>이 됩니다. 분무형 가습기라면 이 물이 미세 입자로 공기 중에 퍼진다는 점에서 관리를 미루기 어렵습니다.</p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">가습기 물때(흰 석회)는 구연산을 물에 녹여 불린 뒤 헹구면 잘 빠집니다.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6jcqBZPE" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 세척용 구연산 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>기본 관리 수칙 3가지</h2>
 <ol>
   <li><strong>매일 물 교체</strong> — 전날 물을 반드시 버리고 새 물을 넣습니다. 남은 물에 새 물을 그냥 보태 쓰지 않습니다.</li>
@@ -432,6 +453,9 @@ export const commonPosts = [
   <p style="margin:0">기화식·복합식의 필터는 세척한다고 계속 쓸 수 있는 부품이 아닙니다. 변색되거나 냄새가 나기 시작하면 세척이 아니라 <strong>교체 시기</strong>입니다.</p>
 </div>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">가습기 물때(흰 석회)는 구연산을 물에 녹여 불린 뒤 헹구면 잘 빠집니다.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6jcqBZPE" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 세척용 구연산 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>결론</h2>
 <p>가습기 방식이 무엇이든 위생 관리의 기본은 같습니다. <strong>매일 물 교체, 주기적 세척, 완전 건조</strong> 이 세 가지만 지켜도 가습기로 인한 위생 문제는 대부분 예방됩니다.</p>
 `,
@@ -556,6 +580,9 @@ export const commonPosts = [
     body: `
 <p>결론부터 말하면 <strong>둘 곳이 한 자리뿐이고 습기 관리가 주목적이면 겸용</strong>, <strong>사계절 내내 공기청정을 켜 두거나 제습이 필요한 방과 청정이 필요한 방이 다르면 따로</strong>가 맞습니다. 겸용이 손해라서가 아니라, 두 기계가 켜져 있어야 하는 시기와 자리가 애초에 겹치지 않기 때문입니다.</p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">제습과 공기청정을 따로 쓰기로 했다면 제습기는 하루 제습량부터 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6j8tHWY8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 12L 제습기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>두 기계는 하는 일이 다릅니다</h2>
 <ul>
   <li><strong>제습기</strong> — 공기를 차갑게 만들어 수분을 물로 맺히게 한 뒤 물통에 받습니다. 대부분 압축기(컴프레서)가 돌아가는 방식이라 작동 중 소음과 발열이 있습니다.</li>
@@ -620,6 +647,9 @@ export const commonPosts = [
 <p>제습기를 따로 사는 쪽이라면, 위 사양표에서 확인할 숫자를 그대로 대조할 후보가 필요합니다. 예로 1등급 16L 연속배수형 제습기(캐리어, 2026년 12월 2일 확인 시점 표시가 258,900원)의 사양과 구성을 같은 표로 비교해 보세요. 가격과 쿠폰은 수시로 바뀝니다.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://naver.me/Fhuz3Buh" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="네이버 쇼핑에서 캐리어 16L 1등급 제습기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">제습과 공기청정을 따로 쓰기로 했다면 제습기는 하루 제습량부터 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6j8tHWY8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 12L 제습기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>정리</h2>
 <p>겸용은 <strong>공간을 사는 선택</strong>이고, 분리는 <strong>가동 시기와 자리를 사는 선택</strong>입니다. 집이 한 칸이면 겸용이 합리적이고, 방마다 필요가 다르면 한 대를 늘리는 쪽이 결국 덜 아쉽습니다. 어느 쪽이든 구매 전에 청정 단독 모드 유무, 모드별 소비전력, 연속배수 가능 여부 이 세 가지는 사양표에서 직접 확인하세요.</p>
 `,
@@ -630,12 +660,15 @@ export const commonPosts = [
     category: 'common',
     date: '2026.09.16',
     keywords: ['신생아가습기', '아기가습기', '가습기인증'],
-    title: '신생아가습기 고를 때, 브랜드보다 먼저 볼 인증 기준',
+    title: '신생아 가습기, 가열식·초음파 중 무엇이 안전할까? 브랜드보다 먼저 볼 인증 기준',
     summary:
       '아기방 가습기는 디자인이나 브랜드가 아니라 안전 인증과 위생 관리 편의성으로 먼저 걸러야 합니다. 확인할 표시와 구조를 정리했습니다.',
     body: `
 <p>신생아방에 놓을 가습기는 일반 가습기보다 기준이 하나 더 붙습니다. 아기는 바닥에 가깝고 호흡기가 예민하기 때문입니다. 한국소비자원이 2025년 10월 공개한 가습기 13개 제품 시험평가를 2026년 10월 20일에 직접 열어, <strong>아기방에서 먼저 따져 볼 안전·위생 기준</strong>만 골라 정리했습니다. 건강 판단이 필요하면 소아과 등 전문가 상담이 먼저입니다.</p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">가열식은 물을 끓여 내보내므로 화상 방지 구조와 인증 표시를 꼭 확인하세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6nTYDLZ6" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 가열식 가습기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>구매 전 확인할 인증 표시</h2>
 <ul>
   <li><strong>KC 인증(국가통합인증마크)</strong> — 소비자원 시험에서 법정 표시사항(KC 인증 등) 표기는 시험한 제품 모두 이상이 없었습니다. 구매할 제품은 <a href="https://www.safetykorea.kr" rel="noopener">제품안전정보센터</a>에서 인증 정보와 리콜 여부를 조회할 수 있습니다.</li>
@@ -669,6 +702,9 @@ export const commonPosts = [
   <li><strong>4. 놓을 자리:</strong> 아기 손이 닿지 않는 높이와 침대에서 떨어진 거리를 정합니다.</li>
 </ul>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">가열식은 물을 끓여 내보내므로 화상 방지 구조와 인증 표시를 꼭 확인하세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6nTYDLZ6" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 가열식 가습기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>결론</h2>
 <p>신생아가습기는 "예쁘고 조용한 제품"보다 <strong>KC 인증, 방식별 위험(화상·세척), 세척 편의성</strong>을 먼저 거른 뒤 디자인을 고르는 순서가 맞습니다.</p>
 <div class="box tip">
@@ -688,6 +724,9 @@ export const commonPosts = [
     body: `
 <p>가을 첫 추위가 오면 전기히터를 꺼내 듭니다. 그런데 <strong>같은 전기난방이라도 방식에 따라 전기요금이 월 1만 원대에서 6만 원대까지</strong> 차이가 납니다.</p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">난방기 종류를 정했다면 소비전력(W)과 과열 차단 기능부터 제품 상세에서 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6aRFHsjc" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 PTC 온풍기 소비전력·가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>왜 방식이 중요한가</h2>
 <p>전기난방기는 전기를 열로 바꾸는 원리는 같지만, <strong>열을 전달하는 방식</strong>이 다릅니다. 크게 세 가지로 나뉩니다.</p>
 <div class="tscroll">
@@ -758,6 +797,9 @@ export const commonPosts = [
 <p>오일 라디에이터를 후보로 두었다면 핀 수, 소비전력(W), 타이머 유무를 위 비교 기준으로 확인하세요. 예로 24시간 타이머가 있는 7핀 모델(신일, 2026년 12월 2일 확인 시점 표시가 68,000원)의 상세 사양을 확인할 수 있습니다. 가격은 수시로 바뀝니다.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://naver.me/x4lSN16s" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="네이버 쇼핑에서 신일 7핀 오일 라디에이터 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">난방기 종류를 정했다면 소비전력(W)과 과열 차단 기능부터 제품 상세에서 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6aRFHsjc" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 PTC 온풍기 소비전력·가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>공간별 추천 정리</h2>
 <div class="tscroll">
 <table>

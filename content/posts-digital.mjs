@@ -51,6 +51,9 @@ export const digitalPosts = [
     body: `
 <p>주사율(Hz)은 게임을 즐기는 사람만의 영역으로 생각하기 쉽지만, 실제로는 <strong>웹 브라우징, 긴 문서 스크롤, 마우스 커서 이동 등 일상적인 컴퓨터 작업의 시각적 피로도</strong>에 지대한 영향을 미칩니다. 많은 분들이 비싼 고주사율 모니터를 사고도 윈도우 기본 60Hz로 수년간 사용하는 실수를 범합니다.</p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">144Hz를 제대로 쓰려면 그래픽카드 출력과 케이블 규격도 함께 맞춰야 합니다.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6oRieLdY" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 144Hz 모니터 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>주사율(Hz)이란 무엇인가</h2>
 <p>모니터가 1초 동안 화면을 새로 그려내는 횟수를 뜻합니다. <strong>60Hz는 1초에 60장</strong>, <strong>144Hz는 1초에 144장</strong>의 이미지를 보여줍니다. 주사율이 높을수록 화면의 깜빡임과 잔상(모션 블러)이 획기적으로 줄어들어 눈의 초점 근육이 덜 긴장합니다.</p>
 
@@ -71,6 +74,9 @@ export const digitalPosts = [
 </table>
 </div>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">144Hz를 제대로 쓰려면 그래픽카드 출력과 케이블 규격도 함께 맞춰야 합니다.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6oRieLdY" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 144Hz 모니터 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>블루라이트 차단 필터의 진실</h2>
 <p>화면을 지나치게 누렇게 만드는 블루라이트 차단 앱은 색상 왜곡을 불러와 오히려 그래픽 작업이나 영상 감상 시 눈을 찌푸리게 만듭니다. 가장 중요한 것은 <strong>50분 작업 후 5분간 6m 먼 곳을 바라보는 20-20-20 휴식 규칙</strong>과 적절한 실내 간접 조명(모니터 뒤편 백라이트 바) 설치입니다.</p>
 `,

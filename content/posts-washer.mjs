@@ -466,12 +466,15 @@ export const washerPosts = [
     category: 'washer',
     date: '2026.09.13',
     keywords: ['에어스타일러', '스타일러추천', '의류관리기', '의류관리기 구김제거', '스타일러 세탁기 차이'],
-    title: '의류관리기(에어스타일러), 세탁기를 대신할 수 있을까? 소비자원 시험으로 확인한 것',
+    title: '의류관리기(스타일러), 세탁기 대신 쓸 수 있을까? 소비자원 시험으로 본 효과와 한계',
     summary:
       '한국소비자원이 2026년 9월 의류관리기 3개 제품을 시험한 결과, 탈취·살균·건조는 제품 간 차이가 작았지만 구김제거는 다림질 수준이 아니었습니다. 시험으로 확인된 것과 확인하지 못한 것을 나누어 정리했습니다.',
     body: `
 <p>스타일러가 있으면 세탁기를 덜 돌려도 될까요? 이 글은 한국소비자원 전기가전팀장의 의류관리기 품질비교 브리핑(대한민국 정책브리핑, 2026년 9월 16일)을 2026년 10월 20일에 직접 열어 확인한 내용으로 답을 정리했습니다.</p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">의류관리기를 고를 때는 한 번에 넣는 벌 수와 설치 공간(폭·깊이)을 먼저 재 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6hUZTp1M" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG 스타일러 5벌 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>소비자원은 의류관리기를 어떻게 설명했나</h2>
 <p>소비자원은 의류관리기를 의류의 탈취·구김제거뿐 아니라 실내 제습 기능까지 갖춘 융·복합 가전이라고 설명하면서, 자주 세탁하기 어려운 의류를 간편하게 관리할 수 있는 제품이라고 밝혔습니다. 시험 대상은 에너지공단에 등록된 국내 3개 브랜드의 3개 제품입니다. 이 글은 브랜드명을 적지 않고 시험 결과만 옮깁니다.</p>
 
@@ -514,6 +517,9 @@ export const washerPosts = [
 </ol>
 <p>설치 공간, 전용 콘센트 필요 여부, 걸 수 있는 옷의 벌 수는 모델마다 달라 이번에 확인한 공식 자료에는 일반 기준이 없었습니다. 모델별 설명서를 확인하세요.</p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">의류관리기를 고를 때는 한 번에 넣는 벌 수와 설치 공간(폭·깊이)을 먼저 재 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6hUZTp1M" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG 스타일러 5벌 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>결론</h2>
 <p>의류관리기는 냄새를 줄이고 구김을 어느 정도 완화하며 건조까지 해 주는 보조 가전이지, 다림질과 세탁을 모두 대신하는 제품으로 시험된 것이 아닙니다. 전기요금 부담은 시험 기준 1회 60원 안팎이라 크지 않지만, 용량과 소음, 사용성 개선 여부는 제품마다 다르니 확인하고 고르세요.</p>
 <div class="box tip">
@@ -690,6 +696,9 @@ export const washerPosts = [
     body: `
 <p>스타일러(의류관리기)는 매일 돌려도 전기요금이 부담될 정도일까요? 한국소비자원이 2026년 9월 의류관리기 3개 제품을 시험해 발표한 숫자를 2026년 10월 20일에 직접 열어 확인했습니다. 이 숫자로 <strong>한 번 돌릴 때 얼마인지</strong>부터 계산해 보겠습니다.</p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">전기요금까지 계산해 보고 들일지 정했다면, 벌 수와 코스 구성을 제품 상세에서 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6hUZTp1M" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG 스타일러 5벌 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>소비자원 시험 결과: 한 번에 332~397Wh</h2>
 <p>소비자원 브리핑에 따르면 최대 용량으로 표준스타일링 코스를 돌렸을 때 제품별 소비전력량은 332~397Wh였습니다. 이를 연간 전기요금으로 환산하면 7,600~9,100원 수준이었고, 제품 간 차이는 최대 1,500원이었습니다.</p>
 <p>이 글에서 계산한 어림값은 아래와 같습니다. 소비자원이 다른 가전 시험에서 쓰는 환산 단가 kWh당 160원을 적용했습니다.</p>
@@ -735,6 +744,9 @@ export const washerPosts = [
 <p>전기요금 계산법을 봤다면, 구매를 고민하는 제품의 소비전력 표기를 같은 식에 넣어 보면 됩니다. 예로 5벌 용량의 LG 오브제컬렉션 스타일러(SC5MBR42S, 2026년 12월 2일 확인 시점 표시가 1,548,000원)의 상세 사양을 확인할 수 있습니다. 가격은 수시로 바뀝니다.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://naver.me/5l2vckVz" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="네이버 쇼핑에서 LG 스타일러 5벌 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">전기요금까지 계산해 보고 들일지 정했다면, 벌 수와 코스 구성을 제품 상세에서 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6hUZTp1M" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG 스타일러 5벌 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>결론</h2>
 <p>시험한 제품 기준으로 한 번 돌릴 때 전기요금은 60원 안팎입니다. 월 몇 천 원을 걱정하기보다 사용하는 코스의 전력량과 우리 집 누진 구간을 확인하는 쪽이 정확합니다.</p>
 <div class="box tip">

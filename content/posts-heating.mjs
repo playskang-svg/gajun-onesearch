@@ -10,6 +10,9 @@ export const heatingPosts = [
     body: `
 <p><strong>난방 매트는 열을 내는 방식이 다릅니다.</strong> 전기장판은 열선, 카본매트는 탄소 발열체, 온수매트는 보일러가 데운 물을 매트 안으로 순환시킵니다. 어느 쪽이든 고르기 전에 볼 기준은 같습니다. 크기와 분리난방, 온도 조절 단위와 예약 기능, 안전 인증, 그리고 전기요금입니다. 아래 한국소비자원 수치는 2026년 10월 19일에 정리한 것이며, 제품 가격은 쓰지 않았습니다.</p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">온수매트는 크기(싱글·더블)와 보일러 소비전력을 먼저 비교하세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6mZvTmEe" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 온수매트 더블 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>전기장판·카본매트·온수매트는 무엇이 다른가요?</h2>
 <div class="tscroll">
 <table>
@@ -41,6 +44,9 @@ export const heatingPosts = [
   <li><strong>리콜 여부</strong>는 구입 전에 공정거래위원회 스마트컨슈머와 제품안전포털에서 확인하세요.</li>
 </ul>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">온수매트는 크기(싱글·더블)와 보일러 소비전력을 먼저 비교하세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6mZvTmEe" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 온수매트 더블 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>그래서 내 집에는 무엇이 맞나요?</h2>
 <ul>
   <li><strong>혼자 쓰고 짧게 데울 때</strong>: 전기장판이나 카본매트처럼 빨리 데워지는 쪽이 편합니다.</li>
@@ -60,12 +66,15 @@ export const heatingPosts = [
     category: 'common',
     date: '2026.10.19',
     keywords: ['충전식손난로', '충전식 손난로 고르는 법', '손난로 저온화상', '손난로 KC 인증', '충전식 손난로 배터리'],
-    title: '충전식 손난로 고르는 법, 왜 표면온도 60℃·KC 인증번호부터 봐야 할까?',
+    title: '충전식 손난로 고를 때, 몇 도까지 오르고 몇 시간 가는지 먼저 봐야 하는 이유',
     summary:
       '충전식 손난로는 리튬 배터리로 열을 냅니다. 한국소비자원이 26개 제품을 조사했을 때 3개가 표면온도 60℃를 넘었고 6개는 KC 인증번호가 없었습니다. 사기 전에 볼 4가지와 저온화상을 피하는 사용법을 정리했습니다.',
     body: `
 <p><strong>출근길 손이 시려서 충전식 손난로를 찾고 있다면, 배터리 용량보다 먼저 볼 숫자가 있습니다.</strong> 한국소비자원이 시중 충전식 손난로 26개를 조사했더니 3개는 가장 뜨거운 곳이 60℃를 넘었고, 6개는 포장에 KC 마크와 인증번호가 없었습니다. 아래 수치는 한국소비자원·국가기술표준원의 「충전식 손난로 안전실태 조사」(2018년 12월) 원문을 2026년 10월 19일에 확인해 정리한 것입니다. 오래된 조사라 그 뒤 기준이 바뀌었을 수 있으니, 구입할 때는 제품안전정보포털에서 인증번호를 한 번 더 조회하세요.</p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">이 글의 기준(표면온도, KC 인증번호)을 제품 상세에서 그대로 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6k4zobwi" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 충전식 손난로 가격·인증 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>충전식 손난로는 핫팩과 무엇이 다른가요?</h2>
 <p>충전식 손난로는 안에 든 리튬 2차 전지의 전기로 발열판을 데웁니다. 철가루가 산화하며 열을 내는 일회용 핫팩과 달리 충전해서 다시 쓸 수 있고, 기름손난로처럼 냄새가 나지 않습니다. 대신 열에 약한 리튬 전지를 오래 뜨겁게 쓰는 구조라서 소비자원은 화재·폭발 위험과 저온화상 위험을 함께 짚었습니다.</p>
 <div class="tscroll">
@@ -100,6 +109,9 @@ export const heatingPosts = [
   <li><strong>표시사항</strong>: 모델명·정격전압·정격용량·제조자·제조국·제조년월이 다 있는지 봅니다. 26개 중 16개가 일부를 빠뜨렸습니다.</li>
 </ul>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">이 글의 기준(표면온도, KC 인증번호)을 제품 상세에서 그대로 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6k4zobwi" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 충전식 손난로 가격·인증 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>저온화상을 피하려면 어떻게 써야 하나요?</h2>
 <ul>
   <li>맨살에 대고 오래 쥐고 있지 말고, 장갑이나 주머니 천을 사이에 둡니다.</li>
@@ -422,6 +434,9 @@ export const heatingPosts = [
   </ul>
 </div>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">베란다 수도관이 자주 언다면 과열방지 센서가 있는 동파방지 열선을 미리 감아 두는 방법도 있습니다.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6eOXySaa" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 동파방지 열선 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>어떤 세탁기가 얼기 쉬운가요?</h2>
 <p>세탁기가 베란다·실외·보일러실 바깥쪽처럼 기온이 영하로 내려가는 곳에 있을 때입니다. 삼성전자서비스는 영하 5℃ 이하에서 결빙이 생길 수 있다고 하고, LG전자는 실외 설치 세탁기에서 영하의 날씨가 오래 이어지면 동결 문제가 생길 수 있다고 안내합니다. 실내 따뜻한 곳에 둔 세탁기는 상대적으로 덜 걱정해도 되지만, 오래 비워 둘 때는 아래 순서를 한 번 해 두면 좋습니다.</p>
 
@@ -471,6 +486,9 @@ export const heatingPosts = [
 <p>영하 5℃, 10℃, 15℃ 단계별로 미리 해 둘 일을 나눠 정리한 글도 함께 보시면 준비하기 수월합니다.</p>
 <p style="text-align:center;margin:14px 0"><a href="https://blog.naver.com/topclassbiz/224446363064" target="_blank" rel="noopener nofollow">수도계량기 동파 방지, 영하 5·10·15℃ 단계별 할 일과 얼었을 때 대처법 (네이버 블로그)</a></p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">베란다 수도관이 자주 언다면 과열방지 센서가 있는 동파방지 열선을 미리 감아 두는 방법도 있습니다.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6eOXySaa" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 동파방지 열선 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>결론</h2>
 <div class="box tip">
   <div class="bt">✅ 한 줄 정리</div>

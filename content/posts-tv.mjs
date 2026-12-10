@@ -59,6 +59,9 @@ export const tvPosts = [
     body: `
 <p>먼저 답부터 드리면, <strong>커튼을 치지 않은 낮 거실에서 만족스럽게 보려면 프로젝터보다 TV가 맞는 경우가 많습니다.</strong> 프로젝터는 어두울수록 잘 보이는 기기라, 빛을 차단할 수 있는 시간대와 공간이 있느냐가 제품 사양보다 먼저 정해져야 합니다. 조명 조건별로 필요한 밝기 구간과, 우리 집 거실에서 몇 인치가 나오는지 역산하는 방법을 차례로 보겠습니다.</p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">입문형 빔프로젝터는 밝기(안시)와 해상도 표기가 제각각이니 상세 사양을 이 글 기준표와 맞춰 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6cJC0kJE" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 가정용 빔프로젝터 사양·가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>밝기 숫자부터 함정입니다 — 안시(ANSI)인지 확인</h2>
 <p>제품 상세페이지의 '5000 루멘' 같은 표기는 기준이 제각각입니다. <strong>ANSI 루멘</strong>은 화면을 9개 구역으로 나눠 측정한 평균 밝기로 국제 표준(ISO 21118)에 따른 값이고, 'LED 루멘'·'피크 루멘'·'광원 루멘'은 측정 방식이 달라 같은 숫자여도 실제 화면 밝기가 크게 낮을 수 있습니다.</p>
 <div class="box warn">
@@ -120,6 +123,9 @@ export const tvPosts = [
   <p style="margin:0">낮 시간대 시청이 대부분이다 / 커튼을 달 수 없는 구조다 / 뉴스·예능처럼 켜 두고 흘려보는 시청이 많다 / 콘솔 게임 반응 속도가 중요하다 / 설치를 고정할 자리가 없다. 반대로 주말 밤 영화, 100인치 이상 큰 화면, 안 쓸 때는 치워 두는 사용 방식이라면 프로젝터가 유리합니다.</p>
 </div>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">입문형 빔프로젝터는 밝기(안시)와 해상도 표기가 제각각이니 상세 사양을 이 글 기준표와 맞춰 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6cJC0kJE" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 가정용 빔프로젝터 사양·가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>정리</h2>
 <p>순서는 <strong>① 빛을 차단할 수 있는 시간대를 정하고 → ② 그 조건에 맞는 ANSI 밝기 구간을 잡고 → ③ 설치 거리에서 원하는 화면 크기가 나오는 투사비인지 확인</strong>입니다. 이 셋을 통과한 뒤에 화질과 기능을 비교하면 후보가 몇 개로 줄어듭니다. 가격은 유통 경로와 시기에 따라 계속 달라지므로, 본체값에 스크린·거치·배선 작업까지 합친 총비용으로 비교하세요.</p>
 `,

@@ -50,6 +50,9 @@ export const cleanerPosts = [
     body: `
 <p>무선청소기는 한번 써보면 유선으로 돌아가기 어려울 만큼 편리하지만, 1~2년이 지나면 "완충했는데 5분 만에 빨간 불이 깜빡이며 꺼진다"는 불만이 가장 많이 나옵니다. 10만 원 안팎의 배터리 교체 비용을 아끼고 처음 흡입력을 유지하는 관리법을 소개합니다.</p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">배터리를 바꿔도 흡입력이 안 돌아온다면 본체 교체 비용과 비교해 볼 때입니다.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6bOFZIGG" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 무선 스틱청소기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>배터리 수명을 갉아먹는 치명적인 3가지 습관</h2>
 <ul>
   <li><strong>1. 터보(맥스/부스트) 모드 상시 사용</strong> — 일반 모드는 15~20A의 전류를 쓰지만 터보 모드는 순간 30~40A의 고전류를 방출하며 배터리 내부 온도를 60℃ 이상으로 끌어올립니다. 고열은 리튬이온 전극을 영구 파괴합니다.</li>
@@ -74,6 +77,9 @@ export const cleanerPosts = [
 <p>배터리를 바꿀 때 어떤 제품이 맞는지는 흡입력 숫자만으로 정하기 어렵습니다. 무게와 먼지통까지 함께 보고 싶다면 아래 글을 참고해 보세요.</p>
 <p style="text-align:center;margin:14px 0"><a href="https://blog.naver.com/topclassbiz/224485177843" target="_blank" rel="noopener nofollow">무선청소기 추천, 흡입력만 보면 될까? 무게·배터리·먼지통까지 고르는 기준 7가지 (네이버 블로그)</a></p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">배터리를 바꿔도 흡입력이 안 돌아온다면 본체 교체 비용과 비교해 볼 때입니다.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6bOFZIGG" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 무선 스틱청소기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>정품 배터리 vs 호환 배터리 선택 기준</h2>
 <p>배터리 수명이 다해 교체할 때 인터넷에서 반값에 파는 호환(사제) 배터리를 살지 고민하게 됩니다. 단순 셀 용량만 볼 것이 아니라, <strong>배터리 보호 회로(BMS)의 과충전·과온도 차단 기능</strong>이 검증된 제품인지 KC 안전 인증을 반드시 확인해야 충전 중 화재 위험을 피할 수 있습니다.</p>
 `,

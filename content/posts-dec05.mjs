@@ -21,6 +21,9 @@ export const dec05Posts = [
   <p style="margin:0">① 한 달 추가 사용량(kWh) = 켠 면의 W 합 ÷ 1000 × 하루 시간 × 30일입니다.<br>② 12월 주택용 저압은 200kWh, 400kWh에서 구간이 바뀌고, 400kWh를 넘으면 기본요금이 7,300원, 단가가 307.3원으로 오릅니다.<br>③ 오방난로는 면을 골라 켤 수 있으니, 혼자 있을 때 한 면만 켜는 습관이 요금을 가장 크게 줄입니다.</p>
 </div>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">오방난로는 면별 소비전력과 넘어짐 차단 기능을 상세 사양에서 확인하세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6l2uzzYi" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 오방향 전기난로 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>오방난로 소비전력은 몇 W인가요?</h2>
 <p>오방난로는 앞뒤좌우와 윗면, 다섯 방향에 발열체를 둔 전기난로입니다. 신일전자가 공개한 원통형 오방난로(SEH-HW2800HS, SEH-KR2825B) 사용설명서에는 옆면 한 면이 700W, 윗면이 500W로 적혀 있고, 각 면을 따로 켜고 끌 수 있습니다. 제품 정보에 표기된 최대 소비전력은 2,800W입니다. 신일 2025년 겨울 카탈로그에는 석영관 히터 SEH-Y1850EM이 1,850W로 실려 있습니다.</p>
 <p>즉 오방난로는 "몇 W짜리 제품"이라기보다 "몇 면을 켜느냐"에 따라 700W에서 2,000W대까지 오르내리는 난방기입니다. 내 제품의 면당 W는 설명서의 제품 사양이나 본체 뒷면 정격 라벨에서 확인하세요. 계산은 그 숫자로 시작합니다.</p>
@@ -70,6 +73,9 @@ export const dec05Posts = [
 <p>살 때는 KC 인증 표시와 과열 방지, 전도 안전장치 유무를 상세페이지에서 확인하세요. 공정거래위원회와 한국소비자원은 2025년 12월 겨울철 난방용품 주의보에서 KC 인증 제품을 고르고, 장시간 사용을 피하며, 쓰지 않을 때는 플러그를 뽑아 두라고 당부했습니다. 220V에서 2,000W를 쓰면 약 9.1A가 흐르니, 다른 고전력 가전과 한 멀티탭에 같이 꽂지 않는 것이 기본입니다.</p>
 <p>온풍기와 비교하고 싶다면 <a href="/guide/home-fan-heater-electricity-cost/">가정용 온풍기 전기세 글</a>을, 욕실 난방 요금이 궁금하다면 <a href="/guide/bathroom-heater-electricity-cost/">욕실 온풍기 전기세 글</a>을 이어서 보세요. 계산 기본식은 <a href="/guide/electricity-cost/">가전 전기요금 계산법</a>에 있습니다.</p>
 
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">오방난로는 면별 소비전력과 넘어짐 차단 기능을 상세 사양에서 확인하세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6l2uzzYi" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 오방향 전기난로 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>결론</h2>
 <p>오방난로 전기세는 켠 면의 W 합과 하루 사용 시간으로 추가 kWh를 구하고, 그 양을 평소 사용량에 더해 누진 구간에 넣으면 나옵니다. 2,000W를 하루 8시간 주 난방처럼 쓰면 한 달 십몇만 원이 늘지만, 한 면만 켜서 보조로 쓰면 증가폭이 몇 분의 일로 줄어듭니다.</p>
 <div class="box tip">

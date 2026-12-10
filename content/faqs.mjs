@@ -2,6 +2,7 @@ import { faqsDec02A } from './faqs-dec02-a.mjs';
 import { faqsDec02B } from './faqs-dec02-b.mjs';
 import { faqsDec02C } from './faqs-dec02-c.mjs';
 import { faqsDec05 } from './faqs-dec05.mjs';
+import { faqsDec10 } from './faqs-dec10.mjs';
 
 // slug → 자주 묻는 질문. 검색에서 실제로 붙는 질의를 다루고,
 // 본문에서 못 다룬 실질 정보를 담는다. FAQPage 구조화 데이터로도 쓰인다.
@@ -1076,4 +1077,4 @@ export const faqs = {
   ],
 };
 
-Object.assign(faqs, faqsDec02A, faqsDec02B, faqsDec02C, faqsDec05);
+Object.assign(faqs, faqsDec02A, faqsDec02B, faqsDec02C, faqsDec05, faqsDec10);
