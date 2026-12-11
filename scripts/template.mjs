@@ -9,8 +9,10 @@ export const CSS = `
 /* 노써치식 헤더·하단 탭 (2026-12-11) */
 .nsh{background:#fff;border-bottom:1px solid #eef0f3;position:sticky;top:0;z-index:30}
 .nsh .wrap{display:flex;align-items:center;gap:14px;min-height:58px}
-.logo{display:flex;align-items:center;gap:7px;color:#111827;font-weight:900;font-size:17px;letter-spacing:-.03em;white-space:nowrap;flex:0 0 auto}
-.logo i{font-style:normal;width:28px;height:28px;border-radius:8px;background:#2563eb;color:#fff;display:grid;place-items:center;font-size:15px}
+.logo{display:flex;align-items:center;color:#111827;white-space:nowrap;flex:0 0 auto;line-height:1}
+.logo .wm{font-weight:900;font-size:24px;letter-spacing:-.07em;color:#111827;position:relative;padding-right:7px}
+.logo .wm em{font-style:normal;color:#2563eb}
+.logo .wm::after{content:"";position:absolute;right:0;top:2px;width:6px;height:6px;border-radius:50%;background:#2563eb}
 .logo:hover{text-decoration:none}
 .sch{flex:1;display:flex;align-items:center;background:#f3f4f6;border-radius:999px;padding:0 6px 0 16px;max-width:520px;min-width:0}
 .sch input{flex:1;border:0;background:transparent;font:inherit;font-size:14px;padding:10px 0;outline:0;min-width:0}
@@ -24,8 +26,8 @@ export const CSS = `
 .btab a.on{color:#111827}
 .btab a:hover{text-decoration:none}
 body{padding-bottom:70px}
-@media(min-width:900px){.tnav{display:flex}.btab{display:none}body{padding-bottom:0}.logo{font-size:19px}}
-@media(max-width:520px){.logo b{display:none}}
+@media(min-width:900px){.tnav{display:flex}.btab{display:none}body{padding-bottom:0}.logo .wm{font-size:26px}}
+@media(max-width:520px){.logo .wm{font-size:22px}}
 .fico{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 18px}
 .fico a{display:flex;flex-direction:column;align-items:center;gap:4px;background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:12px 4px;font-size:12px;font-weight:700;color:#374151}
 .fico a span{font-size:20px}
@@ -309,7 +311,7 @@ export function header(activeCat, tab) {
   const nav = [['home', '/', '홈'], ['category', '/category/', '카테고리'], ['guide', '/contents/guide/', '구매가이드'], ['store', '/store/', '스토어']];
   return `
 <header class="nsh"><div class="wrap wide">
-  <a class="logo" href="/" aria-label="${esc(SITE.name)} 홈"><i aria-hidden="true">가</i><b>${esc(SITE.name)}</b></a>
+  <a class="logo" href="/" aria-label="가비랩 ${esc(SITE.name)} 홈"><span class="wm" aria-hidden="true">가비<em>랩</em></span></a>
   <form class="sch" action="/search/" role="search"><input name="q" type="search" placeholder="어떤 가전을 찾고 계세요?" aria-label="검색어"><button aria-label="검색">${ICON.search}</button></form>
   <nav class="tnav">${nav.map(([k, h, n]) => `<a href="${h}"${t === k ? ' class="on"' : ''}>${n}</a>`).join('')}</nav>
 </div></header>${showCatbar ? `
