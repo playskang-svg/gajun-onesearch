@@ -128,25 +128,44 @@ export function card(slug, opts = {}) {
 </div>`;
 }
 
-/** 글 맨 위 상품 사진 갤러리: 대표 상품 큰 사진 + 사진 바로 밑 '리뷰 보러가기', 이어서 나머지 후보 사진 타일 */
+/** 별점 분포(최고100·좋음75·보통50·별로25·나쁨0) 가중 평균 만족도 점수 */
+export function score(slug) {
+  const st = PINDA_REVIEWS[slug]?.stars;
+  if (!st) return null;
+  const w = { 최고: 100, 좋음: 75, 보통: 50, 별로: 25, 나쁨: 0 };
+  let sum = 0, n = 0;
+  for (const [k, v] of Object.entries(st)) { sum += (w[k] ?? 50) * v; n += v; }
+  return n ? Math.round(sum / n) : null;
+}
+
+/** 글 맨 위 히어로 (노써치 상품 상세 상단식): 큰 제품 사진 + 이름·가격대·만족도·순위 + 버튼, 아래에 함께 비교한 모델 */
 export function hero(slugs) {
   const list = (Array.isArray(slugs) ? slugs : [slugs]).map(product);
   const p = list[0];
+  const sc = score(p.slug);
+  const same = PINDA_PRODUCTS.filter((x) => x.category === p.category);
+  const sRank = [...same].sort((x, y) => (score(y.slug) ?? 0) - (score(x.slug) ?? 0)).findIndex((x) => x.slug === p.slug) + 1;
   const tiles = list
     .slice(1, 3)
     .map(
-      (q) => `<div class="ht"><a href="${q.coupangUrl}" target="_blank" rel="${REL}"><img src="${PINDA}${q.image}" alt="${esc(q.name)}" width="180" height="180" loading="lazy"></a><b>${esc(q.brand)} ${esc(q.model)}</b><span>${priceBand(q.salePrice)} · ★ ${q.rating}</span><a class="buy sm" href="${q.coupangUrl}" target="_blank" rel="${REL}">리뷰 보러가기</a></div>`
+      (q) => `<a class="phx-o" href="/product/${q.slug}/"><span class="phx-oi"><img src="${PINDA}${q.image}" alt="${esc(q.name)}" width="88" height="88" loading="lazy"></span><span class="phx-ob"><small>${esc(q.brand)}</small><b>${esc(q.model)}</b><span>${priceBand(q.salePrice)} · ★ ${q.rating}${score(q.slug) != null ? ` · ${score(q.slug)}점` : ''}</span></span></a>`
     )
     .join('');
-  return `<section class="phero" aria-label="이 글의 추천 상품 사진">
-  <div class="hmain">
-    <span class="hbadge">이 글의 추천</span>
-    <a href="${p.coupangUrl}" target="_blank" rel="${REL}"><img src="${PINDA}${p.image}" alt="${esc(p.name)}" width="480" height="480" fetchpriority="high"></a>
-    <a class="buy hero-btn" href="${p.coupangUrl}" target="_blank" rel="${REL}">리뷰 보러가기 <span aria-hidden="true">→</span></a>
-    <div class="hcap"><b>${esc(p.name)}</b><span>${priceBand(p.salePrice)} · ★ ${p.rating} · 구매후기 ${fmt(p.reviewCount)}개 (${dateKo(p.verifiedAt)} 확인)</span></div>
+  return `<section class="phx" aria-label="이 글의 추천 상품">
+  <div class="phx-top">
+    <a class="phx-img" href="/product/${p.slug}/"><span class="phx-badge">이 글의 추천</span><img src="${PINDA}${p.image}" alt="${esc(p.name)}" width="360" height="360" fetchpriority="high"></a>
+    <div class="phx-info">
+      <small class="phx-br">${esc(p.brand)}</small>
+      <b class="phx-name">${esc(p.name)}</b>
+      <div class="phx-price">${priceBand(p.salePrice)} <small>${dateKo(p.verifiedAt)} 확인</small></div>
+      <div class="phx-stat">★ ${p.rating} · 구매후기 ${fmt(p.reviewCount)}개</div>
+      <div class="phx-rank">${sc != null ? `<span><small>만족도</small><b>${sc}점</b></span><span><small>만족도 순위</small><b>${sRank}위</b></span>` : ''}<span><small>판매량</small><b>${p.rank}위</b></span></div>
+      <a class="buy phx-btn" href="${p.coupangUrl}" target="_blank" rel="${REL}">리뷰 보러가기 <span aria-hidden="true">→</span></a>
+      <a class="phx-more" href="/product/${p.slug}/">스펙·후기 분석 자세히 보기 ›</a>
+    </div>
   </div>
-  ${tiles ? `<div class="htiles">${tiles}</div>` : ''}
-  <p class="hero-ad">쿠팡 파트너스 활동으로 일정액의 수수료를 받을 수 있습니다.</p>
+  ${tiles ? `<div class="phx-others"><p>함께 비교한 모델</p><div class="phx-ol">${tiles}</div></div>` : ''}
+  <p class="phx-ad">쿠팡 파트너스 활동으로 일정액의 수수료를 받을 수 있습니다.</p>
 </section>`;
 }
 

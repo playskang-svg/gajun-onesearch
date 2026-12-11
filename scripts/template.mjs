@@ -1,10 +1,36 @@
+import { NS_CSS } from './ns-css.mjs';
 import { SITE, CATEGORIES } from '../content/site.mjs';
 import { SRC, POST_SOURCES, CHECKED, CHECKED_LABEL } from '../content/sources.mjs';
 
-const esc = (s) =>
+export const esc = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 export const CSS = `
+/* 노써치식 헤더·하단 탭 (2026-12-11) */
+.nsh{background:#fff;border-bottom:1px solid #eef0f3;position:sticky;top:0;z-index:30}
+.nsh .wrap{display:flex;align-items:center;gap:14px;min-height:58px}
+.logo{display:flex;align-items:center;gap:7px;color:#111827;font-weight:900;font-size:17px;letter-spacing:-.03em;white-space:nowrap;flex:0 0 auto}
+.logo i{font-style:normal;width:28px;height:28px;border-radius:8px;background:#2563eb;color:#fff;display:grid;place-items:center;font-size:15px}
+.logo:hover{text-decoration:none}
+.sch{flex:1;display:flex;align-items:center;background:#f3f4f6;border-radius:999px;padding:0 6px 0 16px;max-width:520px;min-width:0}
+.sch input{flex:1;border:0;background:transparent;font:inherit;font-size:14px;padding:10px 0;outline:0;min-width:0}
+.sch button{border:0;background:transparent;color:#374151;cursor:pointer;padding:6px;display:grid;place-items:center}
+.tnav{display:none;gap:4px;margin-left:auto}
+.tnav a{padding:8px 12px;border-radius:10px;font-weight:800;font-size:14px;color:#4b5563}
+.tnav a.on{color:#2563eb;background:#eff6ff}
+.tnav a:hover{text-decoration:none;background:#f3f4f6}
+.btab{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid #e5e7eb;display:grid;grid-template-columns:repeat(4,1fr);padding:6px 0 calc(6px + env(safe-area-inset-bottom))}
+.btab a{display:flex;flex-direction:column;align-items:center;gap:2px;color:#9ca3af;font-size:11px;font-weight:700}
+.btab a.on{color:#111827}
+.btab a:hover{text-decoration:none}
+body{padding-bottom:70px}
+@media(min-width:900px){.tnav{display:flex}.btab{display:none}body{padding-bottom:0}.logo{font-size:19px}}
+@media(max-width:520px){.logo b{display:none}}
+.fico{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 18px}
+.fico a{display:flex;flex-direction:column;align-items:center;gap:4px;background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:12px 4px;font-size:12px;font-weight:700;color:#374151}
+.fico a span{font-size:20px}
+.fico a:hover{text-decoration:none;border-color:#93c5fd}
+
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:#f8f9fa;color:#1f2937;font-family:Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.75;font-size:16px;overflow-wrap:break-word}
@@ -241,7 +267,7 @@ footer .fnav a{color:#4b5563;font-weight:600}
 }
 `;
 
-function head({ title, description, canonical, keywords, noindex = false, type = 'article' }) {
+export function head({ title, description, canonical, keywords, noindex = false, type = 'article' }) {
   return `<!doctype html>
 <html lang="ko">
 <head>
@@ -268,37 +294,43 @@ ${noindex ? '' : '<script async src="https://pagead2.googlesyndication.com/pagea
 <link rel="alternate" type="application/rss+xml" title="가전비교연구소 RSS" href="${SITE.domain}/rss.xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
-<style>${CSS}</style>
+<style>${CSS}${NS_CSS}</style>
 </head>
 <body><a class="skip-link" href="#main-content">본문 바로가기</a>`;
 }
 
-function header(activeCat) {
+export function header(activeCat, tab) {
+  const t = tab || (activeCat === 'home' ? 'home' : activeCat === 'hub' || CATEGORIES.some((c) => c.id === activeCat) ? 'guide' : '');
   const cats = CATEGORIES.map(
     (c) =>
       `<a href="/guide/category/${c.id}/"${activeCat === c.id ? ' class="on"' : ''}>${esc(c.name)}</a>`
   ).join('');
+  const showCatbar = activeCat === 'hub' || CATEGORIES.some((c) => c.id === activeCat && tab === 'list');
+  const nav = [['home', '/', '홈'], ['category', '/category/', '카테고리'], ['guide', '/contents/guide/', '구매가이드'], ['store', '/store/', '스토어']];
   return `
-<div class="topbar"><div class="wrap wide">
-  <span class="t"><b>가전 꿀팁</b> 사용설명서와 공개 자료로 확인한 가전 관리·수명 정보</span>
-  <span class="meta">제조사 공개 사양 기준</span>
-</div></div>
-<header class="site"><div class="wrap wide">
-  <a class="brand" href="/">${esc(SITE.name)}<span>${esc(SITE.tagline)}</span></a>
-  <nav class="main">
-    <a href="/guide/"${activeCat === 'hub' ? ' style="color:#2563eb;background:#eff6ff"' : ''}>가전 꿀팁</a>
-    <a href="/compare/">비용 비교</a>
-    <a href="/guide/about/">사이트 소개</a>
-  </nav>
-</div></header>
+<header class="nsh"><div class="wrap wide">
+  <a class="logo" href="/" aria-label="${esc(SITE.name)} 홈"><i aria-hidden="true">가</i><b>${esc(SITE.name)}</b></a>
+  <form class="sch" action="/search/" role="search"><input name="q" type="search" placeholder="어떤 가전을 찾고 계세요?" aria-label="검색어"><button aria-label="검색">${ICON.search}</button></form>
+  <nav class="tnav">${nav.map(([k, h, n]) => `<a href="${h}"${t === k ? ' class="on"' : ''}>${n}</a>`).join('')}</nav>
+</div></header>${showCatbar ? `
 <div class="catbar"><div class="row">
   <a href="/guide/"${activeCat === 'hub' ? ' class="on"' : ''}>전체</a>${cats}
-</div></div>`;
+</div></div>` : ''}
+<nav class="btab" aria-label="하단 메뉴">${nav.map(([k, h, n]) => `<a href="${h}"${t === k ? ' class="on"' : ''}>${ICON[k]}<span>${n}</span></a>`).join('')}</nav>`;
 }
 
-function footer() {
+export const ICON = {
+  search: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
+  home: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>',
+  category: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>',
+  guide: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h11a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"/><path d="M8 8h6M8 12h6"/></svg>',
+  store: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16l-1.5 12a2 2 0 0 1-2 1.8h-9a2 2 0 0 1-2-1.8z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>',
+};
+
+export function footer() {
   return `
 <footer><div class="wrap wide">
+  <div class="fico"><a href="/guide/contact/"><span>💬</span>의견 보내기</a><a href="/guide/about/"><span>🔎</span>사이트 소개</a><a href="/guide/editorial/"><span>📐</span>평가 기준</a><a href="/guide/contact/"><span>✉️</span>제휴·문의</a></div>
   <div class="notice">${esc(SITE.affiliateNotice)} <a href="/guide/disclosure/">자세히 보기</a></div>
   <div class="fnav">
     <a href="/guide/">가전 꿀팁</a>
@@ -486,7 +518,7 @@ export function renderList({ title, description, canonical, heading, intro, grou
 
   return (
     head({ title, description, canonical, type: 'website' }) +
-    header(activeCat) +
+    header(activeCat, 'list') +
     `<main id="main-content"><div class="wrap wide">
   <h1>${esc(heading)}</h1>
   <div class="lead">${esc(intro)}</div>
@@ -535,7 +567,7 @@ export function renderHome({ categories, latest }) {
       canonical: `${SITE.domain}/`,
       type: 'website',
     }) +
-    header('hub') +
+    header('home') +
     `<main id="main-content"><div class="wrap wide home-intro">
   <h1>${esc(SITE.name)}</h1>
   <div class="lead">가전은 사는 순간보다 쓰는 기간이 훨씬 깁니다. 세탁기에서 쉰내가 날 때, 에어컨에서 물이 떨어질 때, 전기요금이 갑자기 오를 때 무엇부터 확인해야 하는지를 제조사 사용설명서와 공공기관 공개 자료를 근거로 정리합니다.</div>

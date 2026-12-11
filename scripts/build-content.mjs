@@ -10,6 +10,7 @@ import { REDIRECTS, isPublicPost } from '../content/publication.mjs';
 import { renderPost, renderList, renderPage, renderHome } from './template.mjs';
 import { toolsContent } from './tools-page.mjs';
 import { withPinda, visualize } from '../content/pinda-map.mjs';
+import { buildNs } from './ns-site.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = resolve(ROOT, 'dist');
@@ -124,17 +125,8 @@ if (existsSync(spaPath)) {
   if (!/noindex/.test(spa)) throw new Error('finder: noindex 삽입 실패 — index.html 구조가 바뀌었는지 확인');
   write('finder/index.html', spa);
 }
-const latestPosts = [...publicPosts].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6);
-write(
-  'index.html',
-  renderHome({
-    latest: latestPosts,
-    categories: CATEGORIES.map((cat) => {
-      const list = publicPosts.filter((p) => p.category === cat.id);
-      return { cat, posts: list.slice(0, 3), total: list.length };
-    }).filter((g) => g.total),
-  })
-);
+// 노써치식 홈·카테고리·허브 6탭·상품 상세·구매가이드·스토어 (홈 '/' 포함)
+const nsUrls = buildNs({ write, publicPosts });
 
 // ── sitemap.xml (앱 홈 + 허브 + 카테고리 + 글 + 정책)
 const today = new Date().toISOString().slice(0, 10);
@@ -149,6 +141,7 @@ const urls = [
   })),
   ...publicPosts.map((p) => ({ loc: `${SITE.domain}/guide/${p.slug}/`, pri: '0.8', freq: 'monthly' })),
   ...pages.map((p) => ({ loc: `${SITE.domain}/guide/${p.slug}/`, pri: '0.3', freq: 'yearly' })),
+  ...nsUrls,
 ];
 
 write(
