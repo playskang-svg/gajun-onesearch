@@ -11,6 +11,7 @@ import { renderPost, renderList, renderPage, renderHome } from './template.mjs';
 import { toolsContent } from './tools-page.mjs';
 import { withPinda, visualize } from '../content/pinda-map.mjs';
 import { buildNs } from './ns-site.mjs';
+import { addPhotos } from '../content/post-photos.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = resolve(ROOT, 'dist');
@@ -54,7 +55,7 @@ for (const post of posts.filter((p) => !redirected(p))) {
   const noindex = !publicPosts.includes(post);
   write(
     `guide/${post.slug}/index.html`,
-    unlinkHeld(renderPost(visualize(withPinda(post, publicSlugSet)), relatedFor(post), fig, faqs[post.slug] ?? [], { noindex }))
+    unlinkHeld(renderPost(addPhotos(visualize(withPinda(post, publicSlugSet))), relatedFor(post), fig, faqs[post.slug] ?? [], { noindex }))
   );
 }
 

@@ -229,4 +229,13 @@ i.rkt{font-style:normal;font-size:11px;color:#0ea5e9;font-weight:800}
 .mbt{height:6px;background:#e5e7eb;border-radius:999px;overflow:hidden}.mbt i{display:block;height:100%;background:#2563eb;border-radius:999px}
 .mbv{font-size:12px;font-weight:800;color:#1d4ed8;text-align:right}
 .mb small{grid-column:2/4;font-size:11px;color:#9ca3af;margin-top:-4px}
+.ckw{margin:2px 0 0;font-size:13px;color:#4b5563}
+.howto .hfit{display:grid;gap:10px;margin:10px 0}
+.howto .hfit>div{border:1px solid #e5e7eb;border-radius:10px;padding:12px 14px;background:#f8fafc}
+.howto .hfit b{display:block;font-size:15px;color:#111827}
+.howto .hfit p{margin:4px 0 0;font-size:14px;line-height:1.6;color:#374151}
+.howto .hskip{border-left:3px solid #f59e0b;padding:8px 12px;margin:10px 0;background:#fffbeb;border-radius:0 8px 8px 0}
+.howto .hskip ul{margin:6px 0 0;padding-left:18px;font-size:14px;line-height:1.6}
+.howto ol.hsteps{padding-left:20px;line-height:1.7}
+.howto ol.hsteps li{margin:6px 0}
 `;
