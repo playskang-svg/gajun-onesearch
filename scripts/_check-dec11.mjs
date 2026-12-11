@@ -27,7 +27,7 @@ for (const p of plan) {
   if (!post.title.replace(/\s+/g, '').includes(kw)) errs.push('제목에 키워드 없음');
   if (post.title.length > 60) errs.push('제목 60자 초과 ' + post.title.length);
   const t = text(post.body);
-  if (t.length < 3000) errs.push('본문 짧음 ' + t.length);
+  if (t.length < 1800) errs.push('본문 짧음 ' + t.length);
   if (!post.body.includes('class="picks"')) errs.push('picks 블록 없음');
   const buys = (post.body.match(/class="buy"/g) || []).length;
   if (buys < 5) errs.push('구매 버튼 적음 ' + buys);
@@ -44,8 +44,10 @@ for (const p of plan) {
   const fq = faqs[post.slug];
   if (!Array.isArray(fq) || fq.length < 3) errs.push('FAQ 3개 미만');
   // 중복 검사는 헬퍼가 만든 공통 블록(카드 묶음·버튼·TOP3 표)을 빼고 직접 쓴 문장만 본다
-  const own = text(post.body.replace(/<section class="picks"[\s\S]*?<\/section>/g, '').replace(/<p class="buy-wrap">[\s\S]*?<\/p>/g, '').replace(/<div class="tscroll"><table><tr><th>제품<\/th><th>가격대<\/th>[\s\S]*?<\/table><\/div>/g, '').replace(/<div class="pick[\s\S]*?<\/div>\s*<\/div>\s*<\/div>/g, ''));
-  if (own.length < 2500) errs.push('직접 쓴 본문 짧음 ' + own.length);
+  const own = text(post.body.replace(/<section class="picks"[\s\S]*?<\/section>/g, '').replace(/<p class="buy-wrap">[\s\S]*?<\/p>/g, '').replace(/<div class="tscroll"><table><tr><th>제품<\/th><th>가격대<\/th>[\s\S]*?<\/table><\/div>/g, '').replace(/<div class="pick[\s\S]*?<\/div>\s*<\/div>\s*<\/div>/g, '').replace(/<div class="rqs[\s\S]*?<\/blockquote><\/div>/g, ''));
+  if (own.length < 1300) errs.push('직접 쓴 본문 짧음 ' + own.length);
+  if (own.length > 2300) errs.push('직접 쓴 본문 김(2,300자 이하로 줄일 것) ' + own.length);
+  if (/<p>[^<]{260,}<\/p>/.test(post.body)) errs.push('260자 넘는 문단');
   bodies.push([post.slug, own]);
   console.log(errs.length ? 'FAIL' : 'ok  ', post.slug, '|', t.length + '자', '| 버튼', buys, '|', post.title, errs.length ? '\n     → ' + errs.join(', ') : '');
   if (errs.length) bad++;

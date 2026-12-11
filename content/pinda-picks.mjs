@@ -82,10 +82,22 @@ export function quotes(slug, opts = {}) {
   if (!r) return '';
   const one = (q, neg) =>
     `<blockquote class="rq${neg ? ' neg' : ''}"><p>“${esc(q.q)}”</p><cite>${neg ? '아쉬운 점 · ' : ''}쿠팡 구매자 · ${esc(q.date)}${q.opt ? ` · 옵션: ${esc(q.opt.length > 34 ? q.opt.slice(0, 34) + '…' : q.opt)}` : ''}</cite></blockquote>`;
-  const list = r.pos.slice(0, opts.max ?? 2).map((q) => one(q, false));
+  const list = r.pos.slice(0, opts.max ?? 3).map((q) => one(q, false));
   if (r.neg && opts.neg !== false) list.push(one(r.neg, true));
   if (!list.length) return '';
   return `<div class="rqs"><div class="rqs-h">실제 구매자 후기 원문</div>${list.join('')}</div>`;
+}
+
+/** 카드에 다 못 넣은 나머지 원문 후기 (본문 중간용). 없으면 빈 문자열 */
+export function moreQuotes(slug, title) {
+  const r = PINDA_REVIEWS[slug];
+  if (!r) return '';
+  const p = product(slug);
+  const one = (q, neg) =>
+    `<blockquote class="rq${neg ? ' neg' : ''}"><p>“${esc(q.q)}”</p><cite>${neg ? '아쉬운 점 · ' : ''}쿠팡 구매자 · ${esc(q.date)}</cite></blockquote>`;
+  const list = [...r.pos.slice(3).map((q) => one(q, false)), ...(r.neg2 ? [one(r.neg2, true)] : [])];
+  if (!list.length) return '';
+  return `<div class="rqs more"><div class="rqs-h">${esc(title || `${p.brand} ${p.model} 구매자 후기 원문 더 보기`)}</div>${list.join('')}</div>`;
 }
 
 /** 상품 카드 1개 (노써치식: 번호, 사진, 점수 막대, 한 줄 결론, 원문 후기, 리뷰 버튼) */
@@ -116,15 +128,26 @@ export function card(slug, opts = {}) {
 </div>`;
 }
 
-/** 글 맨 위 대표 상품 사진 + 사진 바로 밑 '리뷰 보러가기' 버튼 */
-export function hero(slug) {
-  const p = product(slug);
-  return `<figure class="phero">
-  <a href="${p.coupangUrl}" target="_blank" rel="${REL}"><img src="${PINDA}${p.image}" alt="${esc(p.name)}" width="320" height="320" fetchpriority="high"></a>
-  <figcaption><b>${esc(p.name)}</b><span>${priceBand(p.salePrice)} · ★ ${p.rating} · 구매후기 ${fmt(p.reviewCount)}개 (${dateKo(p.verifiedAt)} 확인)</span></figcaption>
-  <a class="buy hero-btn" href="${p.coupangUrl}" target="_blank" rel="${REL}">리뷰 보러가기 <span aria-hidden="true">→</span></a>
+/** 글 맨 위 상품 사진 갤러리: 대표 상품 큰 사진 + 사진 바로 밑 '리뷰 보러가기', 이어서 나머지 후보 사진 타일 */
+export function hero(slugs) {
+  const list = (Array.isArray(slugs) ? slugs : [slugs]).map(product);
+  const p = list[0];
+  const tiles = list
+    .slice(1, 3)
+    .map(
+      (q) => `<div class="ht"><a href="${q.coupangUrl}" target="_blank" rel="${REL}"><img src="${PINDA}${q.image}" alt="${esc(q.name)}" width="180" height="180" loading="lazy"></a><b>${esc(q.brand)} ${esc(q.model)}</b><span>${priceBand(q.salePrice)} · ★ ${q.rating}</span><a class="buy sm" href="${q.coupangUrl}" target="_blank" rel="${REL}">리뷰 보러가기</a></div>`
+    )
+    .join('');
+  return `<section class="phero" aria-label="이 글의 추천 상품 사진">
+  <div class="hmain">
+    <span class="hbadge">이 글의 추천</span>
+    <a href="${p.coupangUrl}" target="_blank" rel="${REL}"><img src="${PINDA}${p.image}" alt="${esc(p.name)}" width="480" height="480" fetchpriority="high"></a>
+    <a class="buy hero-btn" href="${p.coupangUrl}" target="_blank" rel="${REL}">리뷰 보러가기 <span aria-hidden="true">→</span></a>
+    <div class="hcap"><b>${esc(p.name)}</b><span>${priceBand(p.salePrice)} · ★ ${p.rating} · 구매후기 ${fmt(p.reviewCount)}개 (${dateKo(p.verifiedAt)} 확인)</span></div>
+  </div>
+  ${tiles ? `<div class="htiles">${tiles}</div>` : ''}
   <p class="hero-ad">쿠팡 파트너스 활동으로 일정액의 수수료를 받을 수 있습니다.</p>
-</figure>`;
+</section>`;
 }
 
 /** 본문 중간에 끼우는 작은 상품 띠 (사진 + 리뷰 버튼) */

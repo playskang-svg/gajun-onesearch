@@ -97,5 +97,5 @@ export function visualize(post) {
     done.add(hit);
     return sec.slice(0, i + 4) + '\n' + strip(hit) + '\n' + sec.slice(i + 4);
   });
-  return { ...post, hero: hero(slugs[0]), body: before + out.join('') };
+  return { ...post, hero: hero(slugs), body: before + out.join('') };
 }
