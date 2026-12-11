@@ -1,7 +1,7 @@
 // 기존 글(유입 상위 글 포함)에 가전핀다 TOP3 구매 카드와 같은 제품군 구매 가이드 링크를 붙인다.
 // 기존 글 파일을 고치지 않고 빌드할 때 본문 첫 h2 앞에 넣는다. (2026-12-11, GA4 28일 유입 페이지 기준)
 import fs from 'node:fs';
-import { picks } from './pinda-picks.mjs';
+import { picks, hero, strip, product } from './pinda-picks.mjs';
 
 // slug → [가전핀다 카테고리, 강조 상품 slug]
 export const PINDA_MAP = {
@@ -68,4 +68,34 @@ export function withPinda(post, publicSlugs) {
   const i = post.body.indexOf('<h2');
   const body = i < 0 ? post.body + block : post.body.slice(0, i) + block + post.body.slice(i);
   return { ...post, body };
+}
+
+/**
+ * 노써치식 시각화: 글 맨 위 대표 상품 사진 + '리뷰 보러가기', 본문 소제목 아래 상품 띠(사진+버튼).
+ * picks 블록이 있는 글에만 적용한다.
+ */
+export function visualize(post) {
+  const s = post.body.indexOf('<section class="picks"');
+  if (s < 0) return post;
+  const e = post.body.indexOf('</section>', s) + 10;
+  const slugs = [...new Set([...post.body.slice(s, e).matchAll(/gajun\.pinda\.kr\/review\/([a-z0-9-]+)/g)].map((x) => x[1]))];
+  if (!slugs.length) return post;
+  const before = post.body.slice(0, e);
+  const parts = post.body.slice(e).split(/(?=<h2)/);
+  const done = new Set();
+  const out = parts.map((sec) => {
+    if (done.size >= 3 || !sec.startsWith('<h2') || /결론|출처|자주 묻는/.test(sec.slice(0, 120))) return sec;
+    const txt = sec.replace(/<[^>]+>/g, ' ');
+    const hit = slugs.find((sl) => {
+      if (done.has(sl)) return false;
+      const p = product(sl);
+      return (p.model && txt.includes(p.model)) || txt.includes(p.brand);
+    });
+    if (!hit) return sec;
+    const i = sec.indexOf('</p>');
+    if (i < 0) return sec;
+    done.add(hit);
+    return sec.slice(0, i + 4) + '\n' + strip(hit) + '\n' + sec.slice(i + 4);
+  });
+  return { ...post, hero: hero(slugs[0]), body: before + out.join('') };
 }

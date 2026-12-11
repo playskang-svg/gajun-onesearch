@@ -9,7 +9,7 @@ import { faqs } from '../content/faqs.mjs';
 import { REDIRECTS, isPublicPost } from '../content/publication.mjs';
 import { renderPost, renderList, renderPage, renderHome } from './template.mjs';
 import { toolsContent } from './tools-page.mjs';
-import { withPinda } from '../content/pinda-map.mjs';
+import { withPinda, visualize } from '../content/pinda-map.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = resolve(ROOT, 'dist');
@@ -53,7 +53,7 @@ for (const post of posts.filter((p) => !redirected(p))) {
   const noindex = !publicPosts.includes(post);
   write(
     `guide/${post.slug}/index.html`,
-    unlinkHeld(renderPost(withPinda(post, publicSlugSet), relatedFor(post), fig, faqs[post.slug] ?? [], { noindex }))
+    unlinkHeld(renderPost(visualize(withPinda(post, publicSlugSet)), relatedFor(post), fig, faqs[post.slug] ?? [], { noindex }))
   );
 }
 

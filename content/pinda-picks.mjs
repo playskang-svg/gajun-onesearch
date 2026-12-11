@@ -2,6 +2,7 @@
 // 글 본문(템플릿 리터럴)에서 ${picks('humidifier', { focus: 'homeplanet-...' })} 처럼 쓴다.
 // 가격은 스냅샷 확인일 기준이라 '가격대'로만 보여 주고, 정확한 가격은 버튼에서 확인하게 한다.
 import { PINDA_PRODUCTS } from './pinda-products.mjs';
+import { PINDA_REVIEWS } from './pinda-reviews.mjs';
 
 const PINDA = 'https://gajun.pinda.kr';
 const REL = 'nofollow sponsored noopener';
@@ -64,25 +65,72 @@ export function bestLink(cat, text) {
   return `<a href="${PINDA}/best/${cat}" target="_blank" rel="noopener">${esc(text || `${PINDA_CATS[cat]} 판매량 TOP3 비교표`)}</a>`;
 }
 
-/** 상품 카드 1개 */
+/** 후기 설문 막대 (노써치식 점수 막대 대신 쿠팡 구매후기 1순위 응답 비율) */
+export function scoreBars(slug, max = 4) {
+  const r = PINDA_REVIEWS[slug];
+  if (!r || !r.surv.length) return '';
+  const rows = r.surv
+    .slice(0, max)
+    .map((s) => `<div class="sb"><span class="sb-l">${esc(s.q)}</span><span class="sb-t"><i style="width:${s.pct}%"></i></span><span class="sb-v">${s.pct}%</span><span class="sb-a">${esc(s.a)}</span></div>`)
+    .join('');
+  return `<div class="sbars" aria-label="구매후기 항목별 1순위 응답 비율">${rows}</div>`;
+}
+
+/** 구매자 후기 원문 인용 (원문 그대로) */
+export function quotes(slug, opts = {}) {
+  const r = PINDA_REVIEWS[slug];
+  if (!r) return '';
+  const one = (q, neg) =>
+    `<blockquote class="rq${neg ? ' neg' : ''}"><p>“${esc(q.q)}”</p><cite>${neg ? '아쉬운 점 · ' : ''}쿠팡 구매자 · ${esc(q.date)}${q.opt ? ` · 옵션: ${esc(q.opt.length > 34 ? q.opt.slice(0, 34) + '…' : q.opt)}` : ''}</cite></blockquote>`;
+  const list = r.pos.slice(0, opts.max ?? 2).map((q) => one(q, false));
+  if (r.neg && opts.neg !== false) list.push(one(r.neg, true));
+  if (!list.length) return '';
+  return `<div class="rqs"><div class="rqs-h">실제 구매자 후기 원문</div>${list.join('')}</div>`;
+}
+
+/** 상품 카드 1개 (노써치식: 번호, 사진, 점수 막대, 한 줄 결론, 원문 후기, 리뷰 버튼) */
 export function card(slug, opts = {}) {
   const p = product(slug);
-  const pros = (opts.pros || p.pros.slice(0, 2)).map((t) => `<li>${esc(noPrice(t))}</li>`).join('');
-  const con = noPrice(opts.con || p.cons[0]);
-  const why = opts.why ? `<p class="why"><b>이런 분께:</b> ${esc(opts.why)}</p>` : '';
+  const r = PINDA_REVIEWS[slug];
+  const why = opts.why ? `<p class="why"><b>이런 분께</b> ${esc(opts.why)}</p>` : '';
   const badge = opts.badge || `판매량 ${p.rank}위`;
+  const con = !r?.neg ? `<p class="pcon"><b>아쉬운 점</b> ${esc(noPrice(opts.con || p.cons[0]))}</p>` : '';
+  const no = opts.no ? `<div class="pk-no"><span>${opts.no}</span>${esc(opts.label || badge)}</div>` : '';
   return `<div class="pick${opts.top ? ' top' : ''}">
-  <a class="pimg" href="${p.coupangUrl}" target="_blank" rel="${REL}"><img src="${PINDA}${p.image}" alt="${esc(p.name)}" width="120" height="120" loading="lazy"></a>
-  <div class="pbody">
-    <div class="pbadge">${esc(badge)}</div>
-    <div class="pname">${esc(p.name)}</div>
-    <div class="pstat">${priceBand(p.salePrice)} · 별점 ${p.rating} · 구매후기 ${fmt(p.reviewCount)}개</div>
-    ${why}
-    <ul class="ppros">${pros}</ul>
-    <p class="pcon"><b>아쉬운 점:</b> ${esc(con)}</p>
-    <div class="pbtns"><a class="buy" href="${p.coupangUrl}" target="_blank" rel="${REL}">쿠팡 최저가·후기 보기</a><a class="rv" href="${PINDA}/review/${p.slug}" target="_blank" rel="noopener">상세 리뷰</a></div>
+  ${no}
+  <div class="pk-head">
+    <a class="pimg" href="${p.coupangUrl}" target="_blank" rel="${REL}"><img src="${PINDA}${p.image}" alt="${esc(p.name)}" width="132" height="132" loading="lazy"></a>
+    <div class="pbody">
+      <div class="pbadge">${esc(badge)}</div>
+      <div class="pname">${esc(p.name)}</div>
+      <div class="pprice">${priceBand(p.salePrice)}</div>
+      <div class="pstat"><span class="star">★ ${p.rating}</span> 구매후기 ${fmt(p.reviewCount)}개</div>
+    </div>
   </div>
+  ${scoreBars(slug)}
+  <p class="pk-line">${esc(noPrice(p.tagline))}</p>
+  ${why}
+  ${quotes(slug)}
+  ${con}
+  <div class="pbtns"><a class="buy" href="${p.coupangUrl}" target="_blank" rel="${REL}">리뷰 보러가기</a><a class="rv" href="${PINDA}/review/${p.slug}" target="_blank" rel="noopener">후기 분석 결과 보기</a></div>
 </div>`;
+}
+
+/** 글 맨 위 대표 상품 사진 + 사진 바로 밑 '리뷰 보러가기' 버튼 */
+export function hero(slug) {
+  const p = product(slug);
+  return `<figure class="phero">
+  <a href="${p.coupangUrl}" target="_blank" rel="${REL}"><img src="${PINDA}${p.image}" alt="${esc(p.name)}" width="320" height="320" fetchpriority="high"></a>
+  <figcaption><b>${esc(p.name)}</b><span>${priceBand(p.salePrice)} · ★ ${p.rating} · 구매후기 ${fmt(p.reviewCount)}개 (${dateKo(p.verifiedAt)} 확인)</span></figcaption>
+  <a class="buy hero-btn" href="${p.coupangUrl}" target="_blank" rel="${REL}">리뷰 보러가기 <span aria-hidden="true">→</span></a>
+  <p class="hero-ad">쿠팡 파트너스 활동으로 일정액의 수수료를 받을 수 있습니다.</p>
+</figure>`;
+}
+
+/** 본문 중간에 끼우는 작은 상품 띠 (사진 + 리뷰 버튼) */
+export function strip(slug) {
+  const p = product(slug);
+  return `<div class="pstrip"><a href="${p.coupangUrl}" target="_blank" rel="${REL}"><img src="${PINDA}${p.image}" alt="${esc(p.name)}" width="64" height="64" loading="lazy"></a><div><b>${esc(p.name)}</b><span>★ ${p.rating} · 구매후기 ${fmt(p.reviewCount)}개</span></div><a class="buy sm" href="${p.coupangUrl}" target="_blank" rel="${REL}">리뷰 보러가기</a></div>`;
 }
 
 /**
@@ -96,7 +144,7 @@ export function picks(cat, opts = {}) {
   const verified = dateKo(list[0].verifiedAt);
   const title = opts.title || `구매후기로 고른 ${PINDA_CATS[cat]} 판매량 TOP${list.length}`;
   const cards = list
-    .map((p, i) => card(p.slug, { top: i === 0, why: opts.whys?.[p.slug], badge: i === 0 && opts.focus ? opts.focusBadge || '이 글의 추천' : undefined }))
+    .map((p, i) => card(p.slug, { no: i + 1, top: i === 0, why: opts.whys?.[p.slug], badge: i === 0 && opts.focus ? opts.focusBadge || '이 글의 추천' : undefined, label: i === 0 && opts.focus ? opts.focusBadge || '이 글의 추천' : `판매량 ${p.rank}위` }))
     .join('\n');
   return `<section class="picks" aria-label="${esc(title)}">
   <div class="picks-h"><b>${esc(title)}</b><span>쿠팡 판매량순·구매후기 집계 (${verified} 확인)</span></div>
@@ -113,7 +161,7 @@ export function compareTable(cat, opts = {}) {
   const rows = list
     .map(
       (p) =>
-        `<tr><td><a href="${p.coupangUrl}" target="_blank" rel="${REL}">${esc(p.brand)} ${esc(p.model)}</a></td><td>${priceBand(p.salePrice)}</td><td>${p.rating}</td><td>${fmt(p.reviewCount)}개</td><td>${esc(noPrice(p.tagline))}</td></tr>`
+        `<tr><td><a class="tprod" href="${p.coupangUrl}" target="_blank" rel="${REL}"><img src="${PINDA}${p.image}" alt="" width="48" height="48" loading="lazy">${esc(p.brand)} ${esc(p.model)}</a></td><td>${priceBand(p.salePrice)}</td><td>${p.rating}</td><td>${fmt(p.reviewCount)}개</td><td>${esc(noPrice(p.tagline))}</td></tr>`
     )
     .join('');
   return `<div class="tscroll"><table><tr><th>제품</th><th>가격대</th><th>별점</th><th>후기 수</th><th>한 줄 특징</th></tr>${rows}</table></div>`;

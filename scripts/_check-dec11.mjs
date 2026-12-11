@@ -35,7 +35,8 @@ for (const p of plan) {
   if (!/<h2>결론<\/h2>/.test(post.body)) errs.push('결론 h2 없음');
   if (!/<h2>출처<\/h2>/.test(post.body)) errs.push('출처 h2 없음');
   if (/—/.test(post.title + post.body)) errs.push('em dash 사용');
-  if (/써\s?보니|써\s?봤|사용해\s?보니|직접\s?써/.test(t)) errs.push('체험담 표현');
+  // 구매자 원문 인용(blockquote.rq)은 출처를 밝힌 남의 말이므로 체험담 검사에서 뺀다
+  if (/써\s?보니|써\s?봤|사용해\s?보니|직접\s?써/.test(post.body.replace(/<blockquote class="rq[\s\S]*?<\/blockquote>/g, '').replace(/<[^>]+>/g, ' '))) errs.push('체험담 표현');
   const internal = [...post.body.matchAll(/href="\/guide\/([a-z0-9-]+)\/"/g)].map((m) => m[1]);
   const allPlan = JSON.parse(fs.readFileSync('content/_plan-dec11.json', 'utf8')).map((x) => x.slug);
   for (const s of internal) if (!existing.includes(s) && !allPlan.includes(s)) errs.push('없는 내부링크 ' + s);

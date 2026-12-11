@@ -91,9 +91,38 @@ table{width:100%;border-collapse:collapse;margin:0 0 22px;font-size:14px;backgro
 .pbtns a.buy:hover,a.buy:hover{background:#c2410c;text-decoration:none}
 .pbtns a.rv{background:#fff;color:#9a3412;border:1px solid #fdba74}
 .picks-more{font-size:13px;margin:4px 0 10px}
+.phero{margin:6px 0 18px;text-align:center;background:#fff;border:1px solid #fed7aa;border-radius:18px;padding:16px 14px 12px}
+.phero img{width:min(320px,80%);height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:12px}
+.phero figcaption{display:flex;flex-direction:column;gap:2px;margin:8px 0 10px}
+.phero figcaption b{font-size:16px}.phero figcaption span{font-size:13px;color:#6b7280}
+.phero .hero-btn{display:block;border-radius:12px;padding:14px 18px;font-weight:900;font-size:17px;box-shadow:0 4px 12px rgba(234,88,12,.25)}
+.phero .hero-ad{font-size:11px;color:#9ca3af;margin:8px 0 0}
+.pk-no{display:flex;align-items:center;gap:8px;font-weight:900;font-size:17px;margin:0 0 10px}
+.pk-no span{display:inline-grid;place-items:center;width:28px;height:28px;background:#111827;color:#fff;border-radius:6px;font-size:16px}
+.pick{display:block}.pk-no~.pk-head .pbadge{display:none}.pk-head{display:grid;grid-template-columns:132px 1fr;gap:14px;align-items:center}
+.pimg img{width:132px;height:132px;object-fit:contain}
+.pprice{font-size:18px;font-weight:900;margin:2px 0}.pstat .star{color:#f59e0b;font-weight:800}
+.sbars{margin:12px 0 6px;padding:10px 12px;background:#f9fafb;border-radius:12px}
+.sb{display:grid;grid-template-columns:78px 1fr 38px;gap:8px;align-items:center;font-size:13px;margin:5px 0}
+.sb-l{font-weight:700;color:#374151;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sb-t{height:9px;background:#e5e7eb;border-radius:9px;overflow:hidden}.sb-t i{display:block;height:100%;background:linear-gradient(90deg,#fb923c,#ea580c);border-radius:9px}
+.sb-v{font-weight:800;text-align:right}.sb-a{grid-column:2/4;font-size:11px;color:#9ca3af;margin-top:-4px}
+.pk-line{font-weight:900;font-size:16px;line-height:1.45;margin:12px 0 6px}
+.rqs{margin:10px 0}.rqs-h{font-size:12px;font-weight:800;color:#9a3412;margin:0 0 6px}
+.rq{margin:0 0 8px;padding:10px 12px;background:#fff7ed;border-left:4px solid #fb923c;border-radius:0 12px 12px 0}
+.rq p{margin:0;font-size:14.5px;line-height:1.6}.rq cite{display:block;margin-top:4px;font-size:11.5px;color:#9ca3af;font-style:normal}
+.rq.neg{background:#f3f4f6;border-left-color:#9ca3af}
+.pbtns{display:grid;grid-template-columns:1fr;gap:8px;margin-top:10px}.pbtns a{text-align:center;padding:13px 10px;font-size:16px}
+.pbtns a.rv{background:#fff;border:1.5px solid #ea580c;color:#ea580c}
+.pstrip{display:grid;grid-template-columns:64px 1fr auto;gap:10px;align-items:center;border:1px solid #fed7aa;background:#fffaf5;border-radius:14px;padding:10px;margin:14px 0}
+.pstrip img{width:64px;height:64px;object-fit:contain;border-radius:8px;background:#fff}
+.pstrip b{display:block;font-size:14px;line-height:1.35}.pstrip span{font-size:12px;color:#6b7280}
+.pstrip a.buy.sm{border-radius:10px;padding:10px 12px;font-weight:800;font-size:13px;white-space:nowrap}
+a.tprod{display:flex;align-items:center;gap:8px}a.tprod img{width:48px;height:48px;object-fit:contain;flex:none}
+@media(max-width:520px){.pk-head{grid-template-columns:104px 1fr}.pimg img{width:104px;height:104px}.pstrip{grid-template-columns:56px 1fr}.pstrip a.buy.sm{grid-column:1/3;text-align:center}}
 .buy-wrap{text-align:center;margin:20px 0}
 .buy-wrap a.buy{display:inline-block;border-radius:12px;padding:14px 22px;font-weight:900;font-size:16px;box-shadow:0 4px 12px rgba(234,88,12,.25)}
-@media(max-width:520px){.pick{grid-template-columns:84px 1fr;gap:10px;padding:12px}.pimg img{width:84px;height:84px}.pname{font-size:15px}.buy-wrap a.buy{display:block}}
+@media(max-width:520px){.pick{padding:12px}.pname{font-size:15px}.buy-wrap a.buy{display:block}}
 
 th,td{border:1px solid #e5e7eb;padding:9px 11px;text-align:left;vertical-align:top}
 th{background:#f9fafb;font-weight:800;white-space:nowrap}
@@ -404,6 +433,7 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
       post.date
     )} 작성</span>${post.reviewed ? `<span>${esc(post.reviewed)} 내용 수정</span>` : ''}<a href="/guide/editorial/">가전비교연구소 · 편집 기준</a></div>
   <h1>${esc(post.title)}</h1>
+  ${post.hero || ''}
   <div class="lead">${esc(post.summary)}</div>
   ${affiliateTop(post.body)}
   <div class="box tip" aria-label="글 검증 정보">
