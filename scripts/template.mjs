@@ -68,6 +68,33 @@ table{width:100%;border-collapse:collapse;margin:0 0 22px;font-size:14px;backgro
 .tool-result:not(:empty){background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px;margin:0 0 22px}
 .home-intro p{font-size:16px}
 @media(max-width:640px){.tool-columns{grid-template-columns:1fr}}
+/* 가전핀다 TOP3 구매 카드 (2026-12-11) */
+.picks{border:2px solid #fdba74;background:#fff7ed;border-radius:16px;padding:14px 14px 6px;margin:0 0 26px}
+.picks-h{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;margin:0 0 6px}
+.picks-h b{font-size:17px;color:#9a3412}
+.picks-h span{font-size:12px;color:#9a3412;opacity:.8}
+.picks-ad{font-size:12px;color:#6b7280;margin:0 0 12px;line-height:1.5}
+.pick{display:grid;grid-template-columns:110px 1fr;gap:14px;background:#fff;border:1px solid #fed7aa;border-radius:14px;padding:14px;margin:0 0 12px}
+.pick.top{border:2px solid #f97316;box-shadow:0 4px 14px rgba(249,115,22,.15)}
+.pimg img{width:110px;height:110px;object-fit:contain;border-radius:10px;background:#fff;display:block}
+.pbadge{display:inline-block;background:#f97316;color:#fff;font-size:12px;font-weight:800;border-radius:999px;padding:2px 10px;margin:0 0 6px}
+.pick:not(.top) .pbadge{background:#fff;color:#c2410c;border:1px solid #fdba74}
+.pname{font-weight:900;font-size:16px;line-height:1.4;color:#111827;margin:0 0 4px}
+.pstat{font-size:13px;color:#b45309;font-weight:700;margin:0 0 8px}
+.pick .why{font-size:14px;margin:0 0 6px}
+.ppros{margin:0 0 6px;padding-left:18px;font-size:14px}
+.ppros li{margin:0 0 3px}
+.pcon{font-size:13px;color:#6b7280;margin:0 0 10px}
+.pbtns{display:flex;gap:8px;flex-wrap:wrap}
+.pbtns a{border-radius:10px;padding:10px 14px;font-weight:800;font-size:14px;text-decoration:none}
+.pbtns a.buy,a.buy{background:#ea580c;color:#fff}
+.pbtns a.buy:hover,a.buy:hover{background:#c2410c;text-decoration:none}
+.pbtns a.rv{background:#fff;color:#9a3412;border:1px solid #fdba74}
+.picks-more{font-size:13px;margin:4px 0 10px}
+.buy-wrap{text-align:center;margin:20px 0}
+.buy-wrap a.buy{display:inline-block;border-radius:12px;padding:14px 22px;font-weight:900;font-size:16px;box-shadow:0 4px 12px rgba(234,88,12,.25)}
+@media(max-width:520px){.pick{grid-template-columns:84px 1fr;gap:10px;padding:12px}.pimg img{width:84px;height:84px}.pname{font-size:15px}.buy-wrap a.buy{display:block}}
+
 th,td{border:1px solid #e5e7eb;padding:9px 11px;text-align:left;vertical-align:top}
 th{background:#f9fafb;font-weight:800;white-space:nowrap}
 
@@ -178,7 +205,7 @@ function head({ title, description, canonical, keywords, noindex = false, type =
 <head>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-EZ5BGF36SW"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EZ5BGF36SW');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EZ5BGF36SW');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href||'';var t=/link\.coupang\.com|coupang\.com/.test(h)?'coupang':/gajun\.pinda\.kr/.test(h)?'pinda':/naver\.me|smartstore|shopping\.naver|brandconnect/.test(h)?'naver':'';if(!t)return;gtag('event','affiliate_click',{link_type:t,link_url:h,link_text:(a.innerText||a.getAttribute('aria-label')||'').trim().slice(0,80),page_path:location.pathname,transport_type:'beacon'});},true);</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="naver-site-verification" content="a87b8613b42ab0b92255599ec27bd41b66770f9f">
