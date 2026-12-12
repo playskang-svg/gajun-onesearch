@@ -75,6 +75,7 @@ p{margin:0 0 15px}
 ul,ol{margin:0 0 15px;padding-left:22px}
 li{margin:0 0 7px}
 .lead{font-size:17px;color:#374151;background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:16px 18px;margin:0 0 26px}
+.lead .tldr{display:block;font-size:13px;color:#2563eb;margin-bottom:4px}
 .meta{color:#6b7280;font-size:13px;margin:0 0 22px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .chip{background:#eff6ff;color:#1d4ed8;border:1px solid #dbeafe;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700}
 .box{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;margin:0 0 22px}
@@ -411,6 +412,14 @@ function affiliateTop(body) {
   return `<div class="notice" role="note"><strong>제휴 고지</strong> — 이 글에는 ${prog} 제휴 링크가 포함되어 있으며, 링크를 통해 구매하시면 사이트가 일정액의 수수료를 받을 수 있습니다. 수수료는 구매 가격에 영향을 주지 않으며 글의 결론에도 영향을 주지 않습니다. <a href="/guide/disclosure/">자세히 보기</a></div>`;
 }
 
+/** 작성자·발행일·업데이트일 (E-E-A-T). 자체 측정이 아니라는 사이트 소개의 원칙과 맞춘다. */
+function byline(iso, modIso) {
+  return `<div class="box byline" aria-label="작성자 정보">
+  <p style="margin:0 0 6px"><strong>작성</strong> <a href="/guide/about/">가전비교연구소 편집팀</a> — 제조사 공개 사양과 공공기관 자료를 1차 근거로 가전 선택·관리 기준을 정리합니다. 자체 측정 값이 아니며, 기준은 <a href="/guide/editorial/">편집 원칙</a>에 밝혔습니다.</p>
+  <p style="margin:0"><strong>최초 발행일</strong> <time datetime="${iso}">${iso}</time> · <strong>최종 업데이트</strong> <time datetime="${modIso}">${modIso}</time></p>
+</div>`;
+}
+
 /** 글 상세 페이지 */
 export function renderPost(post, related = [], figure = '', faqList = [], options = {}) {
   const url = `${SITE.domain}/guide/${post.slug}/`;
@@ -427,7 +436,11 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
 
   const iso = post.date.replace(/\./g, '-');
   const hasSources = Boolean(post.sources?.length || (POST_SOURCES[post.slug] ?? []).length);
-  const modIso = post.reviewed ?? (hasSources && CHECKED > iso ? CHECKED : iso);
+  // reviewed 는 '2026년 12월 2일' 형식이라 구조화 데이터용 ISO 날짜로 바꾼다
+  const reviewedIso = post.reviewed
+    ? post.reviewed.replace(/(\d{4})\D+(\d{1,2})\D+(\d{1,2})\D*/, (_, y, m, d) => `${y}-${m.padStart(2, '0')}-${d.padStart(2, '0')}`)
+    : null;
+  const modIso = reviewedIso ?? (hasSources && CHECKED > iso ? CHECKED : iso);
   const graph = [
     {
       '@type': 'Article',
@@ -481,7 +494,7 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
     )} 작성</span>${post.reviewed ? `<span>${esc(post.reviewed)} 내용 수정</span>` : ''}<a href="/guide/editorial/">가전비교연구소 · 편집 기준</a></div>
   <h1>${esc(post.title)}</h1>
   ${post.hero || ''}
-  <div class="lead">${esc(post.summary)}</div>
+  <div class="lead" role="note" aria-label="핵심 요약"><strong class="tldr">핵심 요약</strong> ${esc(post.summary)}</div>
   ${affiliateTop(post.body)}
   <div class="box tip" aria-label="글 검증 정보">
     <div class="bt">${hasSources ? '확인한 출처와 확인일' : '이 글의 기준'}</div>
@@ -494,6 +507,7 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
   ${markSponsored(insertFigure(post.body, figure))}
   ${faqSection(faqList)}
   ${sourcesSection(post)}
+  ${byline(iso, modIso)}
   ${rel}
 </div></main>` +
     `<script type="application/ld+json">${JSON.stringify(ld)}</script>` +

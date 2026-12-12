@@ -43,6 +43,7 @@ export const cleanerPosts = [
   },
   {
     slug: 'cordless-vacuum-battery',
+    reviewed: '2026년 12월 12일',
     category: 'cleaner',
     date: '2026.09.09',
     keywords: ['무선청소기배터리', '다이슨배터리수명', '무선청소기흡입력', '청소기모터헤드', '배터리교체'],
@@ -56,14 +57,15 @@ export const cleanerPosts = [
 
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">배터리를 바꿔도 흡입력이 안 돌아온다면 본체 교체 비용과 비교해 볼 때입니다.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6bOFZIGG" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 무선 스틱청소기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
-<h2>배터리 수명을 갉아먹는 치명적인 3가지 습관</h2>
+<h2>무선청소기 배터리 수명을 줄이는 습관은 무엇인가요?</h2>
+<p>터보 모드를 늘 쓰는 것, 청소 직후 뜨거운 상태로 바로 충전하는 것, 0%까지 방전시켜 두는 것 세 가지입니다. 셋 모두 리튬이온 배터리에 열이나 과방전 부담을 줍니다.</p>
 <ul>
   <li><strong>1. 터보(맥스/부스트) 모드 상시 사용</strong> — 일반 모드는 15~20A의 전류를 쓰지만, 터보 모드는 순간 30~40A의 고전류를 냅니다. 이때 배터리 내부 온도가 60℃ 이상으로 올라가고, 고열은 리튬이온 전극을 영구 손상시킵니다.</li>
   <li><strong>2. 청소 직후 뜨거운 상태에서 바로 충전 거치</strong> — 모터와 배터리가 달아오른 상태에서 충전하면 배터리 열화가 3배 빨라집니다. <strong>청소 후 10~15분 식힌 뒤</strong> 거치대에 꽂으세요.</li>
   <li><strong>3. 완전 방전(0%) 방치</strong> — 리튬이온은 전압이 2.5V 이하로 떨어지는 과방전 상태가 되면 셀이 영구 손상됩니다. 청소기가 스스로 꺼질 때까지 쓰지 마세요.</li>
 </ul>
 
-<h2>흡입력이 약해지고 컥컥거리며 멈출 때</h2>
+<h2>흡입력이 약해지고 컥컥거리며 멈추면 배터리 문제인가요?</h2>
 <p>배터리가 남아 있는데도 모터가 "웅-웅-웅" 거리며 꺼진다면 배터리 문제가 아닐 수 있습니다. <strong>공기 통로가 막혀 모터 과열 방지 센서가 작동</strong>한 경우입니다.</p>
 
 <div class="box tip">
@@ -71,7 +73,8 @@ export const cleanerPosts = [
   <p style="margin:0">① 헤드 소프트 롤러 분리하여 축에 엉킨 머리카락 칼로 제거 → ② 투명 먼지통 비우고 고무 밸브 걸림 확인 → ③ 싸이클론 금속망 브러시로 털기 → ④ 프리필터 및 배기 헤파필터 찬물 세척 후 <strong>그늘에서 24시간 완전 건조</strong></p>
 </div>
 
-<h2>헤파(HEPA) 필터 세척 시 주의사항</h2>
+<h2>헤파(HEPA) 필터는 물로 씻어도 되나요?</h2>
+<p>물 세척이 가능한 필터라면 씻어도 되지만, 그늘에서 최소 24시간(장마철 48시간) 완전히 말린 뒤 끼워야 합니다. 덜 마른 필터의 수분이 모터로 들어가면 부식과 고장의 원인이 됩니다.</p>
 <div class="box warn">
   <div class="bt">덜 마른 필터를 장착하면 모터가 즉시 부식됩니다</div>
   <p style="margin:0">물로 빤 필터를 겉만 만져보고 끼우면 안쪽 미세 주름에 수분이 남습니다. 이 수분이 초당 10만 회 회전하는 디지털 모터로 빨려 들어가 <strong>모터 베어링 부식 및 탄 냄새 고장</strong>의 원인이 됩니다. 최소 24시간, 장마철에는 48시간 완전히 말린 뒤 끼우세요.</p>
@@ -83,9 +86,10 @@ export const cleanerPosts = [
 
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">배터리를 바꿔도 흡입력이 안 돌아온다면 본체 교체 비용과 비교해 볼 때입니다.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6bOFZIGG" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 무선 스틱청소기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
-<h2>정품 배터리 vs 호환 배터리 선택 기준</h2>
+<h2>정품 배터리와 호환 배터리, 무엇을 사야 하나요?</h2>
 <p>교체할 때 인터넷에서 반값에 파는 호환(사제) 배터리를 살지 고민하게 됩니다. 셀 용량만 보지 말고 <strong>배터리 보호 회로(BMS)의 과충전·과온도 차단 기능</strong>이 검증됐는지 확인하세요.</p>
 <p>KC 안전 인증을 반드시 확인해야 충전 중 화재 위험을 피할 수 있습니다.</p>
+<p>배터리 대신 새 제품을 볼 때가 됐다면 <a href="/guide/vacuum-spec-reading/">청소기 흡입력 단위 Pa·AW·W 읽는 법</a>과 <a href="/guide/studio-cordless-vacuum/">원룸 무선청소기 고르는 기준</a>을 함께 보세요.</p>
 `,
   },
 

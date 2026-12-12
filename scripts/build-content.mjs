@@ -12,14 +12,22 @@ import { toolsContent } from './tools-page.mjs';
 import { withPinda, visualize } from '../content/pinda-map.mjs';
 import { buildNs } from './ns-site.mjs';
 import { addPhotos } from '../content/post-photos.mjs';
+import { PINDA_PRODUCTS } from '../content/pinda-products.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = resolve(ROOT, 'dist');
 
+// 상품 썸네일의 빈 alt 를 상품명으로 채운다 (이미지 검색·접근성 — SEO 체크리스트 alt 항목)
+const ALT_BY_IMAGE = new Map(PINDA_PRODUCTS.map((p) => [p.image, p.name]));
+const fillProductAlt = (html) =>
+  html.replace(/<img\b([^>]*?)src="https:\/\/gajun\.pinda\.kr(\/products\/[^"]+)"([^>]*?)alt=""/g, (m, a, img, b) =>
+    ALT_BY_IMAGE.has(img) ? `<img${a}src="https://gajun.pinda.kr${img}"${b}alt="${ALT_BY_IMAGE.get(img).replace(/"/g, '&quot;')}"` : m
+  ).replace(/<img\b([^>]*?)src="(https:\/\/ads-partners\.coupang\.com\/[^"]+)"([^>]*?)alt=""/g, '<img$1src="$2"$3alt="쿠팡에서 상품 보기 (제휴 링크)"');
+
 function write(relPath, html) {
   const full = resolve(OUT, relPath);
   mkdirSync(dirname(full), { recursive: true });
-  writeFileSync(full, html, 'utf8');
+  writeFileSync(full, /\.html$/.test(relPath) ? fillProductAlt(html) : html, 'utf8');
 }
 
 // 애드센스·검색 품질 게이트: 짧은 초고를 지우지는 않되, 독자 판단에 필요한
@@ -55,7 +63,7 @@ for (const post of posts.filter((p) => !redirected(p))) {
   const noindex = !publicPosts.includes(post);
   write(
     `guide/${post.slug}/index.html`,
-    unlinkHeld(renderPost(addPhotos(visualize(withPinda(post, publicSlugSet))), relatedFor(post), fig, faqs[post.slug] ?? [], { noindex }))
+    unlinkHeld(renderPost(addPhotos(visualize(withPinda(post, publicSlugSet))), relatedFor(post), fig, faqs[post.slug]?.length ? faqs[post.slug] : post.faq ?? [], { noindex }))
   );
 }
 
