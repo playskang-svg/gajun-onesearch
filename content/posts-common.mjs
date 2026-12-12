@@ -1,6 +1,7 @@
 export const commonPosts = [
   {
     slug: 'energy-grade',
+    reviewed: '2026년 12월 12일',
     category: 'common',
     date: '2026.09.02',
     keywords: ['에너지효율등급', '가전에너지등급', '소비전력'],
@@ -10,16 +11,16 @@ export const commonPosts = [
     body: `
 <p>가전 매장에서 노란 딱지를 봅니다. 1등급이면 무조건 좋은 것 같지만, <strong>등급은 절대적인 전력 사용량이 아닙니다.</strong></p>
 
-<h2>등급은 '같은 체급 안에서'의 순위다</h2>
-<p>에너지 소비효율 등급은 <strong>비슷한 용량·종류의 제품끼리 비교</strong>해 매깁니다. 그래서 이런 일이 생깁니다.</p>
+<h2>에너지효율 1등급이면 전기요금이 적게 나오나요?</h2>
+<p>같은 용량대 제품끼리 비교할 때만 그렇습니다. 에너지 소비효율 등급은 <strong>비슷한 용량·종류의 제품끼리 비교</strong>해 매기기 때문에, 크기가 다르면 1등급 제품이 실제로 전기를 더 쓸 수도 있습니다.</p>
 <div class="box tip">
   <div class="bt">흔한 착각</div>
   <p style="margin:0">700L 1등급 냉장고가 300L 4등급 냉장고보다 <strong>실제 전기를 더 쓸 수 있습니다.</strong> 등급은 체급 안의 효율이고, 총 사용량은 크기에 크게 좌우됩니다.</p>
 </div>
 <p>따라서 "1등급이니 전기요금이 적게 나오겠지"는 <strong>같은 용량대 제품끼리 비교할 때만</strong> 성립합니다.</p>
 
-<h2>함께 봐야 할 숫자</h2>
-<p>효율 등급 라벨에는 등급 외에도 실질적인 정보가 있습니다.</p>
+<h2>효율등급 라벨에서 등급 말고 무엇을 봐야 하나요?</h2>
+<p>월간 소비전력량(kWh/월)을 가장 먼저 보세요. 라벨에는 1시간 소비전력량, 연간 에너지비용, 용량도 적혀 있지만 실제 요금 비교에는 월간 소비전력량이 가장 유용합니다.</p>
 <div class="tscroll">
 <table>
   <tr><th>표시</th><th>의미</th><th>활용</th></tr>
@@ -31,8 +32,8 @@ export const commonPosts = [
 </div>
 <p>제품을 고를 때는 등급보다 <strong>월간 소비전력량 숫자</strong>를 직접 비교하는 편이 정확합니다.</p>
 
-<h2>표시값과 실제가 다른 이유</h2>
-<p>라벨의 수치는 <strong>정해진 표준 시험 조건</strong>에서 측정한 값입니다. 실제 사용 환경은 다릅니다.</p>
+<h2>라벨의 소비전력량과 실제 요금이 다른 이유는 무엇인가요?</h2>
+<p>라벨의 수치는 <strong>정해진 표준 시험 조건</strong>에서 측정한 값이기 때문입니다. 문 여는 횟수, 세탁 코스, 실내외 온도차처럼 집마다 다른 사용 환경이 실제 요금을 바꿉니다.</p>
 <ul>
   <li>냉장고 — 문을 여는 횟수, 채운 양, 주변 온도</li>
   <li>세탁기 — 코스, 온수 사용 여부, 세탁량</li>
@@ -40,8 +41,8 @@ export const commonPosts = [
 </ul>
 <p>즉 라벨 값은 <strong>제품끼리 비교하는 기준</strong>이지, 내 집에서 나올 요금의 예측치가 아닙니다.</p>
 
-<h2>1등급이 이득이 되는 조건</h2>
-<p>등급이 높으면 대개 가격도 비쌉니다. 차액을 전기요금으로 회수하려면 <strong>오래, 자주 써야</strong> 합니다.</p>
+<h2>1등급 가전, 비싸게 사도 본전을 뽑을 수 있나요?</h2>
+<p>24시간 돌아가는 냉장고나 매일 오래 쓰는 에어컨이라면 회수하기 쉽고, 가끔 쓰는 계절 가전은 어렵습니다. 등급이 높으면 대개 가격도 비쌉니다. 차액을 전기요금으로 회수하려면 <strong>오래, 자주 써야</strong> 합니다.</p>
 <ul>
   <li><strong>회수가 잘 되는 경우</strong> — 냉장고(24시간 가동), 매일 오래 쓰는 에어컨</li>
   <li><strong>회수가 어려운 경우</strong> — 사용 빈도가 낮은 제품, 짧게만 쓰는 계절 가전</li>
@@ -51,11 +52,11 @@ export const commonPosts = [
   <p style="margin:0">(가격 차이) ÷ (월 전기요금 차이) = 회수에 걸리는 개월 수. 이 값이 <strong>제품 사용 예상 기간보다 짧으면</strong> 높은 등급이 유리합니다.</p>
 </div>
 
-<h2>공식 제도는 이렇게 설명합니다</h2>
+<h2>에너지효율등급 제도는 공식적으로 어떻게 운영되나요?</h2>
 <p>한국에너지공단은 에너지소비효율등급표시제도를 소비자가 효율 높은 제품을 쉽게 고르도록 하려는 의무 신고제도로 설명하며, 효율을 1~5등급으로 나누어 표시하고 최저소비효율기준(MEPS)을 함께 적용한다고 안내합니다. 같은 기관의 1·3·5등급 비교 자료도 신고제품 현황과 시장 점유율에 따라 기준 강화가 이어지므로 절약 효과는 달라질 수 있다고 적고 있습니다. 출처는 하단에 정리했습니다.</p>
-<h2>등급 기준은 바뀐다</h2>
-<p>효율 기준은 기술 발전에 따라 주기적으로 강화됩니다. 그래서 <strong>몇 년 전 1등급과 지금의 1등급은 다른 수준</strong>일 수 있습니다. 중고 제품이나 오래 진열된 제품을 볼 때 유의할 점입니다.</p>
-<p>가전별 실제 전기요금 계산은 <a href="/guide/electricity-cost/">가전 전기요금 계산법</a>에서 다룹니다.</p>
+<h2>예전 1등급과 지금 1등급은 같은가요?</h2>
+<p>같지 않을 수 있습니다. 효율 기준은 기술 발전에 따라 주기적으로 강화됩니다. 그래서 <strong>몇 년 전 1등급과 지금의 1등급은 다른 수준</strong>일 수 있습니다. 중고 제품이나 오래 진열된 제품을 볼 때 유의할 점입니다.</p>
+<p>가전별 실제 전기요금 계산은 <a href="/guide/electricity-cost/">가전 전기요금 계산법</a>에서 다룹니다. 품목별 사례는 <a href="/guide/energy-grade1-aircon/">1등급 에어컨</a>과 <a href="/guide/energy-grade1-dehumidifier/">1등급 제습기</a> 글에서 이어 볼 수 있습니다.</p>
 `,
   },
 
@@ -118,6 +119,7 @@ export const commonPosts = [
 
   {
     slug: 'dehumidifier-vs-aircon',
+    reviewed: '2026년 12월 12일',
     category: 'common',
     date: '2026.07.02',
     keywords: ['제습기에어컨제습', '에어컨제습모드', '제습기'],
@@ -130,8 +132,8 @@ export const commonPosts = [
 
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">제습기를 따로 들이기로 했다면 하루 제습량(L)과 소비전력을 같이 보세요.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6j8tHWY8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 12L 제습기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
-<h2>원리는 사실 비슷하다</h2>
-<p>둘 다 <strong>공기를 차갑게 만들어 수분을 응결시키는</strong> 방식입니다. 차이는 그다음에 생깁니다.</p>
+<h2>제습기와 에어컨 제습은 원리가 다른가요?</h2>
+<p>원리는 비슷합니다. 둘 다 <strong>공기를 차갑게 만들어 수분을 응결시키는</strong> 방식이고, 차이는 그 과정에서 생긴 열을 실내에 남기느냐 실외기로 내보내느냐에서 생깁니다.</p>
 <div class="tscroll">
 <table>
   <tr><th></th><th>에어컨 제습</th><th>제습기</th></tr>
@@ -143,7 +145,8 @@ export const commonPosts = [
 </div>
 <p>제습기가 실내 온도를 올리는 이유는 수분을 빼며 생긴 열이 <strong>그대로 실내에 남기 때문</strong>입니다. 에어컨은 이 열을 실외기로 내보냅니다.</p>
 
-<h2>상황별 선택</h2>
+<h2>제습기와 에어컨 제습, 언제 무엇을 써야 하나요?</h2>
+<p>덥고 습한 한여름에는 온도와 습도를 함께 낮추는 에어컨이 낫습니다. 덥지 않은데 습한 장마 초입·환절기, 빨래 건조, 에어컨 없는 방에는 제습기가 낫습니다.</p>
 <h3>에어컨 제습이 나은 경우</h3>
 <ul>
   <li><strong>덥고 습한 한여름</strong>: 온도와 습도를 함께 낮춰야 할 때</li>
@@ -164,12 +167,13 @@ export const commonPosts = [
   <p style="margin:0"><strong>더위도 같이 잡아야 하면 에어컨</strong>, <strong>춥지 않게 습기만 잡으려면 제습기</strong>입니다.</p>
 </div>
 
-<h2>에어컨 '제습 모드'에 대한 오해</h2>
-<p>제습 모드가 냉방보다 전기를 적게 쓴다고 알려져 있지만 <strong>항상 그렇지는 않습니다.</strong> 실내 온습도와 모델 방식에 따라 달라집니다.</p>
+<h2>에어컨 제습 모드가 냉방보다 전기를 덜 쓰나요?</h2>
+<p><strong>항상 그렇지는 않습니다.</strong> 제습 모드가 냉방보다 전기를 적게 쓴다고 알려져 있지만, 실내 온습도와 모델 방식에 따라 달라집니다.</p>
 <p>제습 모드는 약한 냉방을 길게 유지하는 방식인 경우가 많습니다. 그래서 상황에 따라 냉방보다 오래 돌면서 전력을 더 쓸 수도 있습니다.</p>
 <p>전기요금을 줄이려면 모드보다 <strong>설정 온도와 필터 상태</strong>를 먼저 보세요. 계산 방법은 <a href="/guide/electricity-cost/">가전 전기요금 계산법</a>에 정리했습니다.</p>
 
-<h2>제습기 사용 요령</h2>
+<h2>제습기를 효과적으로 쓰려면 어떻게 하나요?</h2>
+<p>문을 닫고 쓰고, 빨래 건조가 목적이면 빨래 가까이 두세요. 물통과 필터는 자주 비우고 청소하고, 흡입·배출구가 막히지 않게 벽에서 띄워 둡니다.</p>
 <ul>
   <li><strong>문을 닫고 쓰기</strong>: 열어 두면 습기가 계속 들어옵니다.</li>
   <li><strong>빨래 근처에 두기</strong>: 건조가 목적이면 바람이 빨래에 닿게 합니다.</li>
@@ -181,7 +185,7 @@ export const commonPosts = [
 
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">제습기를 따로 들이기로 했다면 하루 제습량(L)과 소비전력을 같이 보세요.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6j8tHWY8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 12L 제습기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
-<h2>적정 습도</h2>
+<h2>실내 적정 습도는 몇 %인가요?</h2>
 <p>실내 쾌적 습도는 일반적으로 <strong>40~60%</strong>로 봅니다. 너무 낮추면 호흡기가 건조해지고 전력도 낭비됩니다.</p>
 <p>습도계를 두고 숫자를 확인하면서 쓰는 편이 좋습니다. 습기 때문에 빨래 냄새가 고민이라면 <a href="/guide/laundry-sour-smell/">빨래 쉰내 제거</a>도 함께 보세요.</p>
 <p>제습과 공기청정을 한 대로 해결할지 고민 중이라면 <a href="/guide/dehumidifier-air-purifier-combo/">제습기 공기청정기 겸용, 하나로 되는 집과 따로 사야 하는 집</a>에서 평수와 놓을 자리 기준을 확인하세요.</p>
@@ -422,6 +426,7 @@ export const commonPosts = [
 
   {
     slug: 'humidifier-hygiene',
+    reviewed: '2026년 12월 12일',
     category: 'common',
     date: '2026.09.15',
     keywords: ['가습기청소', '가습기세균', '가습기물때'],
@@ -435,7 +440,8 @@ export const commonPosts = [
 
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">가습기 물때(흰 석회)는 구연산을 물에 녹여 불린 뒤 헹구면 잘 빠집니다.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6jcqBZPE" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 세척용 구연산 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
-<h2>기본 관리 수칙 3가지</h2>
+<h2>가습기는 얼마나 자주 씻어야 하나요?</h2>
+<p>물은 매일 갈고, 물때 제거는 주 1~2회, 사용 후에는 물통을 비워 완전히 말리는 것이 기본입니다. 전날 남은 물에 새 물을 보태 쓰지 마세요.</p>
 <ol>
   <li><strong>매일 물 교체</strong>: 전날 물은 반드시 버리고 새 물을 넣습니다. 남은 물에 새 물을 보태 쓰지 않습니다.</li>
   <li><strong>주 1~2회 물때 제거</strong>: 구연산이나 식초를 희석한 물에 부품을 담가 미네랄 찌꺼기와 미끈거림을 없앱니다.</li>
@@ -447,7 +453,8 @@ export const commonPosts = [
   <p style="margin:0">과거 국내에서 가습기 물에 타는 특정 화학 살균제가 인체에 심각한 피해를 일으켜 큰 사회 문제가 됐습니다. 정부 차원의 조사와 피해 구제는 지금도 이어지고 있습니다. 이후 가습기 제조사 대부분이 <strong>물 외의 어떤 첨가제도 넣지 말라</strong>고 명시합니다. "향기가 난다", "살균 효과가 있다"는 첨가제라도 가습기 물에는 넣지 마세요.</p>
 </div>
 
-<h2>세척 순서</h2>
+<h2>가습기는 어떤 순서로 세척하나요?</h2>
+<p>분해, 구연산 희석액에 20~30분 담그기, 솔로 물때 닦기, 흐르는 물로 헹구기, 완전히 말린 뒤 조립하기의 다섯 단계입니다. 진동판처럼 예민한 부품은 마른 면봉으로 살살 닦습니다.</p>
 <ol>
   <li>전원을 끄고 분리되는 부품(물통, 트레이, 진동자 커버 등)을 분해합니다.</li>
   <li>미온수에 구연산을 희석해 부품을 20~30분 담가 둡니다.</li>
@@ -456,7 +463,7 @@ export const commonPosts = [
   <li>완전히 말린 뒤 조립합니다. 물기가 남은 채 조립하면 그사이 세균이 다시 자랍니다.</li>
 </ol>
 
-<h2>어떤 물을 넣어야 할까</h2>
+<h2>가습기에는 어떤 물을 넣어야 하나요?</h2>
 <p>미네랄이 많은 물은 백화현상(흰 가루)을 만들기 쉽습니다. 정수기 물이나 한 번 끓여 식힌 물을 쓰면 이 현상이 줄어듭니다.</p>
 <p>다만 물의 종류가 위생 관리를 대신하지는 않습니다. <strong>어떤 물을 쓰든 매일 갈아 주는 것이 먼저</strong>입니다.</p>
 
@@ -469,6 +476,7 @@ export const commonPosts = [
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">가습기 물때(흰 석회)는 구연산을 물에 녹여 불린 뒤 헹구면 잘 빠집니다.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6jcqBZPE" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 세척용 구연산 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>결론</h2>
+<p>가습 방식별 차이는 <a href="/guide/humidifier-types-guide/">가습기 종류 비교</a>, 아기 방에서 쓸 때 주의할 점은 <a href="/guide/humidifier-newborn-safety/">신생아 가습기 안전</a>에 정리했습니다.</p>
 <p>가습기 방식이 무엇이든 위생 관리의 기본은 같습니다. <strong>매일 물 교체, 주기적 세척, 완전 건조</strong> 세 가지만 지켜도 가습기로 인한 위생 문제는 대부분 예방할 수 있습니다.</p>
 `,
   },
@@ -760,6 +768,7 @@ export const commonPosts = [
   },
   {
     slug: 'electric-heater-types-guide',
+    reviewed: '2026년 12월 12일',
     category: 'common',
     date: '2026.10.02',
     keywords: ['전기히터', '난방기', '카본히터', '온풍기', '라디에이터', '컨벡터', '전기요금', '난방비'],
@@ -772,8 +781,8 @@ export const commonPosts = [
 
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">난방기 종류를 정했다면 소비전력(W)과 과열 차단 기능부터 제품 상세에서 확인해 보세요.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6aRFHsjc" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 PTC 온풍기 소비전력·가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
-<h2>왜 방식이 중요한가</h2>
-<p>전기를 열로 바꾸는 원리는 같지만 <strong>열을 전달하는 방식</strong>이 다릅니다.</p>
+<h2>전기히터는 왜 방식에 따라 전기요금이 다른가요?</h2>
+<p>전기를 열로 바꾸는 원리는 같지만 <strong>열을 전달하는 방식</strong>(복사·대류·복합)이 달라 소비전력이 400W대부터 3,000W까지 벌어집니다. 앞사람만 데우는 복사식은 전력이 적게 들고, 방 전체를 데우는 대류식은 많이 듭니다.</p>
 <div class="tscroll">
 <table>
   <tr><th>열전달 방식</th><th>원리</th><th>해당 기기</th></tr>
@@ -784,7 +793,8 @@ export const commonPosts = [
 </div>
 <p>복사는 <strong>앞사람만 빨리</strong>, 대류는 <strong>방 전체를 서서히</strong> 데웁니다.</p>
 
-<h2>5종 비교표</h2>
+<h2>카본·할로겐·온풍기·컨벡터·라디에이터, 한눈에 비교하면?</h2>
+<p>소비전력은 카본히터가 400~900W로 가장 낮고 온풍기가 1,500~3,000W로 가장 높습니다. 하루 4시간·30일 기준 월 전기요금 추정치는 카본히터 약 9,000~20,000원, 온풍기 약 33,000~66,000원입니다.</p>
 <div class="tscroll">
 <table>
   <tr><th>구분</th><th>카본히터</th><th>할로겐히터</th><th>온풍기</th><th>컨벡터</th><th>오일 라디에이터</th></tr>
@@ -800,20 +810,20 @@ export const commonPosts = [
 </div>
 <p>* 하루 4시간, 30일, 누진세 2단계 기준 추정치입니다.</p>
 
-<h2>1. 카본히터 — 혼자 쓰기 가장 효율적</h2>
+<h2>1. 카본히터는 어떤 사람에게 맞나요?</h2>
 <p>탄소섬유로 <strong>원적외선</strong>을 내 소비전력 대비 따뜻함을 잘 느낍니다. 서재·공부방에 혼자 오래 앉는 1인 가구에 맞습니다.</p>
 <p><strong>단점:</strong> 앞면만 따뜻하고 방 전체 온도는 잘 안 오릅니다.</p>
 
-<h2>2. 할로겐히터 — 즉시 따뜻, 하지만 주의</h2>
-<p><strong>1~3초 만에 열이 나와</strong> 화장실·탈의실처럼 잠깐 쓸 때 좋습니다.</p>
+<h2>2. 할로겐히터는 언제 쓰면 좋나요?</h2>
+<p>할로겐히터는 <strong>1~3초 만에 열이 나와</strong> 화장실·탈의실처럼 잠깐 쓸 때 좋습니다. 대신 램프 표면이 300°C 이상 올라가 5종 가운데 화상 위험이 가장 높습니다.</p>
 <div class="box warning">
   <div class="bt">안전 주의</div>
   <p style="margin:0">할로겐 램프 표면 온도가 300°C 이상 올라갑니다. <strong>커튼·빨래·종이가 30cm 이내에 있으면 화재 위험</strong>이 있습니다.</p>
 </div>
 <p><strong>단점:</strong> 램프 수명이 3,000~5,000시간으로 짧고, 빛이 밝아 잘 때 쓰기 불편합니다.</p>
 
-<h2>3. 온풍기 — 방 전체를 빠르게, 대신 전기요금 주의</h2>
-<p>데운 공기를 <strong>팬으로 불어내</strong> 넓은 방도 빨리 데웁니다.</p>
+<h2>3. 온풍기 전기요금은 얼마나 나오나요?</h2>
+<p>온풍기는 데운 공기를 <strong>팬으로 불어내</strong> 넓은 방도 빨리 데우지만, 2000W 제품을 하루 4시간·30일 쓰면 월 44,000원 이상이 나옵니다. 방 전체를 빠르게 데우는 대신 전기요금이 5종 중 가장 큽니다.</p>
 <div class="box warning">
   <div class="bt">전기요금 주의</div>
   <p style="margin:0">2000W 온풍기를 하루 4시간, 30일 쓰면 <strong>월 44,000원 이상</strong>이 나옵니다. 누진세 3단계에 들어가면 60,000원을 넘길 수 있습니다.</p>
@@ -823,15 +833,15 @@ export const commonPosts = [
   <li><strong>단점:</strong> 팬 소음이 있고 건조해지기 쉽습니다.</li>
 </ul>
 
-<h2>4. 컨벡터 — 조용한 전체 난방</h2>
-<p>찬 공기를 데워 <strong>위로 자연 배출</strong>합니다. 팬이 없어 조용합니다.</p>
+<h2>4. 컨벡터는 온풍기와 무엇이 다른가요?</h2>
+<p>컨벡터는 팬 없이 찬 공기를 데워 <strong>위로 자연 배출</strong>하므로 온풍기와 달리 조용합니다. 대신 예열에 5~10분이 걸리고 소비전력도 1,000~2,000W로 적지 않습니다.</p>
 <ul>
   <li><strong>장점:</strong> 벽걸이가 가능하고 얇으며 화상 위험이 낮습니다.</li>
   <li><strong>단점:</strong> 예열에 5~10분 걸리고 전기요금이 적지 않습니다.</li>
 </ul>
 
-<h2>5. 오일 라디에이터 — 은은하고 안전한 난방</h2>
-<p>내부 오일을 데우면 <strong>핀 전체가 서서히 뜨거워져</strong> 복사열과 대류열을 함께 냅니다.</p>
+<h2>5. 오일 라디에이터는 아기방·침실에 괜찮나요?</h2>
+<p>소음이 없고 화상 위험이 낮아 아기방·침실용으로 맞는 편입니다. 내부 오일을 데우면 <strong>핀 전체가 서서히 뜨거워져</strong> 복사열과 대류열을 함께 내지만, 예열이 15~30분 걸려 급할 때는 맞지 않습니다.</p>
 <ul>
   <li><strong>장점:</strong> 소음이 없고, 꺼도 잔열이 30분~1시간 갑니다. 건조함이 적습니다.</li>
   <li><strong>단점:</strong> 예열 15~30분으로 <strong>급할 때는 부적합</strong>하고, 7~15kg이라 옮기기 불편합니다.</li>
@@ -847,7 +857,8 @@ export const commonPosts = [
 
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">난방기 종류를 정했다면 소비전력(W)과 과열 차단 기능부터 제품 상세에서 확인해 보세요.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6aRFHsjc" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 PTC 온풍기 소비전력·가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
-<h2>공간별 추천 정리</h2>
+<h2>방 크기·용도별로 어떤 난방기를 고르면 되나요?</h2>
+<p>1~3평 서재는 카본히터, 화장실·탈의실은 할로겐히터, 아기방·침실은 오일 라디에이터가 맞습니다. 5평 이상 큰 방과 거실은 온풍기·컨벡터·오일 라디에이터처럼 방 전체를 데우는 대류형을 고르세요.</p>
 <div class="tscroll">
 <table>
   <tr><th>공간</th><th>추천 기기</th><th>이유</th></tr>
@@ -861,7 +872,8 @@ export const commonPosts = [
 
 <p style="text-align:center;margin:14px 0"><a href="https://blog.naver.com/topclassbiz/224485275340" target="_blank" rel="noopener nofollow">전기히터 추천, 세라믹·카본·오일 뭐가 맞을까? 전기요금 계산법과 안전 기준 (네이버 블로그)</a></p>
 
-<h2>안전하게 사용하는 5가지 원칙</h2>
+<h2>전기히터를 안전하게 쓰려면 무엇을 지켜야 하나요?</h2>
+<p>가연물은 30cm 이상 떨어뜨리고, 외출·취침 때는 끄고, 멀티탭은 다른 기기와 함께 쓰지 않는 것이 기본입니다. 살 때는 KC 인증으로 과열 차단 장치를 갖췄는지 확인하세요.</p>
 <ol>
   <li><strong>30cm 이내 가연물 금지</strong>: 커튼, 이불, 종이, 빨래</li>
   <li><strong>외출·취침 시 끄기</strong>: 타이머 활용</li>
@@ -869,6 +881,7 @@ export const commonPosts = [
   <li><strong>KC 인증 확인</strong>: 미인증 저가 제품은 과열 차단 장치가 없을 수 있음</li>
   <li><strong>환기</strong>: 오래 틀어 두면 실내가 건조하고 답답해지기 쉬우니 1~2시간마다 짧게 환기</li>
 </ol>
+<p>바닥 난방과 비교하려면 <a href="/guide/heating-mat-compare/">전기장판·카본매트·온수매트 차이</a>를, 우리 집 누진 구간으로 직접 계산하려면 <a href="/guide/electricity-cost/">가전 전기요금 계산법</a>을 보세요.</p>
 
 <div class="box tip">
   <div class="bt">핵심 요약</div>

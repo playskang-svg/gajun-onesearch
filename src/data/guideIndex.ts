@@ -1218,7 +1218,7 @@ export const GUIDE_POSTS: GuidePost[] = [
   },
   {
     "slug": "commercial-fridge-at-home",
-    "title": "업소용냉장고, 가정에서 써도 될까 — 효율등급 목록으로 확인한 것과 확인하지 못한 것",
+    "title": "업소용냉장고 가정에서 써도 될까? 효율등급 목록으로 확인한 것",
     "summary": "업소용 냉장고도 에너지공단 효율등급 목록이 있습니다. 목록으로 확인되는 것과 가정 사용 시 공식 자료로 확인하지 못한 것을 구분해 정리했습니다.",
     "category": "fridge",
     "categoryName": "냉장고",
