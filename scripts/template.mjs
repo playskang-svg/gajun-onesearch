@@ -171,13 +171,17 @@ a.tprod{display:flex;align-items:center;gap:8px}a.tprod img{width:52px;height:52
 th,td{border:1px solid #e5e7eb;padding:9px 11px;text-align:left;vertical-align:top}
 th{background:#f9fafb;font-weight:800;white-space:nowrap}
 
-/* 카드 목록 */
-.grid{display:grid;grid-template-columns:1fr;gap:14px;margin:0 0 30px}
-.card{display:block;background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:17px 19px;color:inherit}
-.card:hover{border-color:#93c5fd;text-decoration:none;box-shadow:0 1px 8px rgba(37,99,235,.08)}
-.card .k{font-size:12px;font-weight:800;color:#2563eb;margin:0 0 5px}
-.card .t{font-size:16px;font-weight:800;color:#111827;line-height:1.45;margin:0 0 5px;letter-spacing:-.01em}
-.card .d{font-size:13.5px;color:#6b7280;margin:0;line-height:1.6}
+/* 카드 목록 (썸네일 카드형) */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 12px;margin:0 0 30px}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid #eef0f3;border-radius:14px;padding:10px 10px 14px;color:inherit;min-width:0}
+.card:hover{border-color:#93c5fd;text-decoration:none;box-shadow:0 4px 14px rgba(37,99,235,.08)}
+.card .cthumb{display:grid;place-items:center;aspect-ratio:4/3;background:#f3f5f8;border-radius:10px;overflow:hidden;margin:0 0 10px}
+.card .cthumb img{width:82%;height:82%;object-fit:contain;mix-blend-mode:multiply}
+.card .cthumb.photo img{width:100%;height:100%;object-fit:cover;mix-blend-mode:normal}
+.card .cthumb.ph b{font-size:32px;color:#9ca3af}
+.card .k{font-size:11.5px;font-weight:800;color:#2563eb;margin:0 0 4px}
+.card .t{font-size:14.5px;font-weight:800;color:#111827;line-height:1.4;margin:0 0 5px;letter-spacing:-.02em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .d{font-size:12.5px;color:#6b7280;margin:0;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .sec-title{font-size:21px;font-weight:900;margin:34px 0 6px;letter-spacing:-.02em}
 .sec-desc{color:#6b7280;font-size:14px;margin:0 0 16px}
 
@@ -252,7 +256,7 @@ footer .fnav a{color:#4b5563;font-weight:600}
   nav.main{gap:4px}
   nav.main a{padding:7px 11px;font-size:14px}
   h1{font-size:31px}
-  .grid{grid-template-columns:1fr 1fr}
+  .grid{grid-template-columns:repeat(3,1fr);gap:22px 16px}
   .fig{padding:18px 20px 14px}
   /* 흐름도를 가로로 펴고 단계 사이에 화살표를 넣는다 */
   .fl{flex-direction:row;align-items:stretch}
@@ -580,6 +584,16 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
   );
 }
 
+/** 썸네일 카드 HTML */
+function thumbCardHtml(p, label) {
+  const src = thumbForPost(p);
+  const photoCls = src && src.startsWith('/img/') ? ' photo' : '';
+  const thumb = src
+    ? `<div class="cthumb${photoCls}"><img src="${esc(src)}" alt="${esc(p.title)}" loading="lazy"></div>`
+    : `<div class="cthumb ph" aria-hidden="true"><b>${esc(String(label || p.title).slice(0, 1))}</b></div>`;
+  return `<a class="card" href="/guide/${p.slug}/">${thumb}<div class="k">${esc(label)}</div><div class="t">${esc(p.title)}</div><div class="d">${esc(p.summary)}</div></a>`;
+}
+
 /** 목록(허브·카테고리) 페이지 */
 export function renderList({ title, description, canonical, heading, intro, groups, activeCat }) {
   const body = groups
@@ -587,12 +601,7 @@ export function renderList({ title, description, canonical, heading, intro, grou
       (g) => `<h2 class="sec-title">${esc(g.name)}</h2>
 <p class="sec-desc">${esc(g.desc)}</p>
 <div class="grid">${g.posts
-        .map(
-          (p) =>
-            `<a class="card" href="/guide/${p.slug}/"><div class="k">${esc(
-              p.keywords[0]
-            )}</div><div class="t">${esc(p.title)}</div><div class="d">${esc(p.summary)}</div></a>`
-        )
+        .map((p) => thumbCardHtml(p, p.keywords[0] || g.name))
         .join('')}</div>`
     )
     .join('');
@@ -622,8 +631,7 @@ export function renderPage({ title, description, slug, heading, html, path }) {
 
 /** 홈(/) — 서버에서 완성된 HTML. 제휴 링크 없이 소개·카테고리·최신 글만 싣는다. */
 export function renderHome({ categories, latest }) {
-  const card = (p) =>
-    `<a class="card" href="/guide/${p.slug}/"><div class="k">${esc(catName(p.category))}</div><div class="t">${esc(p.title)}</div><div class="d">${esc(p.summary)}</div></a>`;
+  const card = (p) => thumbCardHtml(p, catName(p.category));
   const catSections = categories
     .map(
       ({ cat, posts, total }) => `<h2 class="sec-title">${esc(cat.name)}</h2>

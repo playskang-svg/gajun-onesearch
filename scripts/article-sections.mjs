@@ -127,12 +127,12 @@ export function guideItemsFromPosts(posts, limit = 8) {
   return items;
 }
 
-/** 픽 다음 스택 전체 (글목록 → 유튜브 → 인기 상품 → 구매가이드) + CSS 1회. */
-export function afterPicksStack({ posts, categoryKey, keyword, pindaCat = '', postCategory = '', banners, articleMore, weeklyMore, guideItems, productLimit = 4 }) {
+/** 픽 다음 스택 전체 (인기 상품 → 글목록 → 유튜브 → 구매가이드) + CSS 1회. */
+export function afterPicksStack({ posts, categoryKey, keyword, pindaCat = '', postCategory = '', banners, articleMore, weeklyMore, guideItems, productLimit = 4, skipWeekly = false }) {
   return `<style>${AP_CSS}</style>`
+    + (skipWeekly ? '' : weeklySection({ pindaCat, postCategory, limit: productLimit, moreHref: weeklyMore }))
     + articleListSection({ posts, moreHref: articleMore, banners })
     + youtubeSection({ categoryKey, keyword })
-    + weeklySection({ pindaCat, postCategory, limit: productLimit, moreHref: weeklyMore })
     + guideSection({ items: guideItems || guideItemsFromPosts(posts) });
 }
 
