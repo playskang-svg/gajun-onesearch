@@ -65,11 +65,16 @@ const BUY_RE = /추천|비교|순위|고르|TOP|가성비|후기|vs|사기 전|�
 const kindOf = (p) => (BUY_RE.test(p.title) ? 'buy' : 'wiki');
 
 // ── 공통 조각
+// 탭 활성 조건: pinda 분석이 없어도 스토어 상품이 2개 이상이면 픽/랭킹/탐색 페이지를
+// 실제 스토어 상품(쿠팡 검색 상위 순)으로 채운다. 콘텐츠가 진짜 없는 탭은 회색으로
+// 비활성화해 보여 주지 않고 숨긴다. 통합만 남으면 탭 바 자체를 숨긴다.
+const hasStoreTabs = (c) => !c.pinda && c.store.length >= 2;
 const tabs = (c, on) => {
-  const has = { pick: !!c.pinda, ranking: !!c.pinda, explore: !!c.pinda, guide: c._posts.length > 0, store: c.store.length > 0 || !!c.pinda };
-  const list = [['', '통합'], ['pick', '연구소픽'], ['ranking', '랭킹'], ['explore', '탐색'], ['guide', '구매가이드'], ['store', '스토어']];
+  const has = { pick: !!c.pinda || hasStoreTabs(c), ranking: !!c.pinda || hasStoreTabs(c), explore: !!c.pinda || hasStoreTabs(c), guide: (c._posts || []).length > 0, store: c.store.length > 0 || !!c.pinda };
+  const list = [['', '통합'], ['pick', '연구소픽'], ['ranking', '랭킹'], ['explore', '탐색'], ['guide', '구매가이드'], ['store', '스토어']].filter(([k]) => !k || has[k]);
+  if (list.length <= 1) return '';
   return `<nav class="ctabs" aria-label="${esc(c.name)} 메뉴">${list
-    .map(([k, n]) => (k && !has[k] ? `<span class="off" title="준비 중">${n}</span>` : `<a href="/category/${c.id}/${k ? k + '/' : ''}"${on === k ? ' class="on" aria-current="page"' : ''}>${n}</a>`))
+    .map(([k, n]) => `<a href="/category/${c.id}/${k ? k + '/' : ''}"${on === k ? ' class="on" aria-current="page"' : ''}>${n}</a>`)
     .join('')}</nav>`;
 };
 const thumbOf = (c) => c.icon || prodsOf(c)[0]?.image && img(prodsOf(c)[0]) || c.store[0]?.img || '';
@@ -83,6 +88,11 @@ const pcard = (p, opts = {}) => {
   return `<a class="pc" href="/product/${p.slug}/">${opts.no ? `<span class="no">${opts.no}</span>` : ''}<span class="pci"><img src="${img(p)}" alt="${esc(p.name)}" width="160" height="160" loading="lazy"></span><span class="pcb"><span class="pcbr">${esc(p.brand)}</span><span class="pcn">${esc(p.name)}</span><span class="pcp">${priceBand(p.salePrice)}</span><span class="pcs"><b>★ ${p.rating}</b> (${fmt(p.reviewCount)})${sc != null ? ` · 만족도 <b class="blue">${sc}점</b>` : ''}</span></span></a>`;
 };
 const storeCard = (s) => `<a class="pc st" href="${esc(s.url)}" target="_blank" rel="${REL}"><span class="pci"><img src="${esc(s.img)}" alt="${esc(s.name)}" width="160" height="160" loading="lazy"></span><span class="pcb"><span class="pcn">${esc(s.name)}</span><span class="pcp">${priceBand(s.price)}${s.rocket ? ' <i class="rkt">로켓배송</i>' : ''}</span><span class="pcs">쿠팡에서 현재 가격 보기 →</span></span></a>`;
+// 스토어 상품에는 후기수·평점이 없다. 순서는 조회 시점(NS_FETCHED) 쿠팡 검색 결과
+// 순서인 링크의 slot 값만 쓰고, 화면에도 그 기준을 그대로 밝힌다.
+const slotOf = (s) => { const m = /[?&]slot=(\d+)/.exec(s.url || ''); return m ? Number(m[1]) : 999; };
+const bySlot = (list) => [...list].sort((a, b) => slotOf(a) - slotOf(b));
+const storeRankRow = (s, i) => `<li data-slot="${100 - slotOf(s)}" data-low="${-s.price}" data-high="${s.price}"><a href="${esc(s.url)}" target="_blank" rel="${REL}"><span class="rno">${i + 1}</span><img src="${esc(s.img)}" alt="" width="80" height="80" loading="lazy"><span class="rb"><b>${esc(s.name)}</b><span class="pcp">${priceBand(s.price)}${s.rocket ? ' <i class="rkt">로켓배송</i>' : ''}</span><span class="rsc">쿠팡 검색 상위 ${slotOf(s)}번째 상품 · 쿠팡에서 현재 가격 보기 →</span></span></a></li>`;
 const postCard = (p, catLabel) => {
   const src = thumbForPost(p);
   const photoCls = src && src.startsWith('/img/') ? ' photo' : '';
@@ -214,6 +224,9 @@ export function buildNs({ write, publicPosts }) {
     } else if (!c.pinda && list.length) {
       inner += `<section class="hsec">${secH('스토어', `/category/${c.id}/store/`)}<div class="pcrow">${list.map((p) => pcard(p)).join('')}</div>${AD}</section>`;
     }
+    if (hasStoreTabs(c)) {
+      inner += `<section class="hsec">${secH('가전비교연구소가 추천해 드려요')}<div class="tiles"><a class="tile t1" href="/category/${c.id}/ranking/"><b>랭킹</b><span>쿠팡 검색 상위 순으로 보기</span><i>🏆</i></a><a class="tile t2" href="/category/${c.id}/explore/"><b>탐색</b><span>가격대로 좁혀 보기</span><i>🔍</i></a></div></section>`;
+    }
     if (c.pinda) {
       inner += `<section class="hsec">${secH('랭킹 기준', `/category/${c.id}/ranking/`)}<div class="rcrit"><a href="/category/${c.id}/ranking/"><b>구매후기 만족도 랭킹</b><span>${list.length}개 제품 · 별점 분포를 0~100점으로 환산</span></a><a href="/category/${c.id}/ranking/#sales"><b>판매량 랭킹</b><span>쿠팡 판매량순 (${VERIFIED} 확인)</span></a><a href="/category/${c.id}/ranking/#reviews"><b>후기 많은 순</b><span>구매후기 개수 기준</span></a></div></section>`;
       inner += `<section class="hsec">${secH('가전비교연구소가 추천해 드려요')}<div class="tiles"><a class="tile t1" href="/category/${c.id}/ranking/"><b>랭킹</b><span>점수 높은 순으로 보기</span><i>🏆</i></a><a class="tile t2" href="/category/${c.id}/explore/"><b>탐색</b><span>브랜드·사양으로 좁혀 보기</span><i>🔍</i></a></div></section>`;
@@ -282,6 +295,33 @@ export function buildNs({ write, publicPosts }) {
         title: `${c.name} 스토어 | ${SITE.name}`, description: `${c.name} 쿠팡 인기 상품을 사진으로 모았습니다.`,
         canonical: `${base}store/`, noindex: true, tab: 'category',
         body: wrap('store', `<section class="hsec">${secH('쿠팡 인기 상품', '', `쿠팡 검색 상위 상품 (${NS_FETCHED} 조회, 구매후기 분석 전)`)}<div class="pgrid">${c.store.map(storeCard).join('')}</div>${AD}</section>`),
+      }));
+    }
+    if (hasStoreTabs(c)) {
+      // pinda 분석이 없는 카테고리: 실제 스토어 상품으로 픽/랭킹/탐색을 채운다.
+      // 만족도 점수·후기수가 없으므로 쿠팡 검색 상위 순(slot)임을 명시하고 noindex.
+      const rankedStore = bySlot(c.store);
+      const note = `구매후기 만족도 분석 전 카테고리라, 쿠팡 검색 상위 상품을 ${NS_FETCHED} 조회 순서대로 모았습니다. 분석이 끝나면 연구소픽으로 교체됩니다.`;
+      write(`category/${c.id}/pick/index.html`, page({
+        title: `${pname(c)} 인기 상품 TOP${Math.min(3, rankedStore.length)}, 쿠팡 검색 상위 순 | ${SITE.name}`,
+        description: `${c.name} 쿠팡 검색 상위 상품을 모았습니다. 구매후기 분석 전이라 검색 상위 순으로 보여 줍니다 (${NS_FETCHED} 조회).`,
+        canonical: `${base}pick/`, noindex: true, tab: 'category',
+        body: wrap('pick', `<section class="hsec"><h2 class="ph2">먼저 볼 ${esc(pname(c))} 상품</h2><p class="shs">${note}</p><div class="pgrid">${rankedStore.slice(0, 3).map(storeCard).join('')}</div>${AD}<p class="shs"><a href="/category/${c.id}/ranking/">${esc(pname(c))} 전체 순위 보기 ›</a> · <a href="/category/${c.id}/store/">스토어 전체 상품 ›</a></p></section>${c._posts.length ? `<section class="hsec">${secH(`${pname(c)} 구매가이드·가전백과`, `/category/${c.id}/guide/`)}<div class="glist">${c._posts.slice(0, 6).map((p) => postCard(p, kindOf(p) === 'buy' ? '구매가이드' : '가전백과')).join('')}</div></section>` : ''}`),
+      }));
+      write(`category/${c.id}/ranking/index.html`, page({
+        title: `${pname(c)} 순위, 쿠팡 검색 상위 순 | ${SITE.name}`,
+        description: `${c.name} 상품을 쿠팡 검색 상위 순, 가격 낮은 순, 가격 높은 순으로 줄 세웠습니다 (${NS_FETCHED} 조회).`,
+        canonical: `${base}ranking/`, noindex: true, tab: 'category',
+        body: wrap('ranking', `<section class="hsec"><div class="chips" data-sort="#rk"><button class="on" data-k="slot">검색 상위 순</button><button data-k="low">가격 낮은 순</button><button data-k="high">가격 높은 순</button></div>
+<h2 class="ph2">${esc(pname(c))} 상품 순위</h2>
+<div class="howto"><b>순위 기준</b><p>${note} 가격은 조회 시점 가격대이며 수시로 바뀝니다.</p></div>
+<ol class="rk" id="rk">${rankedStore.map(storeRankRow).join('')}</ol>${AD}</section>`),
+      }));
+      const bands = [...new Set(rankedStore.map((s) => priceBand(s.price)))];
+      write(`category/${c.id}/explore/index.html`, page({
+        title: `${pname(c)} 탐색, 가격대로 찾기 | ${SITE.name}`, description: `${c.name} 상품을 가격대로 좁혀 봅니다.`,
+        canonical: `${base}explore/`, noindex: true, tab: 'category',
+        body: wrap('explore', `<section class="hsec"><h2 class="ph2">조건에 맞는 <b class="blue" id="cnt">${rankedStore.length}</b>개 상품</h2><p class="shs">가격대는 ${NS_FETCHED} 조회 기준입니다.</p><div class="chips" data-filter="#ex" data-count="#cnt">${bands.map((b) => `<button>${esc(b)}</button>`).join('')}</div><ol class="rk ex" id="ex">${rankedStore.map((s, i) => storeRankRow(s, i).replace('<li ', `<li data-brand="${esc(priceBand(s.price))}" `)).join('')}</ol>${AD}</section>${c._posts.length ? `<section class="hsec">${secH(`${pname(c)} 관련 글`, `/category/${c.id}/guide/`)}<div class="glist">${c._posts.slice(0, 6).map((p) => postCard(p, kindOf(p) === 'buy' ? '구매가이드' : '가전백과')).join('')}</div></section>` : ''}`),
       }));
     }
     if (c._posts.length) {
