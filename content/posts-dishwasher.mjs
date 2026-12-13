@@ -91,6 +91,12 @@ ${fig('lg-dishwasher-inside.jpg', '식기세척기 내부 스테인리스 벽과
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 3~4인은 14인용, 말림까지 원하면 열풍+스팀, 걸레받이 높이 재고 빌트인/프리스탠딩 결정.</p>
 </div>
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">1~2인 가구라면 12인용 빌트인 모델의 걸레받이 높이와 건조 방식부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlomw49Tg" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 디오스 오브제컬렉션 빌트인 식기세척기 12인용 DUE1BGLE 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">냄비까지 한 번에 넣고 싶다면 14인용 빌트인 모델의 설치 공간과 건조 방식을 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inloAXMNSC" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 디오스 오브제컬렉션 빌트인 식기세척기 14인용 DUE6BGL3E 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 `,
   },
   {
@@ -420,6 +426,9 @@ ${fig('no-drill-dishwasher-freestanding.jpg', '주방 하부장 옆에 세워 �
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 원룸·이사는 물탱크형, 매일 쓰면 분기수전형, 배수 호스 닿는 싱크대 옆에 설치.</p>
 </div>
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">하부장 공사 없이 상판에 올려 쓰는 카운터탑 방식이 맞다면 급수 연결 방식과 놓을 자리 치수부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inln7rqzcW" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 삼성전자 Bespoke 카운터탑 식기세척기 6인용 DW30FB300CW0 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 `,
   },
 ];
