@@ -81,19 +81,13 @@
       "file": "content/posts-heating.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&amp;subid=gajun&amp;pageKey=9595795564&amp;itemId=28645555265&amp;vendorItemId=95727316051&amp;traceid=V0-153-6954e4745655d5c7&amp;clickBeacon=1fc218e0-cbb1-11f1-a1ce-320e984116a5%7E3&amp;requestid=20261019203502638289715907&amp;token=31850C%7CMIXED&amp;pt=1&amp;slot=2"
+      "url": "https://link.coupang.com/a/jr9h2Da3KC"
     },
     {
       "file": "content/posts-heating.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&amp;subid=gajun&amp;pageKey=2354418566&amp;itemId=4084768911&amp;vendorItemId=91673218593&amp;traceid=V0-153-a614e1590add74e9&amp;clickBeacon=2e69f330-cbe9-11f1-97a1-0a1f2e100914%7E3&amp;requestid=20261020031619110320377110&amp;token=31850C%7CMIXED&amp;pt=1&amp;slot=1"
-    },
-    {
-      "file": "content/posts-heating.mjs",
-      "network": "coupang",
-      "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/a/jm6eOXySaa"
+      "url": "https://link.coupang.com/a/jr9imTEqS4"
     },
     {
       "file": "content/posts-heating.mjs",
@@ -102,10 +96,10 @@
       "url": "https://link.coupang.com/a/jm6eOXySaa"
     },
     {
-      "file": "content/posts-washer.mjs",
+      "file": "content/posts-heating.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/a/jm6hUZTp1M"
+      "url": "https://link.coupang.com/a/jm6eOXySaa"
     },
     {
       "file": "content/posts-washer.mjs",
@@ -129,7 +123,13 @@
       "file": "content/posts-washer.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&amp;subid=gajun&amp;pageKey=9651389268&amp;itemId=28847421071&amp;vendorItemId=95781319392&amp;traceid=V0-153-ea700b8e377ff7e6&amp;clickBeacon=f27f4ec0-cbd8-11f1-86d6-7e0183771cce%7E3&amp;requestid=20261020012006622201434305&amp;token=31850C%7CMIXED&amp;pt=1&amp;slot=1"
+      "url": "https://link.coupang.com/a/jm6hUZTp1M"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jr9iHaG4xU"
     }
   ],
   "productIds": [],
