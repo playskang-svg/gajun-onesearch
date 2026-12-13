@@ -4,9 +4,11 @@
 # 하나 뽑아 함께 발행합니다. 그래서 "지금 main에 이미 merge된 내용만" 그대로
 # 빌드해서 올리고 싶을 때는 맞지 않습니다 — 이 워크플로는 재고를 건드리지 않고
 # main을 그대로 빌드해 배포만 합니다. Actions 탭에서 수동으로만 실행됩니다.
-name: deploy-manual (가전비교연구소)
+name: deploy (가전비교연구소)
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch: {}
 
 permissions:
