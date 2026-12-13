@@ -43,9 +43,10 @@ const unlinkHeld = (html) =>
 
 /** 같은 카테고리 우선, 부족하면 다른 공개 글로 채워 3개 */
 function relatedFor(post) {
+  // 글목록 섹션용 10편: 같은 카테고리 먼저(최신순), 나머지는 다른 카테고리로 채워 탭 필터가 동작하게 한다.
   const same = publicPosts.filter((p) => p.category === post.category && p.slug !== post.slug);
   const other = publicPosts.filter((p) => p.category !== post.category);
-  return [...same, ...other].slice(0, 3);
+  return [...same.slice(0, 6), ...other].slice(0, 10);
 }
 
 // ── 글 상세 (REDIRECTS 에 있는 옛 주소는 새 글로 보내는 stub 만 쓴다)

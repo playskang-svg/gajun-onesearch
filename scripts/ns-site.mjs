@@ -18,6 +18,7 @@ const cleanSort = (list) => [...list].sort((a, b) => (PINDA_CLEAN[b.image] ?? 0)
 import { PINDA_MAP } from '../content/pinda-map.mjs';
 import { card, priceBand, scoreBars, quotes, moreQuotes, score } from '../content/pinda-picks.mjs';
 import { head, header, footer, esc } from './template.mjs';
+import { afterPicksStack, guideSection, thumbForPost } from './article-sections.mjs';
 
 const PINDA = 'https://gajun.pinda.kr';
 const REL = 'nofollow sponsored noopener';
@@ -221,7 +222,19 @@ export function buildNs({ write, publicPosts }) {
         title: `${KW(c).head} 추천 TOP${list.length}, 만족도 1위 ${ranked[0].brand} ${ranked[0].model} | ${SITE.name}`,
         description: `${KW(c).head} 추천 TOP${list.length}: 판매량 상위 제품을 구매후기 만족도 점수, 항목별 응답 비율, 구매자 원문 후기로 비교했습니다 (${VERIFIED} 확인).`,
         canonical: `${base}pick/`, tab: 'category',
-        body: wrap('pick', `<section class="hsec"><h2 class="ph2">최고의 ${esc(pname(c))}</h2><p class="shs">${VERIFIED} 업데이트 · 쿠팡 판매량 상위 ${list.length}개 중 구매후기 만족도 순</p>${AD}<div class="picks">${picksHtml}</div></section>${howtoHub(c, postBy, prodBy)}`),
+        body: wrap('pick', `<section class="hsec"><h2 class="ph2">최고의 ${esc(pname(c))}</h2><p class="shs">${VERIFIED} 업데이트 · 쿠팡 판매량 상위 ${list.length}개 중 구매후기 만족도 순</p>${AD}<div class="picks" id="picks">${picksHtml}</div></section>${howtoHub(c, postBy, prodBy)}${afterPicksStack({
+          posts: [...c._posts].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 10),
+          categoryKey: c.id, keyword: pname(c), pindaCat: c.pinda || '', productLimit: 8,
+          articleMore: `/category/${c.id}/guide/`, weeklyMore: `/category/${c.id}/store/`,
+          banners: [
+            { badge: '랭킹 NEW', title: `${pname(c)} 순위 확인하기`, sub: '만족도·판매량·후기 수 기준으로 줄 세운 랭킹', href: `/category/${c.id}/ranking/` },
+            { badge: '맞춤추천', title: '조건으로 제품 찾기', sub: '브랜드와 사양으로 좁혀 보는 탐색', href: `/category/${c.id}/explore/`, cls: 'alt' },
+          ],
+          guideItems: [...c._posts].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 8).map((g) => ({
+            href: `/guide/${g.slug}/`, image: thumbForPost(g), title: g.title, subtitle: g.summary,
+            tab: kindOf(g), tabLabel: kindOf(g) === 'buy' ? '구매가이드' : '가전백과',
+          })),
+        })}`),
       }));
       urls.push({ loc: `${base}pick/`, pri: '0.8', freq: 'weekly' });
 
@@ -315,12 +328,13 @@ ${guides.length ? `<section class="hsec">${secH('관련 구매가이드', `/cate
   // ══ 구매가이드 / 가전백과 ══
   const contentsPage = (kind) => {
     const list = kind === 'buy' ? buyPosts : wikiPosts;
-    const panes = NS_GROUPS.map((g) => {
-      const items = g.key === 'popular' ? list.slice(0, 30) : list.filter((p) => groupOfPost(p) === g.key);
-      return `<div class="glist" data-gp="ct" data-g="${g.key}">${items.length ? items.map((p) => postCard(p, catName(p))).join('') : '<p class="empty">이 분류의 글은 준비 중입니다.</p>'}</div>`;
-    }).join('');
+    const groupName = (key) => (NS_GROUPS.find((g) => g.key === key) || {}).name || '기타';
+    const items = list.map((p) => ({
+      href: `/guide/${p.slug}/`, image: thumbForPost(p), title: p.title, subtitle: p.summary,
+      tab: groupOfPost(p) || 'etc', tabLabel: groupName(groupOfPost(p)),
+    }));
     return `<div class="wrap wide"><nav class="toptabs"><a href="/contents/guide/"${kind === 'buy' ? ' class="on"' : ''}>구매가이드</a><a href="/contents/encyclopedia/"${kind === 'wiki' ? ' class="on"' : ''}>가전백과</a><a href="/guide/">전체 글</a></nav>
-<h1 class="ph">${kind === 'buy' ? '구매가이드' : '가전백과'}</h1><p class="shs">${kind === 'buy' ? '판매량 상위 제품의 구매후기와 공개 사양으로 고르는 기준을 정리한 글' : '관리·청소·전기요금·안전 점검처럼 쓰면서 생기는 문제를 공식 자료로 정리한 글'} ${list.length}편</p>${groupTabs('ct')}${panes}</div>`;
+<h1 class="ph">${kind === 'buy' ? '구매가이드' : '가전백과'}</h1><p class="shs">${kind === 'buy' ? '판매량 상위 제품의 구매후기와 공개 사양으로 고르는 기준을 정리한 글' : '관리·청소·전기요금·안전 점검처럼 쓰면서 생기는 문제를 공식 자료로 정리한 글'} ${list.length}편</p>${guideSection({ items, uid: 'contents', heading: kind === 'buy' ? '카테고리별 구매가이드' : '카테고리별 가전백과', moreHref: '', withCss: true })}</div>`;
   };
   write('contents/guide/index.html', page({ title: `구매가이드 | ${SITE.name}`, description: '가습기·전기장판·로봇청소기 등 판매량 상위 가전을 구매후기와 공개 사양으로 고르는 구매가이드 모음.', canonical: `${SITE.domain}/contents/guide/`, tab: 'guide', body: contentsPage('buy') }));
   write('contents/encyclopedia/index.html', page({ title: `가전백과 | ${SITE.name}`, description: '가전 관리·청소·전기요금·수명과 안전 점검을 제조사 설명서와 공공기관 자료로 정리한 가전백과.', canonical: `${SITE.domain}/contents/encyclopedia/`, tab: 'guide', body: contentsPage('wiki') }));
