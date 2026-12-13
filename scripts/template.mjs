@@ -1,6 +1,8 @@
 import { NS_CSS } from './ns-css.mjs';
 import { SITE, CATEGORIES } from '../content/site.mjs';
 import { SRC, POST_SOURCES, CHECKED, CHECKED_LABEL } from '../content/sources.mjs';
+import { afterPicksStack, thumbForPost } from './article-sections.mjs';
+import { PINDA_MAP } from '../content/pinda-map.mjs';
 
 export const esc = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -421,18 +423,66 @@ function byline(iso, modIso) {
 }
 
 /** 글 상세 페이지 */
+
+// 구매가이드 상세 화면 (카테고리 제목·탭·히어로+사이드바). 상세 페이지에만 적용한다.
+const DETAIL_CSS = `
+.post-detail{scroll-margin-top:70px}
+.pd-cat{position:relative;text-align:center;margin:6px 0 10px}
+.pd-cat summary{list-style:none;cursor:pointer;font-size:22px;font-weight:900;letter-spacing:-.03em;display:inline-block}
+.pd-cat summary::-webkit-details-marker{display:none}
+.pd-cat summary span{font-size:15px;color:#6b7280}
+.pd-cat nav{position:absolute;left:50%;transform:translateX(-50%);top:calc(100% + 8px);z-index:20;background:#fff;border:1px solid #e5e7eb;border-radius:14px;box-shadow:0 12px 32px rgba(17,24,39,.14);padding:8px;display:grid;grid-template-columns:1fr 1fr;min-width:280px;text-align:left}
+.pd-cat nav a{padding:8px 10px;border-radius:8px;color:#111827;font-size:14px;font-weight:600}
+.pd-cat nav a:hover{background:#f3f5f8;text-decoration:none}
+.pd-tabs{display:flex;gap:4px;justify-content:center;border-bottom:1px solid #e5e7eb;margin:0 0 18px;overflow-x:auto;scrollbar-width:none}
+.pd-tabs::-webkit-scrollbar{display:none}
+.pd-tabs a{flex:0 0 auto;padding:9px 12px;font-size:15px;font-weight:700;color:#6b7280;border-bottom:2px solid transparent;margin-bottom:-1px}
+.pd-tabs a:hover{text-decoration:none;color:#111827}
+.pd-tabs a.on{color:#2563eb;border-bottom-color:#2563eb}
+.pd-hero-row{display:grid;grid-template-columns:1fr;gap:12px;margin:0 0 20px}
+@media(min-width:760px){.pd-hero-row{grid-template-columns:minmax(0,1fr) 190px;align-items:start}}
+.pd-hero{display:grid;place-items:center;aspect-ratio:16/10;background:#f3f5f8;border-radius:18px;overflow:hidden}
+.pd-hero img{width:78%;height:86%;object-fit:contain;mix-blend-mode:multiply}
+.pd-hero span{font-size:56px;font-weight:900;color:#9ca3af}
+.pd-side{border:1px solid #e5e7eb;border-radius:16px;padding:16px;background:#fff}
+@media(min-width:760px){.pd-side{position:sticky;top:76px}}
+.pd-actions{display:flex;justify-content:space-around;gap:8px;margin:0 0 14px}
+.pd-actions button{border:0;background:none;font:inherit;font-size:13px;font-weight:700;color:#374151;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;padding:4px 8px}
+.pd-actions i{font-style:normal;font-size:20px;line-height:1}
+.pd-actions button[aria-pressed="true"]{color:#2563eb}
+.pd-pick-btn{display:block;text-align:center;border:1.5px solid #2563eb;color:#2563eb;font-weight:800;border-radius:999px;padding:10px 12px}
+.pd-pick-btn:hover{background:#eef4ff;text-decoration:none}
+.pd-share-msg{font-size:12px;color:#6b7280;text-align:center;margin:8px 0 0;min-height:1em}
+.post-detail h1{font-size:30px;line-height:1.3;letter-spacing:-.03em;margin:10px 0 14px}
+@media(min-width:760px){.post-detail h1{font-size:34px}}
+.post-detail p{line-height:1.85;margin:0 0 16px}
+.post-detail .picks{scroll-margin-top:80px}
+`;
+
 export function renderPost(post, related = [], figure = '', faqList = [], options = {}) {
   const url = `${SITE.domain}/guide/${post.slug}/`;
+  // 픽 다음 스택: 글목록 → 관련 유튜브 → 이번주 인기 상품 → 구매가이드 (article-sections.mjs)
   const rel = related.length
-    ? `<h2>함께 보면 좋은 글</h2><div class="grid">${related
-        .map(
-          (r) =>
-            `<a class="card" href="/guide/${r.slug}/"><div class="k">${esc(
-              catName(r.category)
-            )}</div><div class="t">${esc(r.title)}</div><div class="d">${esc(r.summary)}</div></a>`
-        )
-        .join('')}</div>`
+    ? afterPicksStack({
+        posts: related,
+        categoryKey: post.category,
+        keyword: post.keywords?.[0] || catName(post.category),
+        pindaCat: (PINDA_MAP[post.slug] || [])[0] || '',
+        postCategory: post.category,
+        articleMore: `/guide/category/${post.category}/`,
+        weeklyMore: '/store/',
+        banners: [
+          { badge: '랭킹 NEW', title: '다양한 기준으로 제품 순위 확인하기', sub: '구매후기 만족도 점수 순으로 줄 세운 카테고리별 랭킹', href: '/ranking/' },
+          { badge: '맞춤추천', title: '조건에 맞는 제품 찾기', sub: '예산과 조건을 고르면 맞는 제품을 좁혀 드립니다', href: '/finder/', cls: 'alt' },
+        ],
+      })
     : '';
+  const heroImg = thumbForPost(post);
+  const hasPicks = post.body.includes('class="picks"');
+  const picksHref = hasPicks ? '#picks' : '#weekly';
+  const bodyHtml = hasPicks
+    ? markSponsored(insertFigure(post.body, figure)).replace('<div class="picks">', '<div class="picks" id="picks">')
+    : markSponsored(insertFigure(post.body, figure));
 
   const iso = post.date.replace(/\./g, '-');
   const hasSources = Boolean(post.sources?.length || (POST_SOURCES[post.slug] ?? []).length);
@@ -488,7 +538,21 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
       noindex: options.noindex ?? false,
     }) +
     header(post.category) +
-    `<main id="main-content"><div class="wrap">
+    `<main id="main-content"><div class="wrap post-detail" id="top">
+  <style>${DETAIL_CSS}</style>
+  <details class="pd-cat"><summary>${esc(catName(post.category))} <span aria-hidden="true">▾</span></summary><nav>${CATEGORIES.map((c) => `<a href="/guide/category/${c.id}/">${esc(c.name)}</a>`).join('')}</nav></details>
+  <nav class="pd-tabs" aria-label="글 안 이동"><a href="#top" class="on">통합</a><a href="${picksHref}">픽</a><a href="#weekly">랭킹</a><a href="#articles">탐색</a><a href="#guides">구매가이드</a></nav>
+  <div class="pd-hero-row">
+    <div class="pd-hero">${heroImg ? `<img src="${esc(heroImg)}" alt="${esc(post.title)} 대표 이미지">` : `<span aria-hidden="true">${esc(catName(post.category).slice(0, 1))}</span>`}</div>
+    <aside class="pd-side">
+      <div class="pd-actions">
+        <button type="button" data-pd-bookmark aria-pressed="false"><i aria-hidden="true">🔖</i>북마크</button>
+        <button type="button" data-pd-share><i aria-hidden="true">↗</i>공유</button>
+      </div>
+      <a class="pd-pick-btn" href="${picksHref}">추천제품 보기</a>
+      <p class="pd-share-msg" data-pd-msg role="status"></p>
+    </aside>
+  </div>
   <div class="meta"><span class="chip">${esc(catName(post.category))}</span><span>${esc(
       post.date
     )} 작성</span>${post.reviewed ? `<span>${esc(post.reviewed)} 내용 수정</span>` : ''}<a href="/guide/editorial/">가전비교연구소 · 편집 기준</a></div>
@@ -504,11 +568,12 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
         : '일반적인 확인 순서를 정리한 안내입니다. 개별 모델을 직접 시험하거나 고장을 진단한 결과가 아니며, 작업 전 해당 모델의 설명서와 서비스센터 안내를 확인하세요.'
     }</p>
   </div>
-  ${markSponsored(insertFigure(post.body, figure))}
+  ${bodyHtml}
   ${faqSection(faqList)}
   ${sourcesSection(post)}
   ${byline(iso, modIso)}
   ${rel}
+  <script>(function(){var msg=document.querySelector('[data-pd-msg]');var share=document.querySelector('[data-pd-share]');if(share)share.addEventListener('click',function(){var data={title:document.title,url:location.href};if(navigator.share){navigator.share(data).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(function(){msg.textContent='링크를 복사했습니다.'}).catch(function(){msg.textContent='주소창의 링크를 복사해 공유하세요.'})}else{msg.textContent='주소창의 링크를 복사해 공유하세요.'}});var bm=document.querySelector('[data-pd-bookmark]');if(bm){var key='pd-bookmark:'+location.pathname;try{bm.setAttribute('aria-pressed',localStorage.getItem(key)?'true':'false')}catch(e){}bm.addEventListener('click',function(){var on=bm.getAttribute('aria-pressed')!=='true';bm.setAttribute('aria-pressed',String(on));try{on?localStorage.setItem(key,'1'):localStorage.removeItem(key)}catch(e){}msg.textContent=on?'이 브라우저에 북마크했습니다.':'북마크를 해제했습니다.'})}})()</script>
 </div></main>` +
     `<script type="application/ld+json">${JSON.stringify(ld)}</script>` +
     footer()
