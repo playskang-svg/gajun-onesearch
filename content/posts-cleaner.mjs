@@ -39,6 +39,9 @@ export const cleanerPosts = [
 <h2>직배수 키트의 장단점</h2>
 <p>물통 갈기가 번거롭다면 베란다나 세탁실 수도관에 연결하는 <strong>직배수(자동 급수·배수) 키트</strong>가 가장 확실한 방법입니다. 세척 즉시 오수가 하수관으로 빠져 냄새 걱정이 줄어듭니다.</p>
 <p>단, 누수 차단 밸브가 포함된 정품 키트를 써야 아랫집 누수 사고를 막을 수 있습니다.</p>
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">냄새 관리가 번거롭다면 교체 후보의 물걸레 세척·건조 방식과 스테이션 관리 조건부터 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlweGwAOy" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 로보락 S10 MaxV Ultra 로봇청소기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 `,
   },
   {
@@ -83,9 +86,6 @@ export const cleanerPosts = [
 <p>배터리를 바꿀 때 어떤 제품이 맞는지는 흡입력 숫자만으로 정하기 어렵습니다. 무게와 먼지통까지 함께 보고 싶다면 아래 글을 참고해 보세요.</p>
 <p style="text-align:center;margin:14px 0"><a href="https://blog.naver.com/topclassbiz/224485177843" target="_blank" rel="noopener nofollow">무선청소기 추천, 흡입력만 보면 될까? 무게·배터리·먼지통까지 고르는 기준 7가지 (네이버 블로그)</a></p>
 
-
-<p class="aff-lead" style="margin:18px 0 4px;text-align:center">배터리를 바꿔도 흡입력이 안 돌아온다면 본체 교체 비용과 비교해 볼 때입니다.</p>
-<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6bOFZIGG" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 무선 스틱청소기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>정품 배터리와 호환 배터리, 무엇을 사야 하나요?</h2>
 <p>교체할 때 인터넷에서 반값에 파는 호환(사제) 배터리를 살지 고민하게 됩니다. 셀 용량만 보지 말고 <strong>배터리 보호 회로(BMS)의 과충전·과온도 차단 기능</strong>이 검증됐는지 확인하세요.</p>
 <p>KC 안전 인증을 반드시 확인해야 충전 중 화재 위험을 피할 수 있습니다.</p>
@@ -181,6 +181,9 @@ export const cleanerPosts = [
 </ol>
 <p>핸디형 제품 전반은 <a href="/guide/handheld-vacuum-role/">핸디청소기 글</a>에서 볼 수 있습니다.</p>
 
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">차량용으로 고른다면 모드별 사용시간과 노즐 구성, 보관 조건을 제품 사양에서 함께 확인하세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlmVV69rU" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 프리라벨 무선 차량용 진공 청소기 에어건 LS-3000 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 <h2>결론</h2>
 <p>무선청소기의 사용시간·충전시간·소음은 제품과 모드에 따라 크게 달랐고, 흡입력은 단위에 따라 숫자가 달라 보였습니다.</p>
 <div class="box tip">
@@ -256,6 +259,11 @@ export const cleanerPosts = [
   <li>먼지통 외에 필터와 흡입구(브러시)도 주기적으로 세척합니다.</li>
 </ul>
 
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">유형이 정해졌다면 로봇청소기와 무선 스틱청소기 후보의 사용시간·소음·구성품을 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlvZCTsHd" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 코드제로 R5 로봇청소기 R585WKA 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">직접 밀고 다니는 방식이 맞다면 무선 스틱청소기 후보의 무게와 모드별 사용시간을 확인하세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlnaZIVoa" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 비브르 스톰파워 무선 스틱 청소기 V25000 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 <h2>결론</h2>
 <p>무선청소기는 모드별 사용시간과 충전시간, 로봇청소기는 문턱·낙차와 배터리 교체 비용, 공통으로는 소음과 구성품을 기준으로 삼으세요. 자료가 오래돼 최신 사양은 모델별로 확인해야 합니다.</p>
 <div class="box tip">
@@ -321,6 +329,9 @@ export const cleanerPosts = [
   <li><strong>최대 모드 값인지 확인합니다.</strong> 최대 모드 사용시간은 7~15분으로 짧았습니다.</li>
   <li><strong>측정 기준을 확인합니다.</strong> IEC 62885-4(무선) 같은 기준이 없는 값은 비교하기 어렵습니다.</li>
 </ol>
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">사양표 읽는 순서를 익혔다면 실제 제품 표기에서 흡입력 단위와 모드별 사용시간을 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlnaZIVoa" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 비브르 스톰파워 무선 스틱 청소기 V25000 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 
 <h2>결론</h2>
 <p>마루 청소가 주 용도라면 흡입력 숫자 경쟁보다 사용시간, 소음, 충전시간을 함께 보세요.</p>
@@ -482,6 +493,9 @@ export const cleanerPosts = [
   <li><strong>안전 수칙</strong>: 불씨나 액체는 흡입하지 않고, 정품 충전기를 씁니다.</li>
 </ol>
 <p>청소기 유형별 차이는 <a href="/guide/vacuum-type-guide/">로봇청소기·무선청소기·물걸레청소기 비교</a>에서 이어서 볼 수 있습니다.</p>
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">좁은 자리 전용으로 본다면 무게와 충전 방식, 노즐 구성을 함께 확인하세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlmHT7GUe" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 디에스가추몰 충전식 무선 멀티 핸디 청소기 YQ-669 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 
 <h2>결론</h2>
 <p>핸디청소기만의 공식 시험은 없었습니다. 가장 가까운 스틱형 시험에서 최대모드는 7~15분, 충전시간은 최대 4시간 36분(2022년)이었습니다.</p>
