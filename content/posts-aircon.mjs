@@ -45,6 +45,11 @@ export const airconPosts = [
 <h2>이건 물 떨어짐이 아닐 수도</h2>
 <p>실내 습도가 매우 높을 때 <strong>차가워진 배관 표면에 이슬이 맺혀</strong> 떨어지는 경우가 있습니다. 이때는 실내기 본체가 아니라 배관을 감싼 보온재 근처가 젖습니다. 보온재가 낡아 벌어졌다면 교체로 해결됩니다.</p>
 <p>물과 함께 곰팡이 냄새가 난다면 내부 오염이 상당히 진행된 상태입니다. <a href="/guide/aircon-smell/">에어컨 냄새 제거</a>를 함께 보세요.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">배수 점검과 함께 내부 오염이 의심된다면 에어컨 세정제 사용 범위도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ9PkR3jo" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 산도깨비 에어컨세정제 330ml 2개 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">수리비가 커서 교체를 검토 중이라면 벽걸이 모델 사양도 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ8v2dhtI" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 인버터 휘센 벽걸이 에어컨 6평 SQ06FA1WDS 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -109,6 +114,11 @@ export const airconPosts = [
 
 <h2>냄새가 계속 빨리 돌아온다면</h2>
 <p>세척 후 얼마 지나지 않아 냄새가 다시 난다면 <strong>내부가 계속 젖은 상태</strong>일 가능성이 큽니다. 배수가 원활한지 확인하세요. 물이 고여 있으면 곰팡이는 반드시 다시 자랍니다. <a href="/guide/aircon-water-drip/">에어컨 물 떨어짐</a> 편에서 배수 확인 방법을 다룹니다.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">냄새 원인이 오염이라면 에어컨 세정제 사용 범위와 주의사항부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ9PkR3jo" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 산도깨비 에어컨세정제 330ml 2개 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">실내 공기질 관리까지 함께 보려면 공기청정기 사양도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inli9jd9tA" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 퓨리케어 360도 Hit 공기청정기 AS186HWWA 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -170,6 +180,11 @@ export const airconPosts = [
 
 <h2>자동 청소 기능이 있어도 필터는 봐야 한다</h2>
 <p>'자동 필터 청소' 기능이 있는 모델도 <strong>모아 둔 먼지통은 직접 비워야</strong> 합니다. 자동 기능만 믿고 몇 년을 두면 먼지통이 가득 차 기능이 무력해집니다. 모델별 위치와 방법은 사용설명서를 확인하세요.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">필터 청소와 함께 내부 오염이 걱정된다면 에어컨 세정제 사용 범위도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ9PkR3jo" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 산도깨비 에어컨세정제 330ml 2개 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">작은 방 공기질 관리를 병행하려면 미니 공기청정기 사양도 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inljnIvNOC" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 필립스 미니 공기청정기 600 시리즈 AC0650 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -232,6 +247,11 @@ export const airconPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 필터는 2주에 한 번 씻고, 열교환기와 송풍팬은 건드리지 말고, 실외기는 통풍과 먼지를 확인하세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">셀프 청소가 가능한 범위라면 에어컨 세정제 주의사항부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ9PkR3jo" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 산도깨비 에어컨세정제 330ml 2개 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">셀프 청소로 해결이 안 돼 교체를 검토 중이라면 벽걸이 모델도 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ8v2dhtI" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 인버터 휘센 벽걸이 에어컨 6평 SQ06FA1WDS 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -291,6 +311,11 @@ export const airconPosts = [
 
 <h2>건강 관련</h2>
 <p>곰팡이 포자는 호흡기 자극이나 알레르기 반응을 유발할 수 있습니다. 에어컨을 켤 때 기침이나 재채기가 반복된다면 내부 상태를 점검해 보시기 바랍니다. 다만 증상의 원인 판단은 의료 영역이므로, 건강 문제가 의심되면 전문의와 상담하세요.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">곰팡이 제거 범위를 확인했다면 에어컨 세정제 같은 관리 용품도 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ9PkR3jo" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 산도깨비 에어컨세정제 330ml 2개 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">습도가 높은 방이라면 제습기로 실내 습도를 함께 관리하는 방법도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlnEip9ae" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 위닉스 뽀송 제습기 12L DXTE120-MPK 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -355,6 +380,11 @@ export const airconPosts = [
   <div class="bt">참고</div>
   <p style="margin:0">이 글은 견적 비교 기준을 안내할 뿐 특정 금액을 보장하지 않습니다. 비용은 지역·업체·제품 상태에 따라 크게 다르므로 방문 견적으로 확인하시기 바랍니다.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">셀프 청소가 가능한 범위라면 에어컨 세정제 같은 관리 용품부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ9PkR3jo" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 산도깨비 에어컨세정제 330ml 2개 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">청소로 해결이 안 돼 교체를 검토 중이라면 벽걸이 모델 사양도 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ8v2dhtI" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 인버터 휘센 벽걸이 에어컨 6평 SQ06FA1WDS 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -421,6 +451,11 @@ export const airconPosts = [
   <div class="bt">참고</div>
   <p style="margin:0">추가 비용 항목과 기본 설치 범위는 제조사·판매처·설치 업체에 따라 다릅니다. 구매 전 판매처에 기본 설치 범위를 문서로 확인하시기 바랍니다.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">설치 조건을 확인했다면 방 크기에 맞는 벽걸이 모델의 사양부터 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ8v2dhtI" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 인버터 휘센 벽걸이 에어컨 6평 SQ06FA1WDS 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">설치 후 실외기 관리까지 생각한다면 실외기 커버 같은 관리 용품도 함께 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0GcDZv8S" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 쿨팩토리 에어컨 실외기 커버 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -477,6 +512,11 @@ export const airconPosts = [
 <h2>자주 묻는 질문</h2>
 <p><strong>Q. 에어컨 효율은 무엇으로 나타내나요?</strong><br>공단 제품검색 화면에는 냉방기간에너지소비효율(CSPF)과 월간소비전력량이 표시됩니다. 값이 클수록 같은 냉방능력에서 전력을 덜 쓰는 제품입니다.</p>
 <p><strong>Q. 우리 집 전기요금도 똑같이 줄어드나요?</strong><br>아닙니다. 공단 표는 kWh당 160원 단순 적용이고, 실제 요금은 누진제와 사용 패턴에 따라 달라집니다.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">등급과 소비전력을 확인했다면 실제 벽걸이 모델의 표기 사양과 맞춰 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ8v2dhtI" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 인버터 휘센 벽걸이 에어컨 6평 SQ06FA1WDS 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">냉방 효율을 높이는 보조 수단으로 서큘레이터를 함께 쓰는 방법도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlk2Fd2Dk" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 듀플렉스 스탠드형 서큘레이터 DPK-55CF 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -562,6 +602,11 @@ export const airconPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 부품보유기간은 제조일부터 8년이니 제조일자를 먼저 확인하고, 서비스 접근성은 제조사에 직접 문의하세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">보증과 부품 조건을 확인했다면 비교 후보 벽걸이 모델의 사양도 함께 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ8v2dhtI" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 인버터 휘센 벽걸이 에어컨 6평 SQ06FA1WDS 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">작은 방 냉방을 보조할 탁상용 서큘레이터도 함께 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlky5W9Tw" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 Rotima 무선 탁상용 자동회전 써큘레이터 TF9 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 ];

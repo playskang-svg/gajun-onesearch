@@ -104,6 +104,9 @@ export const dec05Posts = [
   <li>노써치, 신일전자 SEH-HW2800HS 스펙(최대 소비전력 2,800W) — <a href="https://nosearch.com/product/season/electric_heater/detail/SEH-HW2800HS" target="_blank" rel="noopener">nosearch.com</a> (2026년 12월 5일 확인)</li>
   <li>공정거래위원회·한국소비자원, 「겨울철 난방용품 화재 안전사고 주의보 발령」(2025년 12월) — <a href="https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&amp;key=12&amp;searchCtgry=01,02&amp;nttSn=46724" target="_blank" rel="noopener">ftc.go.kr</a></li>
 </ul>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">난방기 전기요금을 비교 중이라면 PTC 온풍기 소비전력 표기도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlt6gI7Ge" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 따스온 PTC 스마트 리모컨 온풍기 CYH-2300PTC 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -200,6 +203,11 @@ export const dec05Posts = [
   <li>신일전자, 욕실용 PTC 온풍기 SEH-PT8160·SEH-TG8366 사용설명서(900W/1,500W, IPX4, 설치 높이) — <a href="https://www.shinil.co.kr/files/import/pds/manual/1860_1/SEH-PT8160_SEH-TG8366_-3283bc20.pdf" target="_blank" rel="noopener">shinil.co.kr</a> (2026년 12월 5일 확인)</li>
   <li>힘펠 욕실 환기가전 휴젠뜨3 제품 자료(FHD3-C150P 모드별 소비전력) — <a href="https://brand.hldni.com/taehwagang/file/%EC%84%A4%EB%B9%84%EC%A0%84%EA%B8%B0_%EC%9A%95%EC%8B%A4%EB%B3%B5%ED%95%A9%ED%99%98%ED%92%8D%EA%B8%B0.pdf" target="_blank" rel="noopener">힘펠 휴젠뜨3 PDF</a> (2026년 12월 5일 확인)</li>
 </ul>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">욕실 난방 시간을 정했다면 온풍기 안전장치와 소비전력 표기부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlukOYMUu" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 홈플래닛 PTC 타워 리모컨 온풍기 DQ2133R 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">다른 PTC 온풍기와 표기 사양을 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlt6gI7Ge" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 따스온 PTC 스마트 리모컨 온풍기 CYH-2300PTC 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 ];

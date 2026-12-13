@@ -42,6 +42,11 @@ export const digitalPosts = [
 
 <p>80% 충전 제한을 실제로 켜는 메뉴 위치는 제조사마다 다릅니다. LG 그램·갤럭시북·맥북별 설정 경로는 <a href="https://notebook.tipspedia.kr/posts/laptop-battery-charge-limit/">노트북 배터리 충전 제한 설정 방법</a>에 모델별로 정리돼 있습니다.</p>
 <p>모니터를 오래 보는 작업 환경이라면 <a href="/guide/monitor-refresh-rate/">모니터 주사율과 눈 피로 줄이는 설정</a>도, 다른 리튬이온 가전 관리는 <a href="/guide/cordless-vacuum-battery/">무선청소기 배터리 관리법</a>도 참고하세요.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">발열 관리가 필요하다면 노트북 쿨링 패드 사용 조건부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0EQNhLyK" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 앱코 게이밍 노트북 쿨링 패드 NC500 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">쿨러 먼지 청소에 쓸 핸디 청소기 사양도 함께 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlmHT7GUe" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 디에스가추몰 충전식 무선 멀티 핸디 청소기 YQ-669 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
   {
@@ -79,8 +84,8 @@ export const digitalPosts = [
 </div>
 
 
-<p class="aff-lead" style="margin:18px 0 4px;text-align:center">144Hz를 제대로 쓰려면 그래픽카드 출력과 케이블 규격도 함께 맞춰야 합니다.</p>
-<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6oRieLdY" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 144Hz 모니터 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">주사율 표기를 확인했다면 144Hz 모니터 해상도와 입력 단자도 함께 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0DAvcHa8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 한성컴퓨터 FHD IPS 144Hz 모니터 TFG27F14P2 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>블루라이트 차단 필터의 진실</h2>
 <p>화면을 지나치게 누렇게 만드는 블루라이트 차단 앱은 색상 왜곡을 불러와 오히려 그래픽 작업이나 영상 감상 시 눈을 찌푸리게 만듭니다. 가장 중요한 것은 <strong>50분 작업 후 5분간 6m 먼 곳을 바라보는 20-20-20 휴식 규칙</strong>과 적절한 실내 간접 조명(모니터 뒤편 백라이트 바) 설치입니다.</p>
 `,

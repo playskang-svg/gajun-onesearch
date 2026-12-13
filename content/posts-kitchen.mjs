@@ -40,6 +40,11 @@ export const kitchenPosts = [
   <div class="bt">식초 대신 구연산을 쓰세요</div>
   <p style="margin:0">통세척 시 식초를 부으면 내부 고무 패킹과 금속 부품을 부식시킬 수 있습니다. 전용 클리너가 없다면 <strong>가루 구연산 30~50g</strong>을 세제 투입구에 넣고 최고온 코스(스팀/통살균)를 빈 통으로 돌리면 내부 스테인리스 물때와 냄새가 말끔히 씻겨 나갑니다.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">물얼룩 원인을 확인했다면 린스 투입량 조절 방법부터 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0vAjnHjM" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 프로쉬 식기세척기 린스 750ml 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">세제 종류가 원인일 수 있으니 전용 세제 사용 조건도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0ujPIFi0" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 프로쉬 그린레몬 식기세척기 세제 클래식 70p 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
   {
@@ -82,6 +87,11 @@ export const kitchenPosts = [
   <li><strong>자석 부착 테스트</strong> — 냄비 바닥에 자석을 댔을 때 <strong>착 달라붙어야</strong> 인덕션에서 유도가열이 정상 작동합니다.</li>
   <li><strong>바닥 평평도</strong> — 냄비 바닥이 오목하거나 굴곡진 제품은 열전달 효율이 50% 이하로 급감하고 화구 센서 오류를 일으킵니다. 평평한 두꺼운 통3중/통5중 스테인리스나 주물 냄비가 최적입니다.</li>
 </ul>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">상판 손상이 심해 교체를 검토 중이라면 인덕션 화구 구성부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0l8ucN9U" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 삼성전자 비스포크 인덕션 3구 NZ63DG403CFK 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">조리 부담을 나눌 보조 가전이 필요하다면 에어프라이어 용량도 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inliUwnNlc" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 OYEAH 저소음 에어프라이어 4.5L AF-4501 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
   {
@@ -119,6 +129,11 @@ export const kitchenPosts = [
 
 <h2>평소 냄새 배임 방지 꿀팁</h2>
 <p>조리가 끝난 후 <strong>전자레인지 문을 5~10분간 열어두어 내부 습기와 냄새를 완전히 배출</strong>시키는 습관만 들여도 곰팡이와 찌든 냄새의 90%를 막을 수 있습니다.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">청소로 해결이 안 돼 교체를 검토 중이라면 전자레인지 용량부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0nELiMCq" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 DIOS 오브제컬렉션 전자레인지 23L MWJ23PI 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">주방 소형가전을 함께 정리 중이라면 전기주전자 용량도 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlpyjfPJ6" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 키친아트 솔리드 전기주전자 1.5L KAEK-B1500FT 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -200,6 +215,11 @@ export const kitchenPosts = [
 
 <h2>정리</h2>
 <p>냄비를 바꿀 생각이 없으면 하이라이트, 조리 속도와 상판 온도가 중요하면 인덕션입니다. 어느 쪽이든 <strong>구매 전에 자석 테스트와 차단기 용량 확인, 빌트인이면 타공 치수 측정</strong>까지 마치면 설치 당일에 당황할 일이 없습니다. 가격은 유통 경로와 시기에 따라 계속 달라지므로, 제품값만이 아니라 전기공사와 냄비 교체까지 합친 총비용으로 비교하세요.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">가열 방식을 정했다면 인덕션 화구 구성과 설치 조건부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0l8ucN9U" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 삼성전자 비스포크 인덕션 3구 NZ63DG403CFK 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">보조 조리 가전이 필요하다면 에어프라이어 용량도 함께 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlircSdt6" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 루니엘 글래시 유리 에어프라이어 5.5L RNE-AF5549 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -289,6 +309,11 @@ export const kitchenPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 수입이냐 국내냐보다, 품질보증서·인증 조회·한글 안전 표시·설치 치수를 문서로 확인하고 고르세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">체크리스트를 확인했다면 국내 빌트인 인덕션 사양과도 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0l8ucN9U" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 삼성전자 비스포크 인덕션 3구 NZ63DG403CFK 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">보조 조리 가전이 필요하다면 에어프라이어 용량도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inliFPv54e" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 OYEAH 저소음 시각화 에어프라이어 5.0L 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -338,12 +363,12 @@ export const kitchenPosts = [
 
 <div class="box tip">
   <div class="bt">보조 화구 하나만 더 필요한 경우</div>
-  <p style="margin:0">주 화구는 이미 있고 라면이나 간단한 조리를 위한 화구 하나만 더 필요하다면, 콘센트에 꽂아 쓰는 1구 제품이 배선 공사 없이 가장 간단한 선택입니다. <a href="https://link.coupang.com/re/AFFSDP?lptag=AF5563346&amp;subid=linkmgr&amp;pageKey=8090581916&amp;itemId=25612665109&amp;vendorItemId=93627150660&amp;traceid=V0-153-a73fba33b149234f&amp;requestid=20260911074231889303249310&amp;token=31850C%7CMIXED&amp;pt=0&amp;slot=1" target="_blank" rel="nofollow sponsored noopener">키친아트 허브 인덕션 1구</a>가 이 구간의 제품으로, 이 글을 쓴 시점의 판매가는 3만 원대 후반이었습니다. 가격과 재고는 수시로 바뀌므로 구매 시점에 직접 확인하세요. 다만 포터블 제품도 정격소비전력만큼 전기를 끌어가므로, 같은 멀티탭에 전자레인지나 전기포트를 함께 물리지 않는 것이 안전합니다.</p>
+  <p style="margin:0">주 화구는 이미 있고 라면이나 간단한 조리를 위한 화구 하나만 더 필요하다면, 콘센트에 꽂아 쓰는 1구 제품이 배선 공사 없이 가장 간단한 선택입니다. 콘센트형 1구 인덕션이 이 구간의 제품입니다. 다만 포터블 제품도 정격소비전력만큼 전기를 끌어가므로, 같은 멀티탭에 전자레인지나 전기포트를 함께 물리지 않는 것이 안전합니다.</p>
 </div>
 
 <div class="box tip">
   <div class="bt">3~4인 가구용 3구 빌트인 구간</div>
-  <p style="margin:0">3~4인 가구에서 국·찌개와 반찬을 동시에 올린다면 3구가 기준선입니다. <a href="https://link.coupang.com/re/AFFSDP?lptag=AF5563346&amp;subid=linkmgr&amp;pageKey=8487607453&amp;itemId=25746973641&amp;vendorItemId=92735304323&amp;traceid=V0-153-a5dfd6155065e420&amp;requestid=20260911074231889303249310&amp;token=31850C%7CMIXED&amp;pt=0&amp;slot=2" target="_blank" rel="nofollow sponsored noopener">쿠첸 IH BLACK 3400 3구 인덕션(방문설치)</a>처럼 방문 설치가 포함된 제품은 기사가 현장에서 배선과 타공 조건을 확인해주므로 빌트인 교체가 처음이라면 부담이 덜합니다. 이 글을 쓴 시점의 판매가는 20만 원대 후반이었고, 배선 신설 같은 추가 공사가 필요하면 그 비용은 별도입니다. 주문 전에 <a href="https://www.cuchen.com/" target="_blank" rel="noopener">제조사 공식 사이트</a>에서 해당 모델의 정격소비전력과 매립 치수를 확인해 우리 집 상판·분전반 조건과 맞춰보세요.</p>
+  <p style="margin:0">3~4인 가구에서 국·찌개와 반찬을 동시에 올린다면 3구가 기준선입니다. <a href="https://link.coupang.com/a/jr0l8ucN9U" target="_blank" rel="nofollow sponsored noopener">삼성전자 비스포크 인덕션 3구 NZ63DG403CFK</a>처럼 3구 빌트인 제품은 설치 전에 배선과 타공 조건을 확인해야 하며, 배선 신설 같은 추가 공사가 필요하면 그 비용은 별도입니다. 주문 전에 <a href="https://www.cuchen.com/" target="_blank" rel="noopener">제조사 공식 사이트</a>에서 해당 모델의 정격소비전력과 매립 치수를 확인해 우리 집 상판·분전반 조건과 맞춰보세요.</p>
 </div>
 
 <h2>구 수를 늘리면 전기요금도 그만큼 오를까</h2>
@@ -371,6 +396,9 @@ export const kitchenPosts = [
   <div class="bt">고지</div>
   <p style="margin:0">이 글에는 제휴 링크가 포함되어 있으며, 구매 시 일정액의 수수료를 받을 수 있습니다. 수수료는 제품 평가 내용에 영향을 주지 않으며, 가격과 재고는 수시로 변동되므로 구매 시점에 직접 확인하시기 바랍니다.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">화구를 늘리기 전에 보조 조리 가전으로 해결되는지도 함께 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlircSdt6" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 루니엘 글래시 유리 에어프라이어 5.5L RNE-AF5549 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -433,6 +461,11 @@ export const kitchenPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 의무사용기간 안 해지는 남은 임대료의 10% 위약금 기준이 있고, 기간이 지나도 철거비·등록비는 청구될 수 있습니다. 계약서의 해지비용 항목부터 확인하세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">구매형이 맞는 조건이라면 직수 정수기 설치 조건부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0oPsPhts" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 쿠쿠 인스퓨어 언더싱크 정수기 CPF-C1701C 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">간단한 대안으로 브리타 필터 사용 조건도 함께 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0qaDiont" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 브리타 정수기 필터 막스트라 프로 3p 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -485,6 +518,11 @@ export const kitchenPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 필터는 설명서 기준으로 바꾸고, 물이 나오는 꼭지는 직접 소독하고, 렌탈 점검에 취수부 소독이 들어 있는지 확인하세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">필터 교체 주기를 확인했다면 브리타 필터 규격부터 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0qaDiont" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 브리타 정수기 필터 막스트라 프로 3p 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">정수기 교체를 검토 중이라면 직수형 설치 조건도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0oPsPhts" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 쿠쿠 인스퓨어 언더싱크 정수기 CPF-C1701C 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -564,6 +602,11 @@ export const kitchenPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 인용수는 가구원 수가 아니라 표시 용량입니다. 가구원 수로 시작해 Wh/회, 건조 방식, 내부 치수를 비교하고 설치 조건은 제조사에 확인하세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">인원수에 맞는 용량을 정했다면 카운터탑 식기세척기 설치 조건부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inln7rqzcW" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 삼성전자 Bespoke 카운터탑 식기세척기 6인용 DW30FB300CW0 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">대용량이 필요한 집이라면 빌트인 14인용 사양도 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inloAXMNSC" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 디오스 오브제컬렉션 빌트인 식기세척기 14인용 DUE6BGL3E 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 ];

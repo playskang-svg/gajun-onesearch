@@ -174,6 +174,11 @@ ${fig('ultrasonic-cleaner-no-install-dw.jpg', '주방 상판 위 물통이 달�
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 작은 물건은 초음파, 그릇은 식기세척기, 과일은 물에 담갔다가 흐르는 물로.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">사용 범위를 확인했다면 초음파 세척기 수조 용량부터 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0sQyYjBI" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 빈크루즈 초음파 세척기 BCUC-750 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">바닥 청소까지 맡길 기기가 필요하다면 스팀청소기 사양도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0wTKi5vM" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 한경희생활과학 2in1 스팀청소기 HSM-1010TI 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
   {
@@ -258,6 +263,11 @@ ${fig('commercial-dishwasher-conveyor.jpg', '급식실 주방의 긴 컨베이�
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 가게는 업소용, 세제는 자동식기세척기용 표시 확인, 식기 표면 71℃로 성능 점검.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">업소용 기준을 확인했다면 식기세척기 용량과 설치 조건부터 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0Cf8PKBo" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 우성 업소용 식기세척기 WSD-8000 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">전용 세제 사용 조건도 함께 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0ujPIFi0" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 프로쉬 그린레몬 식기세척기 세제 클래식 70p 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
   {
@@ -346,6 +356,11 @@ ${fig('dishwasher-detergent-filter.jpg', '식기세척기 하단 필터를 꺼�
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ "자동식기세척기용" 표시 확인 → 제형 선택 → 1회 비용 비교, 주방세제·식초 대용은 금지.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">제형별 차이를 확인했다면 식기세척기 전용 세제 사용량 표기부터 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0ujPIFi0" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 프로쉬 그린레몬 식기세척기 세제 클래식 70p 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">물얼룩이 걱정된다면 린스 사용 조건도 함께 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0vAjnHjM" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 프로쉬 식기세척기 린스 750ml 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
   {
@@ -429,6 +444,9 @@ ${fig('no-drill-dishwasher-freestanding.jpg', '주방 하부장 옆에 세워 �
 
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">하부장 공사 없이 상판에 올려 쓰는 카운터탑 방식이 맞다면 급수 연결 방식과 놓을 자리 치수부터 확인해 보세요.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inln7rqzcW" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 삼성전자 Bespoke 카운터탑 식기세척기 6인용 DW30FB300CW0 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">설치 조건이 되는 집이라면 빌트인 식기세척기 용량도 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlomw49Tg" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 디오스 오브제컬렉션 빌트인 식기세척기 12인용 DUE1BGLE 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 ];

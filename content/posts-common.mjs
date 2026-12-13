@@ -57,6 +57,11 @@ export const commonPosts = [
 <h2>예전 1등급과 지금 1등급은 같은가요?</h2>
 <p>같지 않을 수 있습니다. 효율 기준은 기술 발전에 따라 주기적으로 강화됩니다. 그래서 <strong>몇 년 전 1등급과 지금의 1등급은 다른 수준</strong>일 수 있습니다. 중고 제품이나 오래 진열된 제품을 볼 때 유의할 점입니다.</p>
 <p>가전별 실제 전기요금 계산은 <a href="/guide/electricity-cost/">가전 전기요금 계산법</a>에서 다룹니다. 품목별 사례는 <a href="/guide/energy-grade1-aircon/">1등급 에어컨</a>과 <a href="/guide/energy-grade1-dehumidifier/">1등급 제습기</a> 글에서 이어 볼 수 있습니다.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">등급을 따져 고르는 대표 품목인 제습기의 표기 사양부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlnSQMXFk" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 휘센 오브제컬렉션 제습기 20L DQ205PEGA 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">용량이 다른 제습기와 등급·소비전력 표기를 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlnEip9ae" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 위닉스 뽀송 제습기 12L DXTE120-MPK 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -114,6 +119,11 @@ export const commonPosts = [
 <h2>대기전력도 있다</h2>
 <p>꺼져 있어도 플러그가 꽂혀 있으면 소량의 전력이 소모됩니다. 개별 기기의 양은 적지만 개수가 많으면 무시할 수 없습니다. 다만 <strong>냉장고처럼 계속 켜 둬야 하는 기기</strong>는 해당하지 않고, 셋톱박스·충전기·전자레인지처럼 대기 상태가 긴 기기가 대상입니다.</p>
 <p>효율 등급 라벨을 읽는 법은 <a href="/guide/energy-grade/">에너지 소비효율 등급</a>에 정리했습니다.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">계산법을 확인했다면 오래 켜 두는 공기청정기의 소비전력 표기도 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inli9jd9tA" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 퓨리케어 360도 Hit 공기청정기 AS186HWWA 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">소비전력이 큰 난방기기는 정격 표기를 먼저 확인하는 것이 좋습니다.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlt6gI7Ge" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 따스온 PTC 스마트 리모컨 온풍기 CYH-2300PTC 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -189,6 +199,9 @@ export const commonPosts = [
 <p>실내 쾌적 습도는 일반적으로 <strong>40~60%</strong>로 봅니다. 너무 낮추면 호흡기가 건조해지고 전력도 낭비됩니다.</p>
 <p>습도계를 두고 숫자를 확인하면서 쓰는 편이 좋습니다. 습기 때문에 빨래 냄새가 고민이라면 <a href="/guide/laundry-sour-smell/">빨래 쉰내 제거</a>도 함께 보세요.</p>
 <p>제습과 공기청정을 한 대로 해결할지 고민 중이라면 <a href="/guide/dehumidifier-air-purifier-combo/">제습기 공기청정기 겸용, 하나로 되는 집과 따로 사야 하는 집</a>에서 평수와 놓을 자리 기준을 확인하세요.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">제습기가 맞는 상황이라면 대용량 제습기 사양과 배수 방식부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlnSQMXFk" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 휘센 오브제컬렉션 제습기 20L DQ205PEGA 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -249,6 +262,11 @@ export const commonPosts = [
 
 <h2>겨울철 관리</h2>
 <p>에어컨을 쓰지 않는 계절에도 실외기는 밖에 있습니다. 비닐로 완전히 감싸면 습기가 갇혀 부식이 생길 수 있으니, 덮더라도 <strong>통풍이 되는 방식</strong>이어야 합니다. 시즌 시작 전에는 먼지를 걷어내고 <a href="/guide/aircon-filter-clean/">필터를 청소</a>한 뒤 시운전해 보세요.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">실외기 주변 환경을 정리했다면 실외기 커버 같은 관리 용품도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0GcDZv8S" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 쿨팩토리 에어컨 실외기 커버 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">실내기 오염이 함께 의심된다면 에어컨 세정제 사용 범위도 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ9PkR3jo" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 산도깨비 에어컨세정제 330ml 2개 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -309,6 +327,9 @@ export const commonPosts = [
 <h2>자주 묻는 질문</h2>
 <p><strong>Q. 40dB대 제습기는 거의 안 들리나요?</strong><br>소비자원 시험에서 제습기 소음은 43~57dB 범위였습니다. 사양표 숫자가 이보다 훨씬 낮다면 어떤 조건에서 쟀는지 설명서에서 확인하세요.</p>
 <p><strong>Q. 소음 시험은 어떤 기준인가요?</strong><br>소비자원은 음향파워레벨을 KS C IEC 60704-1 방식으로 측정했습니다. 집에서 귀로 듣는 소리와는 단위가 달라, 절대 크기보다 제품 간 비교용으로 보는 것이 적절합니다.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">소음 표기를 확인했다면 제습 용량과 운전 모드도 함께 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlnEip9ae" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 위닉스 뽀송 제습기 12L DXTE120-MPK 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -371,6 +392,9 @@ export const commonPosts = [
 <h2>자주 묻는 질문</h2>
 <p><strong>Q. 1등급이면 무조건 전기요금이 가장 적게 나오나요?</strong><br>아닙니다. 제습량이 큰 1등급 제품은 작은 제품보다 소비전력이 클 수 있으니 월간 소비전력량으로 비교하세요.</p>
 <p><strong>Q. 등급은 시간이 지나도 같은가요?</strong><br>한국에너지공단은 기준 강화 등에 따라 에너지절약 효과가 달라질 수 있다고 안내합니다. 구매 시점의 라벨을 기준으로 보세요.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">등급 기준을 확인했다면 대용량 제습기의 표기 사양과 맞춰 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlnSQMXFk" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 휘센 오브제컬렉션 제습기 20L DQ205PEGA 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -421,6 +445,11 @@ export const commonPosts = [
 
 <h2>방식보다 더 중요한 것</h2>
 <p>어떤 방식이든 <strong>물을 매일 갈고 정기적으로 세척하지 않으면</strong> 장점이 사라집니다. 세척 주기와 방법, 꼭 피해야 할 것은 <a href="/guide/humidifier-hygiene/">가습기 위생 관리</a>에서 이어서 다룹니다.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">초음파식이 맞는 조건이라면 가습기 용량과 세척 방식부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inluzBN3UO" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 홈플래닛 초음파 가습기 4L H1001D11 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">큰 방에서 쓸 대용량 가습기 사양도 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlu2YrecC" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 닥터하르 5L 대용량 듀얼 미스트 가습기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -478,6 +507,9 @@ export const commonPosts = [
 <h2>결론</h2>
 <p>가습 방식별 차이는 <a href="/guide/humidifier-types-guide/">가습기 종류 비교</a>, 아기 방에서 쓸 때 주의할 점은 <a href="/guide/humidifier-newborn-safety/">신생아 가습기 안전</a>에 정리했습니다.</p>
 <p>가습기 방식이 무엇이든 위생 관리의 기본은 같습니다. <strong>매일 물 교체, 주기적 세척, 완전 건조</strong> 세 가지만 지켜도 가습기로 인한 위생 문제는 대부분 예방할 수 있습니다.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">세척이 쉬운 구조인지가 중요하다면 가습기 물통 구조부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inluzBN3UO" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 홈플래닛 초음파 가습기 4L H1001D11 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -535,6 +567,11 @@ export const commonPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 공식 권장은 습도 40~60%입니다. 습도계로 확인하고, 차가운 창과 벽의 결로를 살피고, 수조는 주기적으로 씻으세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">놓는 위치를 정했다면 방 크기에 맞는 대용량 가습기 사양도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlu2YrecC" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 닥터하르 5L 대용량 듀얼 미스트 가습기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">작은 방용 가습기 사양도 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inluzBN3UO" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 홈플래닛 초음파 가습기 4L H1001D11 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -602,6 +639,11 @@ export const commonPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 미니가습기는 소비자원 시험 대상이 아니었습니다. 습도 40~60%를 습도계로 확인하고, 수조 용량·가습 방식·세척 구조를 보고 고르세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">책상 위에서 쓸 미니 가습기라면 용량과 분무 방식부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inluOdisQC" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 SUNGOD 미니 가습기 듀얼미스트 500ml J8 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">방 전체 습도를 올리려면 일반 가습기 사양도 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inluzBN3UO" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 홈플래닛 초음파 가습기 4L H1001D11 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -764,6 +806,9 @@ export const commonPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ KC 인증 조회 → 방식별 위험(가열식 화상·초음파식 세척) 판단 → 가습량·소음 확인 → 아기 손이 닿지 않는 자리에 설치하세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">인증과 세척 조건을 확인했다면 대용량 가습기 사양도 함께 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlu2YrecC" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 닥터하르 5L 대용량 듀얼 미스트 가습기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
   {
@@ -992,6 +1037,11 @@ export const commonPosts = [
   <tr><td>반려동물 가정</td><td>기화식</td><td>화상 없음, 백분 없음</td></tr>
 </table>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">방식별 차이를 확인했다면 초음파 가습기의 세척 조건부터 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inluzBN3UO" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 홈플래닛 초음파 가습기 4L H1001D11 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">대용량이 필요한 집이라면 듀얼 미스트 가습기 사양도 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlu2YrecC" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 닥터하르 5L 대용량 듀얼 미스트 가습기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
     figures: [],
     faq: [
@@ -1112,6 +1162,11 @@ export const commonPosts = [
   <li>에너지 효율 등급이 현재 기준 4~5등급일 때 (1등급 제품으로 교체 시 난방비 15~25% 절감 가능)</li>
 </ul>
 <p>환경부와 한국에너지공단의 <strong>노후 보일러 교체 보조금</strong>(2026년 기준 최대 60만 원)도 확인하세요. 매년 9~11월 신청 접수가 몰리므로 빨리 확인하는 것이 유리합니다.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">점검 항목을 확인했다면 일산화탄소 경보기 설치 조건도 함께 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0Hz9vEvQ" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 센코 일산화탄소 경보기 SI-611 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">보일러를 끄고 자는 밤 보조 난방이 필요하다면 온풍기 안전장치 표기도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlukOYMUu" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 홈플래닛 PTC 타워 리모컨 온풍기 DQ2133R 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
     figures: [],
     faq: [
