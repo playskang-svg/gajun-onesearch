@@ -1,6 +1,6 @@
 // 픽 다음 섹션 스택: 글목록 → 관련 유튜브 → 이번주 인기 상품 → 구매가이드.
 // 노써치 홈/구매가이드 화면 형식을 참고한 카드 UI. 데이터는 전부 사이트 안의 실제 글·상품·
-// 확인된 유튜브 영상만 쓴다. 가격·할인율은 카탈로그(pinda-products) 값 그대로이고 확인일을 함께 적는다.
+// 확인된 유튜브 영상만 쓴다. 상품 가격은 표시하지 않고 쿠팡에서 확인하도록 안내한다.
 import { CATEGORIES } from '../content/site.mjs';
 import { PINDA_PRODUCTS } from '../content/pinda-products.mjs';
 import { PINDA_MAP } from '../content/pinda-map.mjs';
@@ -10,7 +10,6 @@ import { videosFor } from '../content/youtube-videos.mjs';
 const PINDA = 'https://gajun.pinda.kr';
 const REL = 'nofollow sponsored noopener';
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const won = (n) => `${Number(n).toLocaleString('ko-KR')}원`;
 export const catLabel = (id) => (CATEGORIES.find((c) => c.id === id) || {}).name || id;
 
 // 글 카테고리 → 대표 이미지로 쓸 노써치식 카테고리
@@ -94,19 +93,14 @@ export function weeklyProducts({ pindaCat = '', postCategory = '', limit = 4 } =
   return picked;
 }
 
-/** 이번주 인기 상품: 순위 배지 + 브랜드/상품명 + 카탈로그 가격(확인일 표기). */
+/** 이번주 인기 상품: 순위 배지 + 브랜드/상품명 + 쿠팡에서 가격 확인. 가격은 표시하지 않는다. */
 export function weeklySection({ pindaCat = '', postCategory = '', uid = 'weekly', limit = 4, moreHref = '/store/' }) {
   const products = weeklyProducts({ pindaCat, postCategory, limit });
   if (!products.length) return '';
-  const cards = products.map((p, i) => {
-    const discount = p.listPrice > p.salePrice ? Math.round((1 - p.salePrice / p.listPrice) * 100) : 0;
-    const price = p.salePrice
-      ? `${discount ? `<s>${won(p.listPrice)}</s>` : ''}<span class="ap-price">${discount ? `<b class="ap-off">${discount}%</b>` : ''}<b>${won(p.salePrice)}</b></span>`
-      : '<span class="ap-price"><b>쿠팡에서 가격 확인</b></span>';
-    return `<a class="ap-prod" href="${esc(p.coupangUrl)}" target="_blank" rel="${REL}"><span class="ap-prod-img"><i class="ap-rank">${i + 1}</i><img src="${esc(PINDA + p.image)}" alt="${esc(p.name)}" loading="lazy"></span><span class="ap-brand">${esc(p.brand)}</span><b class="ap-prod-name">${esc(p.name)}</b>${price}</a>`;
-  }).join('');
-  const verified = products.map((p) => p.verifiedAt).filter(Boolean).sort().at(-1);
-  return `<section class="ap-sec" id="${uid}">${secHead('이번주 인기 상품 🛒', moreHref)}<div class="ap-prod-grid">${cards}</div><p class="ap-note">후기 수가 많은 순으로 골랐습니다.${verified ? ` 가격은 ${esc(verified)} 확인 기준이라 지금과 다를 수 있습니다.` : ''} 이 링크로 구매하면 일정액의 수수료를 받을 수 있습니다.</p></section>`;
+  const cards = products.map((p, i) =>
+    `<a class="ap-prod" href="${esc(p.coupangUrl)}" target="_blank" rel="${REL}"><span class="ap-prod-img"><i class="ap-rank">${i + 1}</i><img src="${esc(PINDA + p.image)}" alt="${esc(p.name)}" loading="lazy"></span><span class="ap-brand">${esc(p.brand)}</span><b class="ap-prod-name">${esc(p.name)}</b><span class="ap-cta">쿠팡에서 가격 확인</span></a>`
+  ).join('');
+  return `<section class="ap-sec" id="${uid}">${secHead('이번주 인기 상품 🛒', moreHref)}<div class="ap-prod-grid">${cards}</div><p class="ap-note">후기 수가 많은 순으로 골랐습니다. 이 링크로 구매하면 일정액의 수수료를 받을 수 있습니다.</p></section>`;
 }
 
 /** 구매가이드 카드 목록: 큰 이미지 + 이름 + 2줄 설명, 상단 카테고리 탭 필터. */
@@ -193,10 +187,8 @@ export const AP_CSS = `
 .ap-prod-img img{width:84%;height:84%;object-fit:contain;mix-blend-mode:multiply}
 .ap-rank{position:absolute;top:0;left:0;font-style:normal;background:#111827;color:#fff;font-size:13px;font-weight:900;border-radius:0 0 10px 0;padding:4px 10px}
 .ap-brand{display:block;font-size:12px;color:#9ca3af}
-.ap-prod-name{display:block;font-size:14px;line-height:1.4;margin:2px 0 6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.ap-prod s{display:block;font-size:12px;color:#9ca3af}
-.ap-price{display:flex;gap:5px;align-items:baseline;font-size:16px}
-.ap-off{color:#2563eb}
+.ap-prod-name{display:block;font-size:14px;line-height:1.4;margin:2px 0 4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ap-cta{display:block;font-size:14px;font-weight:700;color:#2563eb}
 .ap-guide-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px 12px}
 @media(min-width:640px){.ap-guide-grid{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:800px){.ns .ap-guide-grid{grid-template-columns:repeat(4,1fr)}}
