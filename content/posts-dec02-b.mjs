@@ -62,6 +62,11 @@ export const dec02BPosts = [
   <li>마켓컬리, 신일 가정용 제빙기 SIM-H120IV 상품고시정보(정격 220V·120W), <a href="https://www.kurly.com/goods/1002296902" target="_blank" rel="noopener">kurly.com</a>, 2026년 12월 2일 확인</li>
   <li>한국소비자원 비교공감 제2025-18호 가습기(연간 전기요금 환산 단가 1kWh당 160원), <a href="https://www.consumer.go.kr/user/ftc/consumer/cnsmrBBS/79/selectInfoRptDetail.do?infoId=A1081112" target="_blank" rel="noopener">consumer.go.kr</a>, 2026년 12월 2일 확인</li>
 </ul>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">소비전력을 확인했다면 가정용 제빙기 용량과 사용 조건도 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0runC5wy" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 쿠쿠 포터블 제빙기 CIM-AS09M10S 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">얼음과 음료를 함께 보관할 소형 냉장고 사양도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0cujEaU8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 마이디어 냉장고 173L MDRT237FGO01 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -126,6 +131,11 @@ export const dec02BPosts = [
   <li>Mayo Clinic, Humidifiers: Ease skin, breathing symptoms, <a href="https://www.mayoclinic.org/diseases-conditions/common-cold/in-depth/humidifiers/art-20048021" target="_blank" rel="noopener">mayoclinic.org</a>, 2026년 12월 2일 확인</li>
   <li>기계설비신문, 경동나비엔 제습 환기청정기(2025.07.22), <a href="https://www.kmecnews.co.kr/news/articleView.html?idxno=42138" target="_blank" rel="noopener">kmecnews.co.kr</a>, 2026년 12월 2일 확인</li>
 </ul>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">가습 겸용 공기청정기를 검토 중이라면 가습 방식과 필터 조건부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0AXxTcNE" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 다이슨 가습 공기청정기 PH2 PH05 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">제습은 따로 맡기는 편이 맞는 집이라면 제습기 사양도 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlnEip9ae" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 위닉스 뽀송 제습기 12L DXTE120-MPK 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 ];

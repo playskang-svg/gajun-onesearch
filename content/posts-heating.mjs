@@ -73,6 +73,9 @@ export const heatingPosts = [
   <div class="bt">✅ 한 줄 정리</div>
   <p style="margin:0">난방 매트는 방식보다 KC 표시, 시간 예약, 소비전력, 크기와 분리난방 다섯 가지로 고르고, 잘 때는 37℃ 이하로 쓰세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">매트 종류별 차이를 확인했다면 탄소매트 크기와 온도 조절 단계도 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlpiRxeSq" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 한일의료기 27년형 전자파 안심 탄소매트 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
   {
@@ -124,8 +127,8 @@ export const heatingPosts = [
 </ul>
 
 
-<p class="aff-lead" style="margin:18px 0 4px;text-align:center">이 글의 기준(표면온도, KC 인증번호)을 제품 상세에서 그대로 확인해 보세요.</p>
-<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6k4zobwi" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 충전식 손난로 가격·인증 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">집에서 오래 쓰는 난방은 손난로보다 난방매트 쪽이 맞는지도 함께 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlpiRxeSq" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 한일의료기 27년형 전자파 안심 탄소매트 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>저온화상을 피하려면 어떻게 써야 하나요?</h2>
 <ul>
   <li>맨살에 대고 오래 쥐고 있지 말고, 장갑이나 주머니 천을 사이에 둡니다.</li>
@@ -157,8 +160,8 @@ export const heatingPosts = [
   <p style="margin:0">이 글에는 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 받을 수 있는 링크가 포함되어 있습니다. 구매자가 내는 가격은 달라지지 않습니다.</p>
 </div>
 
-<p>아래 16L급 1등급 제품은 10월 19일 저녁 표시가 259,000원이었습니다. 가격과 쿠폰은 수시로 바뀝니다.</p>
-<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/re/AFFSDP?lptag=AF5563346&amp;subid=gajun&amp;pageKey=9595795564&amp;itemId=28645555265&amp;vendorItemId=95727316051&amp;traceid=V0-153-6954e4745655d5c7&amp;clickBeacon=1fc218e0-cbb1-11f1-a1ce-320e984116a5%7E3&amp;requestid=20261019203502638289715907&amp;token=31850C%7CMIXED&amp;pt=1&amp;slot=2" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 위니아 16L 1등급 제습기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p>결로가 반복되는 방이라면 제습 용량과 배수 방식부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlnSQMXFk" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 휘센 오브제컬렉션 제습기 20L DQ205PEGA 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 
 <h2>겨울에 창문에 물방울이 생기는 이유는 무엇인가요?</h2>
 <p>국토교통부는 결로를 조건만 갖춰지면 어디서나 생기는 자연현상으로 설명합니다. 문제는 방치입니다. 그대로 두면 곰팡이가 생기기 쉽고, 곰팡이는 알레르기와 피부염의 원인이 될 수 있습니다.</p>
@@ -225,6 +228,9 @@ export const heatingPosts = [
   <div class="bt">✅ 한 줄 정리</div>
   <p style="margin:0">겨울 결로는 닦기, 환기, 습도 50% 이하 관리가 먼저입니다. 그래도 안 잡히면 우리 집 실온에서 쓸 수 있는 제습기를 등급·소음·사용 온도 범위로 고르세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">방 크기에 맞는 제습 용량을 확인했다면 다른 용량 제품과도 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlnEip9ae" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 위닉스 뽀송 제습기 12L DXTE120-MPK 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
   {
@@ -247,8 +253,8 @@ export const heatingPosts = [
 1,200W 제품을 하루 4시간, 30일 켜면 한 달 144kWh입니다. 기존 사용량이 월 250kWh인 집은 요금이 약 30,900원 늘어납니다.<br>
 한국전력 주택용 저압 요금표(2026년 10월 20일 확인)로 계산한 값입니다.</p>
 
-<p>신일 SEH-P1600WS는 10월 20일 조회 기준 63,900원이었습니다. 가격은 수시로 바뀌니 소비전력과 함께 확인하세요.</p>
-<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/re/AFFSDP?lptag=AF5563346&amp;subid=gajun&amp;pageKey=2354418566&amp;itemId=4084768911&amp;vendorItemId=91673218593&amp;traceid=V0-153-a614e1590add74e9&amp;clickBeacon=2e69f330-cbe9-11f1-97a1-0a1f2e100914%7E3&amp;requestid=20261020031619110320377110&amp;token=31850C%7CMIXED&amp;pt=1&amp;slot=1" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 신일 PTC 온풍 팬히터 SEH-P1600WS 가격과 소비전력 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p>온풍기는 소비전력과 안전장치 표기를 함께 확인하는 것이 좋습니다.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlukOYMUu" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 홈플래닛 PTC 타워 리모컨 온풍기 DQ2133R 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 
 <figure class="fig" style="margin:18px 0"><img src="/img/fan-heater-label-closeup.jpg" alt="온풍기 뒷면 정격 라벨의 소비전력 표기를 손가락으로 가리키는 모습" width="1080" height="810" style="max-width:100%;height:auto;border-radius:8px" loading="lazy"><figcaption>전기세를 계산하는 출발점은 제품 라벨의 정격 소비전력(W)입니다. (AI 생성 이미지)</figcaption></figure>
 
@@ -327,6 +333,9 @@ export const heatingPosts = [
   <li>공정거래위원회·한국소비자원, 「겨울철 난방용품 화재 안전사고 주의보 발령」 보도자료(2025년 12월 4일 등록) — <a href="https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&amp;key=12&amp;searchCtgry=01,02&amp;nttSn=46724" target="_blank" rel="noopener">ftc.go.kr</a> (2026년 10월 20일 확인)</li>
   <li>뉴스1, 「4분기 전기요금 동결…연료비조정단가 +5원 유지」(2026년 9월 21일) — <a href="https://www.news1.kr/economy/idustry-trade/6296797" target="_blank" rel="noopener">news1.kr</a></li>
 </ul>
+
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">소비전력과 안전장치 표기를 다른 PTC 온풍기와도 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlt6gI7Ge" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 따스온 PTC 스마트 리모컨 온풍기 CYH-2300PTC 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 
 `,
   },
@@ -408,6 +417,11 @@ export const heatingPosts = [
   <li>공정거래위원회 게시 보도자료(한국소비자원), 「공기청정기 호환필터 20종 품질 비교정보 제공」(2026년 7월 28일 등록, 보도 7월 29일 조간) — <a href="https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&amp;pageIndex=1&amp;searchCnd=all&amp;key=12&amp;bordCd=3&amp;searchCtgry=01,02&amp;nttSn=47790" target="_blank" rel="noopener">ftc.go.kr</a> (2026년 10월 21일 확인, 첨부 PDF 원문 포함)</li>
   <li>한국소비자원 소비자시대 웹진, 「공기청정기 8종 비교 결과, 성능·유지비용 등 차이 있어」(제품 가격 2021년 4월, 필터 단가 2021년 10월 기준, 환기·관리 가이드 포함) — <a href="https://www.kca.go.kr/webzine/board/view?div=kca_2201&amp;linkId=383&amp;menuId=MENU00307" target="_blank" rel="noopener">kca.go.kr</a> (2026년 10월 21일 확인)</li>
 </ul>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">호환 여부를 확인했다면 필터 규격과 교체 주기부터 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0zAcJsOa" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 위드유필터 LG 퓨리케어 360 호환 H13 필터 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">본체 교체를 검토 중이라면 공기청정기 적용 면적도 함께 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inli9jd9tA" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 퓨리케어 360도 Hit 공기청정기 AS186HWWA 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
   {
@@ -501,6 +515,9 @@ export const heatingPosts = [
   <li>LG전자 고객지원, 「[LG 통돌이 세탁기 동결] 얼어서 작동이 안 돼요. 급수 배수가 안 돼요」(2026년 5월 29일 표기) — <a href="https://www.lge.co.kr/support/solutions-1357108632836" target="_blank" rel="noopener">lge.co.kr</a> (2026년 10월 21일 확인)</li>
   <li>LG전자 고객지원, 「[LG 세탁기 건조기] 겨울철 동결 예방 및 자가조치 방법」(2026년 1월 6일 표기) — <a href="https://www.lge.co.kr/support/solutions-20153441104287" target="_blank" rel="noopener">lge.co.kr</a> (검색 결과에 표시된 본문으로 2026년 10월 21일 확인, 페이지 직접 열기는 실패)</li>
 </ul>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">동파 예방과 함께 세탁조 관리가 필요하다면 세탁조 세정제 사용법도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ7ccwsrQ" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 유한락스 멀티액션 세탁조 세정제 500ml 2개 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 ];

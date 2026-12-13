@@ -106,6 +106,9 @@ export const dec10Posts = [
   <li>한국소비자원, 「탄소매트 품질비교」 시험평가 결과(2025년 12월, 8시간 소비전력량·최대 표면온도·월간 에너지비용) — <a href="https://www.kca.go.kr/smartconsumer/board/download.do?bid=00000146&amp;did=1003983162&amp;fno=10049470&amp;menukey=7301" target="_blank" rel="noopener">kca.go.kr</a> (2026년 12월 10일 확인)</li>
   <li>예스24, 일월 전기요 IWGML-KM59S-ST·KM59-ST 상품정보 고시(싱글 59W·더블 118W) — <a href="https://www.yes24.com/product/goods/139917011" target="_blank" rel="noopener">yes24.com</a> (2026년 12월 10일 확인)</li>
 </ul>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">소비전력별 요금을 확인했다면 전기요 크기와 온도 조절 단계도 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlo5aekzk" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 한일의료기 27년형 탄소열선 프리미엄 전기요 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -180,6 +183,9 @@ export const dec10Posts = [
   <li>조달청 나라장터, 공공 공사 시방서 M02 열선공사(2026년 4월, 1m당 10~30W·최고 연속 65℃) — <a href="https://www.g2b.go.kr/" target="_blank" rel="noopener">g2b.go.kr</a></li>
   <li>한전ON, 주택용(저압/고압) 전기요금표 — <a href="https://online.kepco.co.kr/PRM005D00" target="_blank" rel="noopener">online.kepco.co.kr</a> (2026년 12월 10일 확인)</li>
 </ul>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">동파 예방과 함께 실내 보조 난방이 필요하다면 온풍기 안전장치 표기도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlukOYMUu" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 홈플래닛 PTC 타워 리모컨 온풍기 DQ2133R 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 ];

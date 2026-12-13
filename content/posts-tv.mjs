@@ -46,6 +46,11 @@ export const tvPosts = [
 
 <h2>에디터 총평: 결론</h2>
 <p>넷플릭스 영화의 시네마틱 화질과 플레이스테이션5·엑스박스 등 콘솔 게임의 화려한 그래픽을 극한으로 즐기고 싶다면 <strong>OLED</strong>가 압도적인 만족감을 줍니다. 반면 낮 시간대 밝은 거실에서 아이들 애니메이션, 주말 예능, 뉴스 위주로 부담 없이 오래 쓰고 싶다면 <strong>QLED(또는 Neo QLED)</strong>가 마음 편한 선택입니다.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">OLED가 맞는 시청 환경이라면 화면 크기와 설치 조건부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0hhddq0W" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 올레드 OLED TV 65인치 OLED65CX 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">QLED 모델 사양도 같은 기준으로 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0isoEZVI" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 삼성전자 4K UHD QLED TV QN65Q6F 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
   {
@@ -129,8 +134,8 @@ export const tvPosts = [
 </div>
 
 
-<p class="aff-lead" style="margin:18px 0 4px;text-align:center">입문형 빔프로젝터는 밝기(안시)와 해상도 표기가 제각각이니 상세 사양을 이 글 기준표와 맞춰 보세요.</p>
-<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6cJC0kJE" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 가정용 빔프로젝터 사양·가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">밝기와 해상도 기준을 확인했다면 가정용 빔프로젝터 사양 표기와 맞춰 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0kV2JN3Q" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 제우스 L800 Full HD 빔프로젝터 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>빔프로젝터는 어떤 순서로 고르면 되나요?</h2>
 <p>순서는 <strong>① 빛을 차단할 수 있는 시간대를 정하고 → ② 그 조건에 맞는 ANSI 밝기 구간을 잡고 → ③ 설치 거리에서 원하는 화면 크기가 나오는 투사비인지 확인</strong>입니다. 이 셋을 통과한 뒤에 화질과 기능을 비교하면 후보가 몇 개로 줄어듭니다. 가격은 유통 경로와 시기에 따라 계속 달라지므로, 본체값에 스크린·거치·배선 작업까지 합친 총비용으로 비교하세요.</p>
 `,
@@ -179,6 +184,11 @@ export const tvPosts = [
   <p style="margin:0">85인치 박스 가로 길이는 약 2.1m, 98인치는 2.4m를 초과합니다. 신축 아파트라 하더라도 일반 승객용 엘리베이터(15인승 이하) 코너에 박스가 들어가지 않아 <strong>사다리차 비용(10~15만 원)이 추가</strong>되거나 저층이 아니면 설치가 불가할 수 있으니 엘리베이터 내부 대각선 길이를 사전 측정하세요.</p>
 </div>
 <p>이 크기가 부담스럽거나 쓰지 않을 때는 치워 두고 싶다면 <a href="/guide/home-projector-guide/">가정용 빔프로젝터의 밝기·투사거리 기준</a>을 함께 비교해 보세요.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">시청 거리에 맞는 크기를 정했다면 TV 사양 표기와 맞춰 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0isoEZVI" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 삼성전자 4K UHD QLED TV QN65Q6F 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">OLED 모델과도 화면 크기 기준으로 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0hhddq0W" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 올레드 OLED TV 65인치 OLED65CX 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -251,6 +261,11 @@ export const tvPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 소비자원 시험의 TV 입력지연은 9~14ms였지만 글자 선명도 비교는 확인하지 못했으니, 연결 후 실제 문서 화면을 직접 확인하고 시거리 40cm 이상·화면 상단 눈높이를 지켜 쓰세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">모니터 용도가 중심이라면 144Hz 모니터 사양부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0DAvcHa8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 한성컴퓨터 FHD IPS 144Hz 모니터 TFG27F14P2 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">큰 화면이 필요하다면 TV 입력 사양도 함께 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0isoEZVI" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 삼성전자 4K UHD QLED TV QN65Q6F 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -315,6 +330,11 @@ export const tvPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 사운드바 자체를 비교한 공식 시험은 없었으니, TV 음향 기능을 먼저 점검하고 TV와 사운드바 양쪽의 HDMI ARC·eARC 표기와 지원 음향 포맷을 맞춰 본 뒤 결정하세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">연결 방식을 확인했다면 사운드바 채널 구성부터 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0jATYhWe" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 TCL 2채널 돌비 애트모스 사운드바 S45H 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">TV 교체를 함께 검토 중이라면 화면 크기와 음향 사양도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0isoEZVI" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 삼성전자 4K UHD QLED TV QN65Q6F 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -388,6 +408,11 @@ export const tvPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 예산은 인치보다 HDR 영상·음향·지상파 UHD 수신 같은 필요 기능으로 나누고, 설치비 포함 여부는 판매처에 따로 확인하세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">예산 구간을 정했다면 65인치 QLED TV 사양부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0isoEZVI" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 삼성전자 4K UHD QLED TV QN65Q6F 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">OLED 모델 사양도 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0hhddq0W" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 올레드 OLED TV 65인치 OLED65CX 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 ];

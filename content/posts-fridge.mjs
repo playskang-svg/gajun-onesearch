@@ -51,6 +51,11 @@ export const fridgePosts = [
 <h2>실제 온도를 확인하려면</h2>
 <p>냉장고 표시 온도는 <strong>센서가 있는 한 지점의 값</strong>입니다. 실제 보관 위치의 온도가 궁금하다면 냉장고용 온도계를 원하는 칸에 넣고 몇 시간 뒤 확인하는 방법이 있습니다.</p>
 <p>온도가 계속 맞지 않거나 냉동실 성에가 심하게 낀다면 고장 신호일 수 있습니다. <a href="/guide/fridge-lifespan/">냉장고 수명과 고장 징후</a>를 참고하세요.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">칸별 온도 기준을 확인했다면 냉장고 용량과 냉각 방식 표기도 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0bcrpueH" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 디오스 AI 오브제컬렉션 냉장고 832L S836MQQ012 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">보조 냉장고가 필요하다면 소형 냉장고 사양도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0cujEaU8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 마이디어 냉장고 173L MDRT237FGO01 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -117,6 +122,11 @@ export const fridgePosts = [
   <div class="bt">참고</div>
   <p style="margin:0">수리비와 부품 보유 기간은 제조사·모델에 따라 다릅니다. 실제 견적은 공식 서비스센터에서 확인하시기 바랍니다.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">교체 시기를 판단했다면 대용량 냉장고 용량과 설치 치수부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0bcrpueH" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 디오스 AI 오브제컬렉션 냉장고 832L S836MQQ012 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">가구 규모가 줄었다면 소형 냉장고 사양도 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0cujEaU8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 마이디어 냉장고 173L MDRT237FGO01 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -173,6 +183,11 @@ export const fridgePosts = [
 
 <h2>정리하면 전기요금도 달라진다</h2>
 <p>냉기 순환이 원활하면 냉장고가 목표 온도에 빨리 도달하고, 압축기가 쉬는 시간이 늘어납니다. 정리는 위생만이 아니라 <strong>효율의 문제</strong>이기도 합니다. 온도 설정 기준은 <a href="/guide/fridge-temperature/">냉장고 적정 온도</a>를 참고하세요.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">정리 기준을 확인했다면 냉장고 내부 구성과 용량 표기도 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0bcrpueH" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 디오스 AI 오브제컬렉션 냉장고 832L S836MQQ012 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">남은 음식물 처리가 부담이라면 음식물처리기 사용 조건도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlrGmZiG4" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 미닉스 더플렌더 Max 음식물처리기 MNFD-200G 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -234,6 +249,11 @@ export const fridgePosts = [
   <li><strong>계절별 온도 재확인</strong> — 실내 온도가 크게 바뀌면 설정을 조정합니다</li>
 </ul>
 <p>일반 냉장고 온도 기준은 <a href="/guide/fridge-temperature/">냉장고 적정 온도</a>에서 다룹니다.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">온도와 모드 사용법을 확인했다면 김치냉장고 용량 구성도 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0ePmfhka" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 디오스 김치톡톡 3도어 327L Z330MQQF11 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">소형 뚜껑형 김치냉장고 사양도 함께 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0fXm7Aw8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 디오스 김치톡톡 1도어 128L K135LW123 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -308,6 +328,11 @@ export const fridgePosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 용량은 70% 이하로 채울 양에서 거꾸로 가늠하고, 같은 용량이라도 모델별 월간소비전력량을 에너지공단 목록에서 확인하세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">용량을 정했다면 소형 냉장고 내부 구성과 설치 치수부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0cujEaU8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 마이디어 냉장고 173L MDRT237FGO01 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">김치 보관까지 따로 맡기려면 소형 김치냉장고 사양도 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0fXm7Aw8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 디오스 김치톡톡 1도어 128L K135LW123 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -376,6 +401,11 @@ export const fridgePosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 소비자원 시험에서 뚜껑형은 전기요금이 연 평균 12,700원 적고 김치용기 용량은 비슷했으며, 두 형태 모두 저장온도성능은 우수했습니다.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">스탠드형이 맞는 집이라면 김치냉장고 용량과 도어 구성부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0ePmfhka" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 디오스 김치톡톡 3도어 327L Z330MQQF11 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">뚜껑형 소형 김치냉장고 사양도 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0fXm7Aw8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 디오스 김치톡톡 1도어 128L K135LW123 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -430,6 +460,11 @@ export const fridgePosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 공식 자료로는 필요 여부를 단정할 수 없고, 김치 보관량·냉장고 점유율(70% 기준)·둘 자리의 온도를 기준으로 판단하는 것이 근거 있는 방법입니다.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">소형 김치냉장고가 필요한 조건이라면 용량과 설치 치수부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0fXm7Aw8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 디오스 김치톡톡 1도어 128L K135LW123 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">일반 소형 냉장고로 대신할 수 있는지도 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0cujEaU8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 마이디어 냉장고 173L MDRT237FGO01 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -481,8 +516,8 @@ export const fridgePosts = [
 </ol>
 
 
-<p class="aff-lead" style="margin:18px 0 4px;text-align:center">업소용 쇼케이스를 집에 둘 계획이라면 소비전력과 설치 배송 조건을 먼저 확인하세요.</p>
-<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6gWd1uxw" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 업소용 음료 쇼케이스 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">업소용이 부담스럽다면 가정용 소형 냉장고의 용량과 설치 치수도 함께 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0cujEaU8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 마이디어 냉장고 173L MDRT237FGO01 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>업소용 냉장고, 결국 집에서 써도 되나요?</h2>
 <p>업소용 냉장고를 가정에서 써도 되는지는 공식 자료만으로 단정할 수 없습니다. 확인되는 것은 업소용 중 일부(대략 300L 이상)는 효율등급 목록이 있어 소비전력과 등급을 모델별로 조회할 수 있다는 점입니다. 용량 대비 가격만 보지 말고 소비전력량과 품질보증 조건을 같이 확인하세요.</p>
 <div class="box tip">

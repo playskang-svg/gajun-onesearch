@@ -42,6 +42,9 @@ export const cleanerPosts = [
 
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">냄새 관리가 번거롭다면 교체 후보의 물걸레 세척·건조 방식과 스테이션 관리 조건부터 비교해 보세요.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlweGwAOy" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 로보락 S10 MaxV Ultra 로봇청소기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">교체를 검토 중이라면 흡입 위주 로봇청소기의 관리 조건도 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlvZCTsHd" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 코드제로 R5 로봇청소기 R585WKA 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
   {
@@ -90,6 +93,9 @@ export const cleanerPosts = [
 <p>교체할 때 인터넷에서 반값에 파는 호환(사제) 배터리를 살지 고민하게 됩니다. 셀 용량만 보지 말고 <strong>배터리 보호 회로(BMS)의 과충전·과온도 차단 기능</strong>이 검증됐는지 확인하세요.</p>
 <p>KC 안전 인증을 반드시 확인해야 충전 중 화재 위험을 피할 수 있습니다.</p>
 <p>배터리 대신 새 제품을 볼 때가 됐다면 <a href="/guide/vacuum-spec-reading/">청소기 흡입력 단위 Pa·AW·W 읽는 법</a>과 <a href="/guide/studio-cordless-vacuum/">원룸 무선청소기 고르는 기준</a>을 함께 보세요.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">배터리 교체와 본체 교체를 비교 중이라면 무선 스틱청소기 사양도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlnaZIVoa" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 비브르 스톰파워 무선 스틱 청소기 V25000 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -190,6 +196,9 @@ export const cleanerPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 차량 전용 시험은 없었으니, 모드별 사용시간·흡입력 단위·제공 노즐·배터리 보관 주의를 확인하고 고르세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">차량과 실내를 오가며 쓸 핸디형 청소기 사양도 함께 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlmHT7GUe" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 디에스가추몰 충전식 무선 멀티 핸디 청소기 YQ-669 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -339,6 +348,9 @@ export const cleanerPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 흡입력은 W와 AW끼리만 비교하고, Pa는 진공도라 흡입력으로 읽지 말며, 소비전력(W)과도 구분해서 읽으세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">표기 단위를 읽는 법을 확인했다면 차량용 청소기 사양 표기도 같은 기준으로 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlmVV69rU" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 프리라벨 무선 차량용 진공 청소기 에어건 LS-3000 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -419,6 +431,11 @@ export const cleanerPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 스팀청소기는 기름때·찌든 때에서 물걸레보다 효과가 있었지만 살균은 실제 사용 조건에서 확인되지 않았으니, 살균 문구보다 닦을 오염과 안전 수칙을 기준으로 고르세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">스팀 방식이 맞는 집이라면 스팀청소기 사양과 사용 조건부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0wTKi5vM" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 한경희생활과학 2in1 스팀청소기 HSM-1010TI 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">물걸레 방식이 맞는 집이라면 무선 물걸레청소기 사양도 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0yi7ET36" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 휴스톰 무선 물걸레 청소기 HS-10900 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -503,6 +520,9 @@ export const cleanerPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 바닥 전체 청소용으로 고르기 전에 모드별 사용시간·충전시간·핸디형 분리 여부를 먼저 확인하세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">메인 청소기가 따로 필요하다면 무선 스틱청소기 사양도 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlnaZIVoa" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 비브르 스톰파워 무선 스틱 청소기 V25000 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 ];

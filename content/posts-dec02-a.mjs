@@ -76,6 +76,11 @@ export const dec02APosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 소비자원 시험 8종의 연 전기요금은 1.4만~2.6만 원(7.2시간·160원 기준). 24시간 최대풍량 가정 시 월 약 3,800~7,100원이며, 필터 교체비(연 5.4만~12만 원)가 더 큽니다.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">소비전력 표기를 확인했다면 공기청정기 적용 면적과 운전 모드도 함께 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inli9jd9tA" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 퓨리케어 360도 Hit 공기청정기 AS186HWWA 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">작은 방용 미니 공기청정기의 소비전력 표기도 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inljnIvNOC" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 필립스 미니 공기청정기 600 시리즈 AC0650 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
   {
@@ -142,6 +147,11 @@ export const dec02APosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 에너지공단 확인 모델 1,226.9W로 10분 청소 약 33원, 하루 30분·30일 약 2,950원(160원 환산). 무선은 정격 400W 기준 상한 어림 1회 약 32원, 로봇청소기는 공식 kWh 미확인.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">소비전력 표기를 확인했다면 무선 스틱청소기 사양과 맞춰 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlnaZIVoa" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 비브르 스톰파워 무선 스틱 청소기 V25000 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">로봇청소기의 충전·운전 조건도 함께 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlweGwAOy" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 로보락 S10 MaxV Ultra 로봇청소기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 ];

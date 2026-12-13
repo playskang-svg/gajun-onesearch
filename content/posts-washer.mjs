@@ -75,6 +75,11 @@ export const washerPosts = [
   <li><strong>세탁조 뒷면(드럼 바깥쪽)</strong> — 오래 방치된 경우 통세척 몇 번으로는 부족합니다. 서비스센터의 분해 세척을 고려할 시점이며, 세탁기 연식이 오래됐다면 <a href="/guide/washer-lifespan/">수리·교체 판단 기준</a>도 함께 보세요.</li>
 </ul>
 <p>빨래 자체에서만 냄새가 난다면 세탁기보다 <a href="/guide/laundry-sour-smell/">건조·보관 단계의 문제</a>일 가능성이 큽니다.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">냄새 원인이 세탁조 오염이라면 세탁조 세정제 사용법부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ7ccwsrQ" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 유한락스 멀티액션 세탁조 세정제 500ml 2개 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">교체를 검토 중이라면 건조겸용 모델 용량 구성도 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ4y45ZuK" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 마이디어 2in1 건조겸용 세탁건조기 12/8kg MFK03D120B/WK-KR 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -141,6 +146,11 @@ export const washerPosts = [
 <p>냄새 원인을 곰팡이·쉰내·하수구 냄새로 나눠 구별하는 방법은 <a href="/guide/washer-smell-remove/">세탁기 냄새 제거 가이드</a>에서 더 자세히 다룹니다.</p>
 <p>세 곳을 모두 닦고 통세척까지 했는데 냄새가 그대로라면 배수 호스나 배수구 자체가 원인일 수 있습니다. 세탁기가 아니라 <strong>배수구에서 올라오는 하수구 냄새</strong>인 경우가 꽤 많습니다. 세탁기 문을 닫아 둔 상태에서도 냄새가 난다면 배수구 트랩을 확인해 보세요.</p>
 <p>빨래 자체에서 시큼한 냄새가 난다면 세탁기보다 <a href="/guide/laundry-sour-smell/">건조 단계의 문제</a>일 가능성이 큽니다.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">통세척과 함께 쓸 세탁조 세정제 사용 조건부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ7ccwsrQ" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 유한락스 멀티액션 세탁조 세정제 500ml 2개 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">교체를 검토 중이라면 통돌이 모델 사양도 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ1BOTzvo" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 삼성전자 그랑데 통버블 세탁기 10kg WA10CG5441BW 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -192,6 +202,11 @@ export const washerPosts = [
 <p>습도가 높으면 실내 건조만으로는 섬유 속까지 마르지 않습니다. 이때 냄새가 집중적으로 생깁니다. 제습기나 건조기를 쓰는 것이 확실하고, 둘 다 없다면 선풍기로 <strong>빨래 사이에 바람길을 만드는 것</strong>이 널어놓는 위치보다 중요합니다.</p>
 <p>건조기를 쓰는데도 덜 마르고 냄새가 난다면 <a href="/guide/dryer-filter-clean/">먼지 필터와 콘덴서 상태</a>를 먼저 확인하세요. 건조 성능 저하의 대부분이 여기서 옵니다.</p>
 <p>세탁기 자체에서 냄새가 올라온다면 <a href="/guide/washer-smell-remove/">세탁기 냄새 제거 가이드</a>에서 원인부터 구별해 보세요.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">쉰내 원인이 세탁조라면 세탁조 세정제 사용법부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ7ccwsrQ" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 유한락스 멀티액션 세탁조 세정제 500ml 2개 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">건조가 늦어 쉰내가 반복된다면 컴팩트 건조기 사양도 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inllhjkmaW" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 위닉스 인버터 컴팩트 건조기 4kg HS3E400 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -249,6 +264,11 @@ export const washerPosts = [
   <li>세제·유연제를 권장량 이상 넣지 않기</li>
 </ul>
 <p>세탁기 전체 청소 순서는 <a href="/guide/washer-drum-clean/">세탁기 청소 가이드</a>에 정리했습니다.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">패킹 청소와 함께 세탁조 관리가 필요하다면 세정제 사용 조건도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ7ccwsrQ" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 유한락스 멀티액션 세탁조 세정제 500ml 2개 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">교체를 검토 중이라면 건조겸용 모델 사양도 함께 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ4y45ZuK" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 마이디어 2in1 건조겸용 세탁건조기 12/8kg MFK03D120B/WK-KR 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -297,6 +317,11 @@ export const washerPosts = [
 <h2>그래도 부스러기가 계속 나온다면</h2>
 <p>몇 차례 통세척을 해도 검은 조각이 계속 나온다면 외조에 쌓인 양이 많다는 뜻입니다. 서비스센터에 <strong>세탁조 분해 청소</strong>를 의뢰할 수 있습니다. 다만 비용과 세탁기 연식을 함께 따져야 하는데, 판단 기준은 <a href="/guide/washer-lifespan/">세탁기 수명과 교체 신호</a>에 정리했습니다.</p>
 <p>빨래에서 냄새가 나는 것이 주된 고민이라면 <a href="/guide/laundry-sour-smell/">빨래 쉰내 제거</a>도 함께 보세요.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">분리 없이 청소하려면 세탁조 세정제 사용법부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ7ccwsrQ" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 유한락스 멀티액션 세탁조 세정제 500ml 2개 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">교체를 검토 중이라면 통돌이 세탁기 용량도 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ1BOTzvo" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 삼성전자 그랑데 통버블 세탁기 10kg WA10CG5441BW 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -347,6 +372,11 @@ export const washerPosts = [
 
 <h2>관리해도 나아지지 않으면</h2>
 <p>필터와 콘덴서를 모두 정리했는데도 건조 시간이 길다면 히트펌프나 센서 문제일 수 있습니다. 수리와 교체 판단은 <a href="/guide/dryer-lifespan/">건조기 수명과 고장 징후</a>를 참고하세요.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">관리 주기를 확인했다면 컴팩트 건조기 필터 구조도 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inllhjkmaW" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 위닉스 인버터 컴팩트 건조기 4kg HS3E400 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">교체를 검토 중이라면 대용량 건조기 사양도 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inllvRuhvE" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 삼성전자 AI 건조기 21kg DV21DG8200 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -403,6 +433,11 @@ export const washerPosts = [
   <div class="bt">참고</div>
   <p style="margin:0">수리비와 부품 보유 기간은 제조사·모델·지역에 따라 다릅니다. 실제 견적은 공식 서비스센터에서 모델명으로 확인하시기 바랍니다.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">교체 시기를 판단했다면 건조겸용 모델의 용량 구성부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ4y45ZuK" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 마이디어 2in1 건조겸용 세탁건조기 12/8kg MFK03D120B/WK-KR 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">통돌이 방식이 맞는 집이라면 10kg 모델 사양도 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ1BOTzvo" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 삼성전자 그랑데 통버블 세탁기 10kg WA10CG5441BW 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -461,6 +496,11 @@ export const washerPosts = [
   <div class="bt">참고</div>
   <p style="margin:0">수리비·보증 조건은 제조사와 모델에 따라 다릅니다. 정확한 내용은 공식 서비스센터에서 확인하시기 바랍니다.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">교체를 검토 중이라면 건조기 용량과 설치 조건부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inllvRuhvE" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 삼성전자 AI 건조기 21kg DV21DG8200 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">공간이 좁다면 컴팩트 건조기 사양도 함께 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inllhjkmaW" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 위닉스 인버터 컴팩트 건조기 4kg HS3E400 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -535,6 +575,9 @@ export const washerPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 탈취·살균·건조는 시험 제품 모두 양호했고 구김제거는 보통 수준입니다. 용량, 소음, 소량 사용 시 시간 단축 여부를 보고 고르세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">의류관리기 한계를 확인했다면 에어드레서 용량과 설치 조건도 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlwWvl6HI" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 삼성전자 Bespoke 에어드레서 DF18CB8600ER 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -622,6 +665,11 @@ export const washerPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 전용 세탁기가 필요하다는 공식 근거는 없었으니, 옷 라벨의 허용 온도와 코스를 먼저 확인하고 소량 세탁이 문제일 때만 소형 제품을 비교하세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">별도 세탁기가 필요한 조건이라면 미니세탁기 용량부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ5MOmwJo" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 현대큐밍 3kg 아기사랑 미니세탁기 QWFE03TWAS 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">가족 세탁까지 함께 맡기려면 대용량 통돌이 사양도 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ3ks93yC" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 통돌이 세탁기 15kg TR15MV5 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -691,6 +739,11 @@ export const washerPosts = [
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 10kg와 12kg를 직접 비교한 공식 시험은 없었으니, 소비자원 시험의 이불 약 3.0kg과 에너지공단 목록의 소비전력량 범위를 참고하되 제품 사양표의 이불 세탁 안내와 설치 공간으로 결정하세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">용량을 정했다면 통돌이 세탁기 내부 용량과 설치 치수부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ1BOTzvo" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 삼성전자 그랑데 통버블 세탁기 10kg WA10CG5441BW 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">이불 빨래가 잦다면 더 큰 용량 모델 사양도 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jrZ3ks93yC" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 통돌이 세탁기 15kg TR15MV5 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -792,8 +845,8 @@ export const washerPosts = [
   <p style="margin:0">이 글에는 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 받을 수 있는 링크가 포함되어 있습니다. 구매자가 내는 가격은 달라지지 않습니다.</p>
 </div>
 
-<p>효율 2등급 10kg 히트펌프 건조기의 가격은 아래 버튼에서 볼 수 있습니다(10월 20일 표시가 527,500원, 수시 변동).</p>
-<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/re/AFFSDP?lptag=AF5563346&amp;subid=gajun&amp;pageKey=9651389268&amp;itemId=28847421071&amp;vendorItemId=95781319392&amp;traceid=V0-153-ea700b8e377ff7e6&amp;clickBeacon=f27f4ec0-cbd8-11f1-86d6-7e0183771cce%7E3&amp;requestid=20261020012006622201434305&amp;token=31850C%7CMIXED&amp;pt=1&amp;slot=1" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 쿠오레 10kg 히트펌프 건조기 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p>건조기를 들일 계획이라면 용량과 설치 공간부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inllvRuhvE" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 삼성전자 AI 건조기 21kg DV21DG8200 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 
 <figure class="fig" style="margin:18px 0"><img src="/img/winter-window-indoor-drying.jpg" alt="겨울 아침 창문에 결로가 맺힌 거실에서 빨래건조대에 옷을 말리는 모습" width="1080" height="806" style="max-width:100%;height:auto;border-radius:8px" loading="lazy"><figcaption>겨울 실내건조는 빨래 습기가 창문 결로로 이어지기 쉽습니다. (AI 생성 이미지)</figcaption></figure>
 
@@ -853,6 +906,9 @@ export const washerPosts = [
   <div class="bt">✅ 한 줄 정리</div>
   <p style="margin:0">전기요금은 건조기(10kg 한 번 약 290~420원 계산)와 제습기 건조(약 190원, 가정값)가 크게 다르지 않으니, 겨울에는 빨래 횟수·공간·결로 부담으로 고르세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">공간이 좁다면 컴팩트 건조기 설치 조건도 함께 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inllhjkmaW" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 위닉스 인버터 컴팩트 건조기 4kg HS3E400 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 ];

@@ -83,6 +83,9 @@ export const dec02CPosts = [
   <li>신일 라디에이터 사용 설명서(소비전력 핀 수별 표기) — <a href="https://www.shinil.co.kr" target="_blank" rel="noopener">shinil.co.kr</a> (2026년 12월 2일 확인)</li>
   <li>다나와 신일 전기 라디에이터 상품정보(SER-K15LT·K15LM 1500W) — <a href="https://search.danawa.com/dsearch.php?query=%EC%8B%A0%EC%9D%BC%20%EC%A0%84%EA%B8%B0%20%EB%9D%BC%EB%94%94%EC%97%90%EC%9D%B4%ED%84%B0" target="_blank" rel="noopener">danawa.com</a> (2026년 12월 2일 확인)</li>
 </ul>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">난방 방식별 전기요금을 비교 중이라면 쿼츠 히터 소비전력 표기도 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inltRl5mDc" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 포첸 2단 쿼츠 히터 LM-FH700 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 
@@ -154,6 +157,9 @@ LG전자 2026년형 3벌 모델 기준 표준 스타일링 29분, 표준 살균 
   <li>LG전자, LG 스타일러 AI 오브제컬렉션 SC5MBR42S 제품 페이지(코스 구성, 스팀 출력) — <a href="https://www.lge.co.kr/product/lg-styler/sc5mbr42s" target="_blank" rel="noopener">lge.co.kr</a> (2026년 12월 2일 확인)</li>
   <li>LG전자 고객지원, 「바이러스 코스가 궁금해요」(2026년 5월 29일) — <a href="https://www.lge.co.kr/support/solutions-20151457987736" target="_blank" rel="noopener">lge.co.kr</a> (2026년 12월 2일 확인)</li>
 </ul>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">코스 차이를 확인했다면 스타일러 용량과 설치 조건도 함께 살펴보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlwHKHPEa" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 오브제컬렉션 스타일러 SC5MBR4ES 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 ];

@@ -108,6 +108,11 @@ ${fig('mini-dehumidifier-entry.jpg', '겨울 현관 신발장과 유리창에 �
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 하루 제습량이 ml면 옷장용, 방 하나는 평수 × 0.75L로 필요량을 먼저 계산하세요.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">미니 제습기가 맞는 공간이라면 하루 제습량 표기부터 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlnpoP7RY" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 데비하우스 펠티어 미니 제습기 DB-DH7 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">방 전체를 말리려면 일반 제습기 사양도 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlnEip9ae" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 위닉스 뽀송 제습기 12L DXTE120-MPK 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
   {
@@ -201,6 +206,11 @@ ${fig('vertuo-pop-plus-latte.jpg', '머그잔에 담긴 따뜻한 라테와 우�
   <div class="bt">한 줄 정리</div>
   <p style="margin:0">✅ 팝은 좁은 자리, 팝+는 물통 750ml·컵 13.8cm, 업은 물통 1.4L·컵 190mm. 3년 비용은 캡슐이 좌우합니다.</p>
 </div>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">크기와 물통 조건을 확인했다면 버츄오 팝 플러스 사양과 맞춰 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlmebDpBs" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 네스프레소 버츄오 팝 플러스 커피머신 GCV6 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">캡슐 방식이 다른 커피머신과도 함께 비교해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inllZkNAv6" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 돌체구스토 지니오S 베이직 캡슐 커피머신 9784 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+
 `,
   },
 ];
