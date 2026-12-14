@@ -276,7 +276,8 @@ footer .fnav a{color:#4b5563;font-weight:600}
 }
 `;
 
-export function head({ title, description, canonical, keywords, noindex = false, type = 'article' }) {
+export function head({ title, description, canonical, keywords, noindex = false, type = 'article', image = '' }) {
+  const ogImage = image ? (image.startsWith('http') ? image : SITE.domain + image) : '';
   return `<!doctype html>
 <html lang="ko">
 <head>
@@ -297,6 +298,7 @@ ${keywords ? `<meta name="keywords" content="${esc(keywords)}">` : ''}
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${esc(canonical)}">
+${ogImage ? `<meta property="og:image" content="${esc(ogImage)}">\n<meta name="twitter:image" content="${esc(ogImage)}">` : ''}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="google-adsense-account" content="ca-pub-4030620718116834">
 ${noindex ? '' : '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4030620718116834" crossorigin="anonymous"></script>'}
@@ -547,6 +549,7 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
       canonical: url,
       keywords: post.keywords.join(', '),
       noindex: options.noindex ?? false,
+      image: post.thumb || (String(post.body).match(/src="(\/img\/(?!btn_)[^"]+)"/) || [])[1] || (String(post.body).match(/<img[^>]+src="(https:\/\/[^"]+)"/) || [])[1] || '',
     }) +
     header(post.category) +
     `<main id="main-content"><div class="wrap post-detail" id="top">

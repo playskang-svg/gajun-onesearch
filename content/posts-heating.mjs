@@ -61,6 +61,7 @@ export const heatingPosts = [
 
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">온수매트는 크기(싱글·더블)와 보일러 소비전력을 먼저 비교하세요.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6mZvTmEe" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 온수매트 더블 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p><strong>함께 확인하세요</strong>: 온수매트를 밤새 켤 때 요금은 <a href="/guide/water-heated-mat-electricity-cost/">온수매트 전기세 계산 글</a>에 200W·300W 기준으로 정리했습니다.</p>
 <h2>그래서 내 집에는 무엇이 맞나요?</h2>
 <ul>
   <li><strong>혼자 쓰고 짧게 데울 때</strong>: 빨리 데워지는 전기장판이나 카본매트</li>
@@ -235,12 +236,13 @@ export const heatingPosts = [
   },
   {
     slug: 'home-fan-heater-electricity-cost',
+    reviewed: '2026년 12월 14일',
     category: 'common',
     date: '2026.10.20',
     keywords: ['가정용 온풍기 전기세', '가정용온풍기', '온풍기 전기요금', '온풍기 하루 사용시간', '온풍기 고르는 법', '전기온풍기 안전'],
-    title: '가정용 온풍기 전기세 얼마나 나올까? 사기 전 확인할 5가지 (2026년 10월 확인)',
+    title: '가정용 온풍기 전기세, 1,200W 하루 4시간이면 한 달 약 3만 원? W별 계산표와 사기 전 확인 5가지',
     summary:
-      '가정용 온풍기 전기세는 정격 소비전력(W)×사용 시간으로 정해집니다. 한국전력 요금표로 1,200W·2,000W 월 요금을 계산하고, 하루 몇 시간까지 써야 400kWh를 넘지 않는지 정리했습니다.',
+      '가정용 온풍기 1,200W를 하루 4시간 한 달 켜면 144kWh, 월 250kWh 집은 요금이 약 30,900원 늘어납니다. 2,000W는 약 65,500원입니다. 한국전력 요금표로 W별 월 요금과 400kWh를 넘지 않는 하루 사용 시간을 정리했습니다.',
     body: `
 <div class="box tip">
   <div class="bt">제휴 링크 안내</div>
@@ -327,6 +329,7 @@ export const heatingPosts = [
   <p style="margin:0">라벨의 W와 내 집 월 사용량으로 하루 사용 한도를 정하고, KC 인증제품을 고르세요.</p>
 </div>
 
+<p><strong>함께 확인하세요</strong>: 온풍기를 멀티탭에 꽂아 쓰고 있다면 <a href="/guide/heater-power-strip-safety/">전기히터 멀티탭 안전 글</a>에서 용량 계산법을 먼저 보세요.</p>
 <h2>출처</h2>
 <ul>
   <li>한국전력공사 사이버지점, 주택용 전력(저압) 전기요금표 — <a href="https://cyber.kepco.co.kr/ckepco/front/jsp/CY/E/E/CYEEHP00101.jsp" target="_blank" rel="noopener">cyber.kepco.co.kr</a> (2026년 10월 20일 확인)</li>

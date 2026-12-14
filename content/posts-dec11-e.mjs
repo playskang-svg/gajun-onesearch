@@ -86,6 +86,7 @@ ${compareTable('humidifier')}
 </div>
 ${buy(H1, '판매량 1위 가습기 현재 가격 확인하기')}
 
+<p><strong>상황별 가이드</strong>: <a href="/guide/wireless-humidifier-guide/">무선 가습기</a> · <a href="/guide/humidifier-air-purifier-one-device/">가습 공기청정기 겸용</a> · <a href="/guide/camping-humidifier/">캠핑 가습기</a> · <a href="/guide/heated-humidifier-guide/">가열식 가습기</a></p>
 <h2>출처</h2>
 <ul>
   <li>가전핀다, ${reviewLink(H1, '홈플래닛 H1001D11 구매후기 분석')} (2026년 11월 3일 쿠팡 확인)</li>
@@ -100,7 +101,7 @@ ${buy(H1, '판매량 1위 가습기 현재 가격 확인하기')}
     slug: 'large-humidifier',
     category: 'season',
     date: '2026.12.11',
-    keywords: ['대용량가습기', '대용량가습기추천', '5L가습기', '거실가습기', '가습기대용량'],
+    keywords: ['대용량가습기', '대용량가습기추천', '5L가습기', '거실가습기', '가습기대용량', '대형가습기', '대형가습기추천'],
     title: '대용량 가습기, 4L와 5L 중 거실엔 뭐가 맞을까? 연속 가습시간과 후기 비교',
     summary:
       '대용량 가습기는 물통 리터 수보다 하루 몇 시간 틀지로 고르세요. 4L 홈플래닛은 연속가습 16시간이 표기돼 있고, 5L 닥터하르는 가습 용량 만족 83%입니다. 2026년 11월 3일 쿠팡 후기로 비교했습니다.',
@@ -171,6 +172,7 @@ ${compareTable('humidifier')}
 </div>
 ${buy(H1, '홈플래닛 4L 후기 5만 개 먼저 보기')}
 
+<p><strong>함께 확인하세요</strong>: 대형 가열식을 고민 중이라면 <a href="/guide/heated-humidifier-guide/">가열식 가습기 전기요금 글</a>에서 소비자원 시험값을 먼저 보세요.</p>
 <h2>출처</h2>
 <ul>
   <li>가전핀다, ${reviewLink(H3, '닥터하르 5L 대용량 듀얼 미스트 가습기 후기 분석')} (2026년 11월 3일 쿠팡 확인)</li>
