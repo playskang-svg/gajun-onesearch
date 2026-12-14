@@ -443,6 +443,7 @@ export const commonPosts = [
   </ul>
 </div>
 
+<p><strong>방식별 자세히</strong>: <a href="/guide/heated-humidifier-guide/">가열식 가습기 전기요금·증기 온도</a>, <a href="/guide/natural-humidifier-tips/">천연가습기 효과와 한계</a>, <a href="/guide/humidifier-filter-guide/">필터 교체 주기</a>를 따로 정리했습니다.</p>
 <h2>방식보다 더 중요한 것</h2>
 <p>어떤 방식이든 <strong>물을 매일 갈고 정기적으로 세척하지 않으면</strong> 장점이 사라집니다. 세척 주기와 방법, 꼭 피해야 할 것은 <a href="/guide/humidifier-hygiene/">가습기 위생 관리</a>에서 이어서 다룹니다.</p>
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">초음파식이 맞는 조건이라면 가습기 용량과 세척 방식부터 확인해 보세요.</p>
@@ -504,6 +505,7 @@ export const commonPosts = [
 
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">가습기 물때(흰 석회)는 구연산을 물에 녹여 불린 뒤 헹구면 잘 빠집니다.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6jcqBZPE" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 세척용 구연산 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p><strong>함께 확인하세요</strong>: 필터가 있는 가습기라면 <a href="/guide/humidifier-filter-guide/">가습기 필터 교체 주기 글</a>, 세척이 부담되면 <a href="/guide/heated-humidifier-guide/">가열식 가습기 전기요금 글</a>도 참고하세요.</p>
 <h2>결론</h2>
 <p>가습 방식별 차이는 <a href="/guide/humidifier-types-guide/">가습기 종류 비교</a>, 아기 방에서 쓸 때 주의할 점은 <a href="/guide/humidifier-newborn-safety/">신생아 가습기 안전</a>에 정리했습니다.</p>
 <p>가습기 방식이 무엇이든 위생 관리의 기본은 같습니다. <strong>매일 물 교체, 주기적 세척, 완전 건조</strong> 세 가지만 지켜도 가습기로 인한 위생 문제는 대부분 예방할 수 있습니다.</p>
@@ -918,6 +920,7 @@ export const commonPosts = [
 
 <p style="text-align:center;margin:14px 0"><a href="https://blog.naver.com/topclassbiz/224485275340" target="_blank" rel="noopener nofollow">전기히터 추천, 세라믹·카본·오일 뭐가 맞을까? 전기요금 계산법과 안전 기준 (네이버 블로그)</a></p>
 
+<p><strong>함께 확인하세요</strong>: 2000W급 히터를 멀티탭에 꽂아도 되는지는 <a href="/guide/heater-power-strip-safety/">전기히터 멀티탭 안전 글</a>에 정부 안내와 사고 통계로 정리했습니다.</p>
 <h2>전기히터를 안전하게 쓰려면 무엇을 지켜야 하나요?</h2>
 <p>가연물은 30cm 이상 떨어뜨리고, 외출·취침 때는 끄고, 멀티탭은 다른 기기와 함께 쓰지 않는 것이 기본입니다. 살 때는 KC 인증으로 과열 차단 장치를 갖췄는지 확인하세요.</p>
 <ol>

@@ -630,6 +630,7 @@ ${compareTable('heater')}
 </div>
 ${buy(H.quartz, '가벼운 2단 쿼츠 히터 가격·후기 보기')}
 
+<p><strong>함께 확인하세요</strong>: 난방기를 켜면 텐트가 건조해집니다. 결로 없이 가습하는 법은 <a href="/guide/camping-humidifier/">캠핑 가습기 글</a>에 정리했습니다.</p>
 <h2>출처</h2>
 <ul>
   <li>가전핀다, ${reviewLink(H.tower, '홈플래닛 DQ2133R 구매후기 분석')} · ${reviewLink(H.quartz, '포첸 LM-FH700 구매후기 분석')} · ${reviewLink(H.ptc, '따스온 CYH-2300PTC 구매후기 분석')} (2026년 11월 3일 확인)</li>

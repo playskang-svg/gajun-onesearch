@@ -99,6 +99,7 @@ export const dec10Posts = [
   <p style="margin:0">✅ 평소 250kWh 집 기준(2026년 12월, 저압, 최고 온도로 계속 발열 가정) 하루 8시간: 싱글 59W 약 +3,650원, 더블 118W 약 +7,300원, 150W 약 +9,270원.</p>
 </div>
 
+<p><strong>비교해 보세요</strong>: 온수매트는 보일러가 쉬었다 켜지는 방식이라 계산이 다릅니다. <a href="/guide/water-heated-mat-electricity-cost/">온수매트 전기세 글</a>을 함께 보세요.</p>
 <h2>출처</h2>
 <ul>
   <li>한전ON, 주택용(저압/고압) 전기요금표 — <a href="https://online.kepco.co.kr/PRM005D00" target="_blank" rel="noopener">online.kepco.co.kr</a> (2026년 12월 10일 확인)</li>
