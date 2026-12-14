@@ -7,12 +7,13 @@ import { pages } from '../content/pages.mjs';
 import { figures } from '../content/figures-map.mjs';
 import { faqs } from '../content/faqs.mjs';
 import { REDIRECTS, isPublicPost } from '../content/publication.mjs';
-import { renderPost, renderList, renderPage, renderHome } from './template.mjs';
+import { renderPost, renderList, renderPage, renderHome, postModIso } from './template.mjs';
 import { toolsContent } from './tools-page.mjs';
 import { withPinda, visualize } from '../content/pinda-map.mjs';
 import { buildNs } from './ns-site.mjs';
 import { addPhotos } from '../content/post-photos.mjs';
 import { PINDA_PRODUCTS } from '../content/pinda-products.mjs';
+import { expandCoupangCards } from './article-sections.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = resolve(ROOT, 'dist');
@@ -64,7 +65,7 @@ for (const post of posts.filter((p) => !redirected(p))) {
   const noindex = !publicPosts.includes(post);
   write(
     `guide/${post.slug}/index.html`,
-    unlinkHeld(renderPost(addPhotos(visualize(withPinda(post, publicSlugSet))), relatedFor(post), fig, faqs[post.slug]?.length ? faqs[post.slug] : post.faq ?? [], { noindex }))
+    unlinkHeld(renderPost(addPhotos(visualize(withPinda({ ...post, body: expandCoupangCards(post.body) }, publicSlugSet))), relatedFor(post), fig, faqs[post.slug]?.length ? faqs[post.slug] : post.faq ?? [], { noindex }))
   );
 }
 
@@ -149,7 +150,7 @@ const urls = [
     pri: '0.7',
     freq: 'weekly',
   })),
-  ...publicPosts.map((p) => ({ loc: `${SITE.domain}/guide/${p.slug}/`, pri: '0.8', freq: 'monthly' })),
+  ...publicPosts.map((p) => ({ loc: `${SITE.domain}/guide/${p.slug}/`, pri: '0.8', freq: 'monthly', mod: postModIso(p) })),
   ...pages.map((p) => ({ loc: `${SITE.domain}/guide/${p.slug}/`, pri: '0.3', freq: 'yearly' })),
   ...nsUrls,
 ];
@@ -161,7 +162,7 @@ write(
 ${urls
   .map(
     (u) =>
-      `  <url><loc>${u.loc}</loc><lastmod>${today}</lastmod><changefreq>${u.freq}</changefreq><priority>${u.pri}</priority></url>`
+      `  <url><loc>${u.loc}</loc><lastmod>${u.mod || today}</lastmod><changefreq>${u.freq}</changefreq><priority>${u.pri}</priority></url>`
   )
   .join('\n')}
 </urlset>

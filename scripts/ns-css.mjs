@@ -107,6 +107,11 @@ export const NS_CSS = `
 .ctabs a:hover{text-decoration:none;color:#111827}
 .ctabs .off{color:#d1d5db;cursor:default}
 .pcrow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.sq{margin:14px 0 6px;padding:14px 16px;border:1px solid #e5e7eb;border-radius:14px;background:#fff}
+.sq-h{margin:0 0 8px;font-size:15px;font-weight:800;color:#111827}
+.sq-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:6px 0}
+.sq-tag{flex:none;font-size:12px;font-weight:800;color:#fff;background:#111827;border-radius:6px;padding:3px 8px}
+.sq-row a{font-size:14px;color:#1d4ed8;background:#eff6ff;border-radius:999px;padding:5px 11px;line-height:1.35}
 .pgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 10px;margin:0 0 18px}
 @media(min-width:700px){.pgrid{grid-template-columns:repeat(4,1fr)}}
 .pc{position:relative;display:flex;flex-direction:column;color:#111827;min-width:0}

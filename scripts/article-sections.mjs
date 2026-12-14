@@ -200,3 +200,22 @@ export const AP_CSS = `
 .ap-guide b{display:block;font-size:16px;letter-spacing:-.02em}
 .ap-guide span{display:block;font-size:13px;color:#6b7280;line-height:1.5;margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 `;
+
+// 본문 안 쿠팡 상품 카드: 글 본문에 <!--coupang-cards:링크ID|라벨,링크ID|라벨--> 를 두면
+// NS_CATS 스토어 데이터(쿠팡 파트너스 API 조회분)에서 같은 링크의 상품을 찾아 카드로 바꾼다.
+// 카테고리 페이지(가습기 등)의 "이미지+상품명+쿠팡 확인" 배치를 본문 표 바로 아래에 그대로 쓴다.
+// 가격은 바뀌므로 표시하지 않는다. 데이터에 없는 링크 ID 는 빌드를 멈춰 잘못된 카드가 나가지 않게 한다.
+const STORE_BY_ID = new Map(
+  Object.values(NS_CATS).flatMap((c) => (c.store || []).map((s) => [s.url.split('/').pop(), s]))
+);
+export function expandCoupangCards(html) {
+  return String(html).replace(/<!--coupang-cards:([^>]+?)-->/g, (m, spec) => {
+    const cards = spec.split(',').map((part, i) => {
+      const [id, label = ''] = part.trim().split('|');
+      const s = STORE_BY_ID.get(id);
+      if (!s) throw new Error(`coupang-cards: 스토어 데이터에 없는 링크 ID ${id}`);
+      return `<a class="ap-prod" href="${esc(s.url)}" target="_blank" rel="${REL}"><span class="ap-prod-img"><i class="ap-rank">${i + 1}</i><img src="${esc(s.img)}" alt="${esc(s.name)}" loading="lazy"></span>${label ? `<span class="ap-brand">${esc(label)}</span>` : ''}<span class="ap-prod-name">${esc(s.name)}</span><span class="ap-cta">쿠팡에서 가격 확인 &gt;</span></a>`;
+    });
+    return `<div class="ap-prod-grid aff-cards" style="margin:18px 0 6px">${cards.join('')}</div><p class="ap-note" style="font-size:12px;color:#6b7280;margin:0 0 18px">쿠팡 파트너스 링크입니다. 이 링크로 구매하면 일정액의 수수료를 받을 수 있으며, 구매 가격은 달라지지 않습니다. 가격·재고는 쿠팡에서 확인하세요.</p>`;
+  });
+}
