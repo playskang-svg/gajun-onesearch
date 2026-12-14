@@ -12,7 +12,7 @@ import { faqsDec11F } from './faqs-dec11-f.mjs';
 import { faqsDec11G } from './faqs-dec11-g.mjs';
 import { faqsDec11H } from './faqs-dec11-h.mjs';
 import { faqsDec14 } from './faqs-dec14.mjs';
-import { faqsDec14b } from './faqs-dec14b.mjs';
+import { faqsDec14B } from './faqs-dec14-b.mjs';
 
 // slug → 자주 묻는 질문. 검색에서 실제로 붙는 질의를 다루고,
 // 본문에서 못 다룬 실질 정보를 담는다. FAQPage 구조화 데이터로도 쓰인다.
@@ -485,7 +485,7 @@ export const faqs = {
     },
     {
       q: '배터리 교체 주기는 보통 얼마나 되나요?',
-      a: '사용 빈도와 충전 습관에 따라 달라 정해진 기간은 없습니다. 같은 모드에서 처음보다 사용 시간이 눈에 띄게 줄었거나, 터보 모드가 금방 꺼진다면 제조사 서비스센터에서 배터리 상태 점검과 교체 비용을 확인하세요.',
+      a: '주 3~4회 사용 기준 약 2~3년(약 500회 완충 방전 사이클)이 지나면 배터리 용량이 초기 대비 60~70%로 줄어듭니다. 터보 모드 작동 시간이 1~2분 미만으로 떨어지면 교체 시기입니다.',
     },
     { q: '청소 끝나고 바로 충전해도 되나요?', a: '청소 직후에는 모터와 배터리가 달아올라 있으니 10~15분 식힌 뒤 거치대에 꽂는 편이 좋습니다. 뜨거운 상태로 충전하면 배터리 열화가 빨라집니다.' },
   ],
@@ -1086,4 +1086,4 @@ export const faqs = {
   ],
 };
 
-Object.assign(faqs, faqsDec02A, faqsDec02B, faqsDec02C, faqsDec05, faqsDec10, faqsDec11A, faqsDec11B, faqsDec11C, faqsDec11D, faqsDec11E, faqsDec11F, faqsDec11G, faqsDec11H, faqsDec14, faqsDec14b);
+Object.assign(faqs, faqsDec02A, faqsDec02B, faqsDec02C, faqsDec05, faqsDec10, faqsDec11A, faqsDec11B, faqsDec11C, faqsDec11D, faqsDec11E, faqsDec11F, faqsDec11G, faqsDec11H, faqsDec14, faqsDec14B);
