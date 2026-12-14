@@ -16,7 +16,7 @@ function howtoProduct(p, c) {
 const KW = (c) => { const k = NS_KW[c.id] || {}; return { head: (k.head || c.name.replace(/\(.*\)/, '')).replace(/([가-힣])(TV)$/, '$1 $2'), long: (k.long || []).map((x) => x.replace(new RegExp('^' + (k.head || '')), (k.head || '') + ' ').trim()) }; };
 const cleanSort = (list) => [...list].sort((a, b) => (PINDA_CLEAN[b.image] ?? 0) - (PINDA_CLEAN[a.image] ?? 0));
 import { PINDA_MAP } from '../content/pinda-map.mjs';
-import { card, priceBand, scoreBars, quotes, moreQuotes, score } from '../content/pinda-picks.mjs';
+import { card, priceBand, exactPrice, PRICE_VERIFIED_AT, scoreBars, quotes, moreQuotes, score } from '../content/pinda-picks.mjs';
 import { head, header, footer, esc } from './template.mjs';
 import { afterPicksStack, guideSection, thumbForPost, weeklySection } from './article-sections.mjs';
 
@@ -85,7 +85,7 @@ const catIcon = (c, extra = '') => {
 };
 const pcard = (p, opts = {}) => {
   const sc = score(p.slug);
-  return `<a class="pc" href="/product/${p.slug}/">${opts.no ? `<span class="no">${opts.no}</span>` : ''}<span class="pci"><img src="${img(p)}" alt="${esc(p.name)}" width="160" height="160" loading="lazy"></span><span class="pcb"><span class="pcbr">${esc(p.brand)}</span><span class="pcn">${esc(p.name)}</span><span class="pcp">${priceBand(p.salePrice)}</span><span class="pcs"><b>★ ${p.rating}</b> (${fmt(p.reviewCount)})${sc != null ? ` · 만족도 <b class="blue">${sc}점</b>` : ''}</span></span></a>`;
+  return `<a class="pc" href="/product/${p.slug}/">${opts.no ? `<span class="no">${opts.no}</span>` : ''}<span class="pci"><img src="${img(p)}" alt="${esc(p.name)}" width="160" height="160" loading="lazy"></span><span class="pcb"><span class="pcbr">${esc(p.brand)}</span><span class="pcn">${esc(p.name)}</span><span class="pcp">${exactPrice(p)}</span><span class="pcs"><b>★ ${p.rating}</b> (${fmt(p.reviewCount)})${sc != null ? ` · 만족도 <b class="blue">${sc}점</b>` : ''}</span></span></a>`;
 };
 const storeCard = (s) => `<a class="pc st" href="${esc(s.url)}" target="_blank" rel="${REL}"><span class="pci"><img src="${esc(s.img)}" alt="${esc(s.name)}" width="160" height="160" loading="lazy"></span><span class="pcb"><span class="pcn">${esc(s.name)}</span><span class="pcp">${priceBand(s.price)}${s.rocket ? ' <i class="rkt">로켓배송</i>' : ''}</span><span class="pcs">쿠팡에서 현재 가격 보기 →</span></span></a>`;
 // 스토어 상품에는 후기수·평점이 없다. 순서는 조회 시점(NS_FETCHED) 쿠팡 검색 결과
@@ -224,7 +224,7 @@ ${seasonQuick}
     const top = list.length ? `<div class="chead"><div><small>${esc(NS_GROUPS.find((g) => g.key === c.group)?.name || '')}</small><h1>${esc(c.name)}</h1><p class="ckw">${esc(KW(c).head)} 추천 순위 · 고르는 법</p>${list.length ? `<p>판매량 상위 ${list.length}개 제품 · 구매후기 ${fmt(list.reduce((s, p) => s + p.reviewCount, 0))}개 집계 · ${VERIFIED} 확인</p>` : ''}</div><div class="chimg">${cleanSort(list).filter((p, i) => i === 0 || (PINDA_CLEAN[p.image] ?? 0) >= 0.5).map((p) => `<img src="${img(p)}" alt="" width="72" height="72">`).join('')}</div></div>` : `<div class="chead"><div><small>${esc(NS_GROUPS.find((g) => g.key === c.group)?.name || '')}</small><h1>${esc(c.name)}</h1><p>${c._posts.length ? `관련 글 ${c._posts.length}편` : '구매후기 비교 준비 중'}${c.store.length ? ` · 스토어 상품 ${c.store.length}개` : ''}</p></div>${thumbOf(c) ? `<div class="chimg"><img src="${esc(thumbOf(c))}" alt="" width="72" height="72"></div>` : ''}</div>`;
     const wrap = (on, inner) => `<div class="wrap wide">${top}${tabs(c, on)}${inner}</div>`;
     const guideList = c._posts.map((p) => postCard(p, kindOf(p) === 'buy' ? '구매가이드' : '가전백과')).join('');
-    const rankRow = (p, i) => `<li data-score="${score(p.slug) ?? 0}" data-sales="${100 - p.rank}" data-reviews="${p.reviewCount}"><a href="/product/${p.slug}/"><span class="rno">${i + 1}</span><img src="${img(p)}" alt="" width="80" height="80" loading="lazy"><span class="rb"><b>${esc(p.name)}</b><span class="pcp">${priceBand(p.salePrice)}</span><span class="rsc">만족도 <b class="blue">${score(p.slug)}점</b> · 판매량 ${p.rank}위 · 후기 ${fmt(p.reviewCount)}개</span><span class="spk">${(PINDA_SPECS[p.slug] || []).slice(0, 4).map((r) => `<i>${esc(r[0])} ${esc(String(r[1]).slice(0, 18))}</i>`).join('')}</span></span></a></li>`;
+    const rankRow = (p, i) => `<li data-score="${score(p.slug) ?? 0}" data-sales="${100 - p.rank}" data-reviews="${p.reviewCount}"><a href="/product/${p.slug}/"><span class="rno">${i + 1}</span><img src="${img(p)}" alt="" width="80" height="80" loading="lazy"><span class="rb"><b>${esc(p.name)}</b><span class="pcp">${exactPrice(p)}</span><span class="rsc">만족도 <b class="blue">${score(p.slug)}점</b> · 판매량 ${p.rank}위 · 후기 ${fmt(p.reviewCount)}개</span><span class="spk">${(PINDA_SPECS[p.slug] || []).slice(0, 4).map((r) => `<i>${esc(r[0])} ${esc(String(r[1]).slice(0, 18))}</i>`).join('')}</span></span></a></li>`;
 
     // 통합 (상품 우선 → 랭킹·추천 → 고르는 법 → 구매가이드·가전백과)
     let inner = '';
@@ -368,7 +368,7 @@ ${seasonQuick}
     const body = `<div class="wrap wide pd">
 <nav class="bc"><a href="/category/">카테고리</a> › <a href="/category/${c.id}/">${esc(c.name)}</a></nav>
 <section class="pdtop"><div class="pdimg"><img src="${img(p)}" alt="${esc(p.name)}" width="420" height="420" fetchpriority="high"></div>
-<div class="pdinfo"><span class="pcbr">${esc(p.brand)}</span><h1>${esc(p.name)}</h1><p class="pdp">${priceBand(p.salePrice)} <small>(${VERIFIED} 확인 가격대)</small></p><p class="pds">★ ${p.rating} · 구매후기 ${fmt(p.reviewCount)}개</p>
+<div class="pdinfo"><span class="pcbr">${esc(p.brand)}</span><h1>${esc(p.name)}</h1><p class="pdp">${exactPrice(p)}${p.verifiedAt === PRICE_VERIFIED_AT ? ' <small>(2026-12-14 확인)</small>' : ''}</p><p class="pds">★ ${p.rating} · 구매후기 ${fmt(p.reviewCount)}개</p>
 <div class="pdrank"><a href="/category/${c.id}/ranking/"><small>${esc(c.name)} 만족도</small><b>${sRank}위</b><span>${sc}점</span></a><a href="/category/${c.id}/ranking/#sales"><small>판매량</small><b>${p.rank}위</b><span>상위 ${list.length}개 중</span></a></div>
 <a class="buy big" href="${p.coupangUrl}" target="_blank" rel="${REL}">쿠팡에서 현재 가격·후기 보기 →</a>${AD}</div></section>
 <section class="hsec">${secH('주요 스펙')}<div class="spec">${specs.slice(0, 6).map((s) => `<div><small>${esc(s[0])}</small><b>${esc(s[1])}</b></div>`).join('')}</div>${specs.length > 6 ? `<details class="spall"><summary>전체 스펙 보기</summary><table>${specs.map((s) => `<tr><th>${esc(s[0])}</th><td>${esc(s[1])}</td></tr>`).join('')}</table></details>` : ''}<p class="shs">가전핀다 상품 화면 표기 기준 (${VERIFIED} 확인). 구매 전 판매 페이지의 최신 사양을 확인하세요.</p></section>
@@ -376,7 +376,7 @@ ${seasonQuick}
 <h3 class="h3s">항목별 구매자 응답</h3>${scoreBars(p.slug, 6)}<p class="shs">각 항목에서 가장 많이 고른 응답과 그 비율입니다. 점수는 별점 분포(최고 100·좋음 75·보통 50·별로 25·나쁨 0)만으로 계산합니다.</p></section>
 ${p.pros?.length ? `<section class="hsec">${secH('구매후기에서 반복되는 이야기')}<div class="pcx"><div><b>좋다는 이야기</b><ul>${p.pros.slice(0, 4).map((x) => `<li>${esc(x.replace(/(\d{1,3}(?:,\d{3})+)원/g, (m, n) => priceBand(Number(n.replace(/,/g, '')))))}</li>`).join('')}</ul></div><div><b>아쉽다는 이야기</b><ul>${(p.cons || []).slice(0, 3).map((x) => `<li>${esc(x.replace(/(\d{1,3}(?:,\d{3})+)원/g, (m, n) => priceBand(Number(n.replace(/,/g, '')))))}</li>`).join('')}</ul></div></div></section>` : ''}
 <section class="hsec">${quotes(p.slug, { max: 4 })}${moreQuotes(p.slug)}</section>
-<section class="hsec">${secH('구매 정보')}<div class="buyinfo"><img src="${img(p)}" alt="" width="64" height="64"><div><b>쿠팡</b><span>${priceBand(p.salePrice)} · 가격은 수시로 바뀝니다</span></div><a class="buy" href="${p.coupangUrl}" target="_blank" rel="${REL}">최저가 확인</a></div><p class="shs">더 자세한 후기 분석은 <a href="${PINDA}/review/${p.slug}" target="_blank" rel="noopener">가전핀다 후기 분석</a>에서 볼 수 있습니다.</p></section>
+<section class="hsec">${secH('구매 정보')}<div class="buyinfo"><img src="${img(p)}" alt="" width="64" height="64"><div><b>쿠팡</b><span>${exactPrice(p)} · 가격은 수시로 바뀝니다</span></div><a class="buy" href="${p.coupangUrl}" target="_blank" rel="${REL}">최저가 확인</a></div><p class="shs">더 자세한 후기 분석은 <a href="${PINDA}/review/${p.slug}" target="_blank" rel="noopener">가전핀다 후기 분석</a>에서 볼 수 있습니다.</p></section>
 ${others.length ? `<section class="hsec">${secH(`같이 비교한 ${pname(c)}`, `/category/${c.id}/pick/`)}<div class="pcrow">${others.map((x) => pcard(x)).join('')}</div></section>` : ''}
 ${howtoProduct(p, c)}
 ${guides.length ? `<section class="hsec">${secH('관련 구매가이드', `/category/${c.id}/guide/`)}<div class="glist">${guides.map((g) => postCard(g, kindOf(g) === 'buy' ? '구매가이드' : '가전백과')).join('')}</div></section>` : ''}
