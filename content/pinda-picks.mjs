@@ -43,6 +43,15 @@ export function priceBand(won) {
 const noPrice = (s) => String(s).replace(/(\d{1,3}(?:,\d{3})+)원/g, (m, n) => priceBand(Number(n.replace(/,/g, ''))));
 
 const fmt = (n) => Number(n || 0).toLocaleString('ko-KR');
+
+/** 2026-12-14 확인된 상품만 정확한 가격 표시. 미확인 상품은 낡은 가격 대신 쿠팡 확인 안내. */
+export const PRICE_VERIFIED_AT = '2026-12-14';
+export function exactPrice(p) {
+  if (!p || p.verifiedAt !== PRICE_VERIFIED_AT || !p.salePrice) return '쿠팡에서 가격 확인';
+  const off = p.listPrice > p.salePrice ? Math.round((1 - p.salePrice / p.listPrice) * 100) : 0;
+  const type = p.priceType && p.priceType !== '일반가' ? ` ${p.priceType}` : '';
+  return `${off ? `${off}% ` : ''}${fmt(p.salePrice)}원${type}${p.listPrice > p.salePrice ? ` (정가 ${fmt(p.listPrice)}원)` : ''}`;
+}
 const dateKo = (d) => {
   const [y, m, dd] = String(d).split('-').map(Number);
   return `${y}년 ${m}월 ${dd}일`;
@@ -115,7 +124,7 @@ export function card(slug, opts = {}) {
     <div class="pbody">
       <div class="pbadge">${esc(badge)}</div>
       <div class="pname">${esc(p.name)}</div>
-      <div class="pprice">${priceBand(p.salePrice)}</div>
+      <div class="pprice">${exactPrice(p)}</div>
       <div class="pstat"><span class="star">★ ${p.rating}</span> 구매후기 ${fmt(p.reviewCount)}개</div>
     </div>
   </div>
@@ -148,7 +157,7 @@ export function hero(slugs) {
   const tiles = list
     .slice(1, 3)
     .map(
-      (q) => `<a class="phx-o" href="/product/${q.slug}/"><span class="phx-oi"><img src="${PINDA}${q.image}" alt="${esc(q.name)}" width="88" height="88" loading="lazy"></span><span class="phx-ob"><small>${esc(q.brand)}</small><b>${esc(q.model)}</b><span>${priceBand(q.salePrice)} · ★ ${q.rating}${score(q.slug) != null ? ` · ${score(q.slug)}점` : ''}</span></span></a>`
+      (q) => `<a class="phx-o" href="/product/${q.slug}/"><span class="phx-oi"><img src="${PINDA}${q.image}" alt="${esc(q.name)}" width="88" height="88" loading="lazy"></span><span class="phx-ob"><small>${esc(q.brand)}</small><b>${esc(q.model)}</b><span>${exactPrice(q)} · ★ ${q.rating}${score(q.slug) != null ? ` · ${score(q.slug)}점` : ''}</span></span></a>`
     )
     .join('');
   return `<section class="phx" aria-label="이 글의 추천 상품">
@@ -157,7 +166,7 @@ export function hero(slugs) {
     <div class="phx-info">
       <small class="phx-br">${esc(p.brand)}</small>
       <b class="phx-name">${esc(p.name)}</b>
-      <div class="phx-price">${priceBand(p.salePrice)} <small>${dateKo(p.verifiedAt)} 확인</small></div>
+      <div class="phx-price">${exactPrice(p)}${p.verifiedAt === PRICE_VERIFIED_AT ? ` <small>${dateKo(p.verifiedAt)} 확인</small>` : ''}</div>
       <div class="phx-stat">★ ${p.rating} · 구매후기 ${fmt(p.reviewCount)}개</div>
       <div class="phx-rank">${sc != null ? `<span><small>만족도</small><b>${sc}점</b></span><span><small>만족도 순위</small><b>${sRank}위</b></span>` : ''}<span><small>판매량</small><b>${p.rank}위</b></span></div>
       <a class="buy phx-btn" href="${p.coupangUrl}" target="_blank" rel="${REL}">리뷰 보러가기 <span aria-hidden="true">→</span></a>
@@ -203,7 +212,7 @@ export function compareTable(cat, opts = {}) {
   const rows = list
     .map(
       (p) =>
-        `<tr><td><a class="tprod" href="${p.coupangUrl}" target="_blank" rel="${REL}"><img src="${PINDA}${p.image}" alt="" width="48" height="48" loading="lazy">${esc(p.brand)} ${esc(p.model)}</a></td><td>${priceBand(p.salePrice)}</td><td>${p.rating}</td><td>${fmt(p.reviewCount)}개</td><td>${esc(noPrice(p.tagline))}</td></tr>`
+        `<tr><td><a class="tprod" href="${p.coupangUrl}" target="_blank" rel="${REL}"><img src="${PINDA}${p.image}" alt="" width="48" height="48" loading="lazy">${esc(p.brand)} ${esc(p.model)}</a></td><td>${exactPrice(p)}</td><td>${p.rating}</td><td>${fmt(p.reviewCount)}개</td><td>${esc(noPrice(p.tagline))}</td></tr>`
     )
     .join('');
   return `<div class="tscroll"><table><tr><th>제품</th><th>가격대</th><th>별점</th><th>후기 수</th><th>한 줄 특징</th></tr>${rows}</table></div>`;
