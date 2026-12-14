@@ -463,6 +463,17 @@ const DETAIL_CSS = `
 .post-detail .picks{scroll-margin-top:80px}
 `;
 
+/** 글의 최종 업데이트일(ISO). 구조화 데이터 dateModified·작성자 박스·sitemap lastmod 가 같은 값을 쓴다. */
+export function postModIso(post) {
+  const iso = post.date.replace(/\./g, '-');
+  const hasSources = Boolean(post.sources?.length || (POST_SOURCES[post.slug] ?? []).length);
+  // reviewed 는 '2026년 12월 2일' 형식이라 ISO 날짜로 바꾼다
+  const reviewedIso = post.reviewed
+    ? post.reviewed.replace(/(\d{4})\D+(\d{1,2})\D+(\d{1,2})\D*/, (_, y, m, d) => `${y}-${m.padStart(2, '0')}-${d.padStart(2, '0')}`)
+    : null;
+  return reviewedIso ?? (hasSources && CHECKED > iso ? CHECKED : iso);
+}
+
 export function renderPost(post, related = [], figure = '', faqList = [], options = {}) {
   const url = `${SITE.domain}/guide/${post.slug}/`;
   // 픽 다음 스택: 글목록 → 관련 유튜브 → 이번주 인기 상품 → 구매가이드 (article-sections.mjs)
@@ -490,11 +501,7 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
 
   const iso = post.date.replace(/\./g, '-');
   const hasSources = Boolean(post.sources?.length || (POST_SOURCES[post.slug] ?? []).length);
-  // reviewed 는 '2026년 12월 2일' 형식이라 구조화 데이터용 ISO 날짜로 바꾼다
-  const reviewedIso = post.reviewed
-    ? post.reviewed.replace(/(\d{4})\D+(\d{1,2})\D+(\d{1,2})\D*/, (_, y, m, d) => `${y}-${m.padStart(2, '0')}-${d.padStart(2, '0')}`)
-    : null;
-  const modIso = reviewedIso ?? (hasSources && CHECKED > iso ? CHECKED : iso);
+  const modIso = postModIso(post);
   const graph = [
     {
       '@type': 'Article',

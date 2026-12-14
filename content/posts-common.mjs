@@ -824,8 +824,6 @@ export const commonPosts = [
 <p>같은 전기난방이라도 방식에 따라 <strong>전기요금이 월 1만 원대에서 6만 원대까지</strong> 차이가 납니다.</p>
 
 
-<p class="aff-lead" style="margin:18px 0 4px;text-align:center">난방기 종류를 정했다면 소비전력(W)과 과열 차단 기능부터 제품 상세에서 확인해 보세요.</p>
-<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6aRFHsjc" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 PTC 온풍기 소비전력·가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <h2>전기히터는 왜 방식에 따라 전기요금이 다른가요?</h2>
 <p>전기를 열로 바꾸는 원리는 같지만 <strong>열을 전달하는 방식</strong>(복사·대류·복합)이 달라 소비전력이 400W대부터 3,000W까지 벌어집니다. 앞사람만 데우는 복사식은 전력이 적게 들고, 방 전체를 데우는 대류식은 많이 듭니다.</p>
 <div class="tscroll">
@@ -854,6 +852,9 @@ export const commonPosts = [
 </table>
 </div>
 <p>* 하루 4시간, 30일, 누진세 2단계 기준 추정치입니다.</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">표에서 방식을 골랐다면 같은 방식 제품의 소비전력(W)과 과열 차단 기능을 제품 상세에서 확인해 보세요.</p>
+<!--coupang-cards:jr6IBEE1zo|카본히터,jr6Ig147B6|석영관 히터(복사식),jr6JBGIUmq|PTC 온풍기-->
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6aRFHsjc" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 PTC 온풍기 소비전력·가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 
 <h2>1. 카본히터는 어떤 사람에게 맞나요?</h2>
 <p>탄소섬유로 <strong>원적외선</strong>을 내 소비전력 대비 따뜻함을 잘 느낍니다. 서재·공부방에 혼자 오래 앉는 1인 가구에 맞습니다.</p>

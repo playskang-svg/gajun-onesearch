@@ -171,7 +171,19 @@ export function buildNs({ write, publicPosts }) {
     .map((p) => `<a class="rvi" href="/product/${p.slug}/"><img src="${img(p)}" alt="" width="64" height="64" loading="lazy"><span><q>${esc(PINDA_REVIEWS[p.slug].pos[0].q)}</q><small>${esc(p.brand)} ${esc(p.model)} 구매자 · ${esc(PINDA_REVIEWS[p.slug].pos[0].date)}</small></span></a>`)
     .join('');
   const weekly = [...PINDA_PRODUCTS].sort((a, b) => b.reviewCount - a.reviewCount).slice(0, 8);
+  // 홈 첫 화면 계절 바로가기: 검색 유입이 많은 겨울 글(난방·가습·제습)로 한 번에 보낸다 (2026-12-14 GA4 보고서).
+  const SEASON_LINKS = [
+    ['난방', [['electric-heater-types-guide', '전기히터 5종 전기요금 비교'], ['home-fan-heater-electricity-cost', '온풍기 전기세'], ['boiler-inspection-before-winter', '보일러 겨울 전 점검']]],
+    ['가습', [['humidifier-hygiene', '가습기 세척 순서'], ['humidifier-newborn-safety', '신생아 가습기 고르기']]],
+    ['제습', [['winter-condensation-dehumidifier', '겨울 결로와 제습기'], ['dehumidifier-vs-aircon', '제습기 vs 에어컨 제습']]],
+  ];
+  const seasonRows = SEASON_LINKS.map(([tag, links]) => {
+    const items = links.filter(([sl]) => postBy[sl]);
+    return items.length ? `<div class="sq-row"><b class="sq-tag">${tag}</b>${items.map(([sl, label]) => `<a href="/guide/${sl}/">${esc(label)}</a>`).join('')}</div>` : '';
+  }).join('');
+  const seasonQuick = seasonRows ? `<section class="sq" aria-label="겨울 인기 글 바로가기"><p class="sq-h">지금 많이 찾는 겨울 가전 글</p>${seasonRows}</section>` : '';
   const homeBody = `<div class="wrap wide">
+${seasonQuick}
 <section class="banner" aria-label="이번 주 추천"><div class="btrack">${banners}</div></section>
 <section class="hsec">${groupTabs('home')}<p class="hq">추천받고 싶은 제품을 선택해 보세요!</p>${gridPanes}</section>
 <section class="hsec">${secH('인기 연구소픽', '/ranking/', '판매량 상위 제품의 구매후기를 집계해 고른 카테고리별 대표 모델')}<div class="hscroll">${popPick}</div></section>
