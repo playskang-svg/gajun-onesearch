@@ -60,7 +60,7 @@ const dateKo = (d) => {
 /** 큰 구매 버튼 (쿠팡 링크) */
 export function buy(slug, label) {
   const p = product(slug);
-  const text = label || `${p.brand} ${p.model} 최저가·구매후기 보기`;
+  const text = label || `${p.brand} ${p.model} 가격·구매후기 보기`;
   return `<p class="buy-wrap"><a class="buy" href="${p.coupangUrl}" target="_blank" rel="${REL}">${esc(text)} <span aria-hidden="true">→</span></a></p>`;
 }
 

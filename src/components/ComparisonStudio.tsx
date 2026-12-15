@@ -307,7 +307,7 @@ export const ComparisonStudio: React.FC<ComparisonStudioProps> = ({
                           {/* Price & Buy Link */}
                           <div className="pt-2 border-t border-gray-100 space-y-2">
                             <div className="flex items-baseline justify-between">
-                              <span className="text-xs text-gray-400">최저가</span>
+                              <span className="text-xs text-gray-400">참고가</span>
                               <div className="text-right">
                                 <span className="text-base font-black text-gray-950">
                                   ₩{product.price.toLocaleString()}
@@ -321,12 +321,12 @@ export const ComparisonStudio: React.FC<ComparisonStudioProps> = ({
                             </div>
 
                             <a
-                              href={product.buyUrl || 'https://link.coupang.com/a/AF8819972?subid=gajun&subid2=studio_th'}
+                              href={product.buyUrl || '/store/'}
                               target="_blank"
                               rel="sponsored noopener noreferrer"
                               className="w-full py-2 px-2.5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white rounded-lg text-xs font-bold transition flex items-center justify-center gap-1 shadow-2xs text-center"
                             >
-                              <span>{product.mallName || '최저가'} 바로가기</span>
+                              <span>{product.mallName || '쿠팡'}에서 가격 확인</span>
                               <ExternalLink className="w-3 h-3" />
                             </a>
                           </div>
