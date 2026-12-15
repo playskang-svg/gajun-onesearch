@@ -171,7 +171,7 @@ export function buildNs({ write, publicPosts }) {
     .map((p) => `<a class="rvi" href="/product/${p.slug}/"><img src="${img(p)}" alt="" width="64" height="64" loading="lazy"><span><q>${esc(PINDA_REVIEWS[p.slug].pos[0].q)}</q><small>${esc(p.brand)} ${esc(p.model)} 구매자 · ${esc(PINDA_REVIEWS[p.slug].pos[0].date)}</small></span></a>`)
     .join('');
   const weekly = [...PINDA_PRODUCTS].sort((a, b) => b.reviewCount - a.reviewCount).slice(0, 8);
-  // 홈 첫 화면 계절 바로가기: 검색 유입이 많은 겨울 글(난방·가습·제습)로 한 번에 보낸다 (2026-12-14 GA4 보고서).
+  // 홈 하단 계절 바로가기: 검색 유입이 많은 겨울 글(난방·가습·제습)로 한 번에 보낸다 (2026-12-14 GA4 보고서).
   const SEASON_LINKS = [
     ['난방', [['electric-heater-types-guide', '전기히터 5종 전기요금 비교'], ['home-fan-heater-electricity-cost', '온풍기 전기세'], ['boiler-inspection-before-winter', '보일러 겨울 전 점검']]],
     ['가습', [['humidifier-hygiene', '가습기 세척 순서'], ['humidifier-newborn-safety', '신생아 가습기 고르기']]],
@@ -183,7 +183,6 @@ export function buildNs({ write, publicPosts }) {
   }).join('');
   const seasonQuick = seasonRows ? `<section class="sq" aria-label="겨울 인기 글 바로가기"><p class="sq-h">지금 많이 찾는 겨울 가전 글</p>${seasonRows}</section>` : '';
   const homeBody = `<div class="wrap wide">
-${seasonQuick}
 <section class="banner" aria-label="이번 주 추천"><div class="btrack">${banners}</div></section>
 <section class="hsec">${groupTabs('home')}<p class="hq">추천받고 싶은 제품을 선택해 보세요!</p>${gridPanes}</section>
 <section class="hsec">${secH('인기 연구소픽', '/ranking/', '판매량 상위 제품의 구매후기를 집계해 고른 카테고리별 대표 모델')}<div class="hscroll">${popPick}</div></section>
@@ -195,6 +194,7 @@ ${seasonQuick}
 <section class="hsec">${secH('인기 구매가이드', '/contents/guide/')}<div class="glist">${buyPosts.slice(0, 6).map((p) => postCard(p, catName(p))).join('')}</div></section>
 <section class="hsec">${secH('공식 시험 자료로 정리한 콘텐츠', '/contents/encyclopedia/')}<div class="glist">${official.map((p) => postCard(p, catName(p))).join('')}</div></section>
 <section class="hsec">${secH('인기 가전백과', '/contents/encyclopedia/')}<div class="glist">${wikiPosts.slice(0, 6).map((p) => postCard(p, catName(p))).join('')}</div></section>
+${seasonQuick}
 <section class="hsec about"><h1>${esc(SITE.name)}</h1><p>판매량 상위 가전의 실제 구매후기를 항목별로 집계하고, 제조사 사용설명서와 한국소비자원·한국에너지공단 공개 자료로 관리·전기요금 정보를 정리하는 사이트입니다. 자체 사용기나 체험단 후기를 쓰지 않으며, 점수 계산 방법은 <a href="/guide/editorial/">평가 기준</a>에 공개합니다.</p></section>
 </div>`;
   function PINDA_CATS_NAME(p) { return catOfProduct(p)?.name || ''; }

@@ -107,7 +107,7 @@ export const NS_CSS = `
 .ctabs a:hover{text-decoration:none;color:#111827}
 .ctabs .off{color:#d1d5db;cursor:default}
 .pcrow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.sq{margin:14px 0 6px;padding:14px 16px;border:1px solid #e5e7eb;border-radius:14px;background:#fff}
+.sq{margin:0 0 30px;padding:14px 16px;border:1px solid #e5e7eb;border-radius:14px;background:#fff}
 .sq-h{margin:0 0 8px;font-size:15px;font-weight:800;color:#111827}
 .sq-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:6px 0}
 .sq-tag{flex:none;font-size:12px;font-weight:800;color:#fff;background:#111827;border-radius:6px;padding:3px 8px}
