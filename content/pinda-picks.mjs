@@ -133,7 +133,7 @@ export function card(slug, opts = {}) {
   ${why}
   ${quotes(slug)}
   ${con}
-  <div class="pbtns"><a class="buy" href="${p.coupangUrl}" target="_blank" rel="${REL}">리뷰 보러가기</a><a class="rv" href="${PINDA}/review/${p.slug}" target="_blank" rel="noopener">후기 분석 결과 보기</a></div>
+  <div class="pbtns"><a class="buy" href="${p.coupangUrl}" target="_blank" rel="${REL}">할인가격 보기</a><a class="rv" href="${PINDA}/review/${p.slug}" target="_blank" rel="noopener">후기 분석 결과 보기</a></div>
 </div>`;
 }
 
@@ -169,7 +169,7 @@ export function hero(slugs) {
       <div class="phx-price">${exactPrice(p)}${p.verifiedAt === PRICE_VERIFIED_AT ? ` <small>${dateKo(p.verifiedAt)} 확인</small>` : ''}</div>
       <div class="phx-stat">★ ${p.rating} · 구매후기 ${fmt(p.reviewCount)}개</div>
       <div class="phx-rank">${sc != null ? `<span><small>만족도</small><b>${sc}점</b></span><span><small>만족도 순위</small><b>${sRank}위</b></span>` : ''}<span><small>판매량</small><b>${p.rank}위</b></span></div>
-      <a class="buy phx-btn" href="${p.coupangUrl}" target="_blank" rel="${REL}">리뷰 보러가기 <span aria-hidden="true">→</span></a>
+      <a class="buy phx-btn" href="${p.coupangUrl}" target="_blank" rel="${REL}">할인가격 보기 <span aria-hidden="true">→</span></a>
       <a class="phx-more" href="/product/${p.slug}/">스펙·후기 분석 자세히 보기 ›</a>
     </div>
   </div>
@@ -181,7 +181,7 @@ export function hero(slugs) {
 /** 본문 중간에 끼우는 작은 상품 띠 (사진 + 리뷰 버튼) */
 export function strip(slug) {
   const p = product(slug);
-  return `<div class="pstrip"><a href="${p.coupangUrl}" target="_blank" rel="${REL}"><img src="${PINDA}${p.image}" alt="${esc(p.name)}" width="64" height="64" loading="lazy"></a><div><b>${esc(p.name)}</b><span>★ ${p.rating} · 구매후기 ${fmt(p.reviewCount)}개</span></div><a class="buy sm" href="${p.coupangUrl}" target="_blank" rel="${REL}">리뷰 보러가기</a></div>`;
+  return `<div class="pstrip"><a href="${p.coupangUrl}" target="_blank" rel="${REL}"><img src="${PINDA}${p.image}" alt="${esc(p.name)}" width="64" height="64" loading="lazy"></a><div><b>${esc(p.name)}</b><span>★ ${p.rating} · 구매후기 ${fmt(p.reviewCount)}개</span></div><a class="buy sm" href="${p.coupangUrl}" target="_blank" rel="${REL}">할인가격 보기</a></div>`;
 }
 
 /**

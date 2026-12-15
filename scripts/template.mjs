@@ -24,10 +24,10 @@ export const CSS = `
 .tnav a.on{color:#2563eb;background:#eff6ff}
 .tnav a:hover{text-decoration:none;background:#f3f4f6}
 .btab{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid #e5e7eb;display:grid;grid-template-columns:repeat(4,1fr);padding:6px 0 calc(6px + env(safe-area-inset-bottom))}
-.btab a{display:flex;flex-direction:column;align-items:center;gap:2px;color:#9ca3af;font-size:11px;font-weight:700}
+.btab a{display:flex;flex-direction:column;align-items:center;gap:2px;color:#9ca3af;font-size:11px;font-weight:700;padding:4px 0;min-height:44px}
 .btab a.on{color:#111827}
 .btab a:hover{text-decoration:none}
-body{padding-bottom:70px}
+body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
 @media(min-width:900px){.tnav{display:flex}.btab{display:none}body{padding-bottom:0}.logo .wm{font-size:26px}}
 @media(max-width:520px){.logo .wm{font-size:22px}}
 .fico{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 18px}
@@ -127,7 +127,7 @@ table{width:100%;border-collapse:collapse;margin:0 0 22px;font-size:14px;backgro
 .ht{border:1px solid #e5e7eb;border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:4px;text-align:center}
 .ht img{width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;background:#f8fafc;border-radius:10px}
 .ht b{font-size:13.5px;line-height:1.35}.ht span{font-size:12px;color:#64748b}
-.ht a.buy.sm{margin-top:4px;border-radius:10px;padding:10px 6px;font-weight:800;font-size:14px}
+.ht a.buy.sm{margin-top:4px;border-radius:10px;padding:10px 6px;font-weight:800;font-size:14px;min-height:44px;display:grid;place-items:center}
 .phero .hero-ad{font-size:11px;color:#94a3b8;margin:10px 0 0;text-align:center}
 .picks{border:0;background:transparent;padding:0}
 .picks-h b{color:#0f172a;font-size:19px}.picks-h span{color:#64748b}
@@ -160,13 +160,22 @@ table{width:100%;border-collapse:collapse;margin:0 0 22px;font-size:14px;backgro
 .pstrip{display:grid;grid-template-columns:72px 1fr auto;gap:12px;align-items:center;border:1px solid #dbeafe;background:#f8fbff;border-radius:16px;padding:10px;margin:16px 0}
 .pstrip img{width:72px;height:72px;object-fit:contain;border-radius:10px;background:#fff}
 .pstrip b{display:block;font-size:14px;line-height:1.35}.pstrip span{font-size:12px;color:#64748b}
-.pstrip a.buy.sm{border-radius:10px;padding:11px 14px;font-weight:800;font-size:14px;white-space:nowrap}
+.pstrip a.buy.sm{border-radius:10px;padding:11px 14px;font-weight:800;font-size:14px;white-space:nowrap;min-height:44px;display:inline-grid;place-items:center}
 a.tprod{display:flex;align-items:center;gap:8px}a.tprod img{width:52px;height:52px;object-fit:contain;flex:none;background:#f8fafc;border-radius:8px}
 .buy-wrap a.buy{box-shadow:0 6px 16px rgba(37,99,235,.25)!important}
 @media(max-width:520px){.pk-head{grid-template-columns:112px 1fr}.pimg img{width:112px;height:112px}.pstrip{grid-template-columns:64px 1fr}.pstrip a.buy.sm{grid-column:1/3;text-align:center}}
 .buy-wrap{text-align:center;margin:20px 0}
 .buy-wrap a.buy{display:inline-block;border-radius:12px;padding:14px 22px;font-weight:900;font-size:16px;}
 @media(max-width:520px){.pick{padding:12px}.pname{font-size:15px}.buy-wrap a.buy{display:block}}
+/* 쿠팡 CTA 띠 (상단·중단·결론 직전 배치, placeCoupangCtas) */
+.cta-strip{margin:18px 0}
+.cta-strip a{display:flex;align-items:center;gap:12px;background:#eff6ff;border:1.5px solid #2563eb;border-radius:14px;padding:12px 14px;color:#111827;min-height:56px}
+.cta-strip a:hover{text-decoration:none;background:#dbeafe}
+.cta-tx{flex:1;min-width:0}
+.cta-tx b{display:block;font-size:15px;line-height:1.4}
+.cta-tx small{display:block;font-size:11.5px;color:#64748b;margin-top:2px;line-height:1.5}
+.cta-strip em{flex:0 0 auto;font-style:normal;background:#2563eb;color:#fff;font-weight:900;font-size:14px;border-radius:10px;padding:12px 14px;white-space:nowrap}
+@media(max-width:520px){.cta-strip em{padding:12px 10px;font-size:13px}.cta-tx b{font-size:14px}}
 
 th,td{border:1px solid #e5e7eb;padding:9px 11px;text-align:left;vertical-align:top}
 th{background:#f9fafb;font-weight:800;white-space:nowrap}
@@ -413,6 +422,84 @@ function markSponsored(html) {
   );
 }
 
+/**
+ * 쿠팡 CTA 배치: 글에 이미 있는 실제 발급 링크만 재사용해 클릭 위치의 빈자리만 채운다.
+ * - 픽(히어로+TOP3 카드+중간 띠)이 있는 글은 상단·중단이 이미 있으므로, 결론 직전에
+ *   가까운 링크가 없을 때만 1개를 더한다.
+ * - 픽이 없는 글은 도입 문단 뒤(상단)에 1개, 첫 링크가 후반부에 몰려 있으면 중간
+ *   소제목 앞에 1개, 그렇지 않고 결론 직전이 비어 있으면 거기에 1개를 더한다.
+ * 추가는 글당 최대 2개. 새 링크를 만들지 않으므로 주제와 맞는 링크만 노출된다.
+ */
+function placeCoupangCtas(html, hasPicks) {
+  const anchors = [...html.matchAll(/<a\b[^>]*href="(https:\/\/link\.coupang\.com\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
+  if (!anchors.length) return html;
+  const cleanLabel = (inner) => {
+    const alt = (inner.match(/<img[^>]*alt="([^"]*)"/) || [])[1] || '';
+    const text = inner.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+    let label = (alt && alt.length > text.length ? alt : text)
+      .replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'")
+      .replace(/^쿠팡에서\s*/, '')
+      .replace(/\s*(가격\s*)?확인하기$/, '')
+      .replace(/\s*확인$/, '')
+      .trim();
+    if (/^(리뷰 보러가기|할인가격 보기|쿠팡에서 가격 확인|가격 확인|바로가기)$/.test(label)) label = '';
+    return label.length > 56 ? label.slice(0, 56).trim() + '…' : label;
+  };
+  const candidates = [];
+  const seenHref = new Set();
+  for (const a of anchors) {
+    if (seenHref.has(a[1])) continue;
+    seenHref.add(a[1]);
+    candidates.push({ href: a[1], label: cleanLabel(a[2]), at: a.index });
+  }
+  const labelled = candidates.filter((c) => c.label.length >= 4);
+  const pickCand = (i) => labelled[Math.min(i, labelled.length - 1)] || candidates[0];
+  const cta = (cand, pos) =>
+    `<p class="cta-strip" data-cta-pos="${pos}"><a href="${esc(cand.href)}" target="_blank" rel="nofollow sponsored noopener"><span class="cta-tx"><b>${esc(cand.label || '이 글에서 소개한 제품')}</b><small>쿠팡 파트너스 링크 · 가격과 재고는 쿠팡에서 확인하세요</small></span><em>할인가격 보기 →</em></a></p>\n`;
+
+  const h2s = [...html.matchAll(/<h2\b[^>]*>([\s\S]*?)<\/h2>/g)].map((m) => ({
+    at: m.index,
+    text: m[1].replace(/<[^>]+>/g, '').trim(),
+  }));
+  const concl = h2s.find((h) => /결론|마무리/.test(h.text));
+  const hasNear = (at, span) => anchors.some((a) => a.index < at && a.index >= at - span);
+  const insertions = [];
+
+  if (hasPicks) {
+    if (concl && !hasNear(concl.at, 4000)) insertions.push({ at: concl.at, html: cta(pickCand(0), 'conclusion') });
+  } else {
+    const firstH2At = h2s.length ? h2s[0].at : -1;
+    const pEnd = html.indexOf('</p>');
+    const topAt = pEnd !== -1 && (firstH2At === -1 || pEnd < firstH2At) ? pEnd + 4 : Math.max(firstH2At, 0);
+    const firstAt = anchors[0].index;
+    if (firstAt > topAt + 800) insertions.push({ at: topAt, html: cta(pickCand(0), 'top') });
+
+    const h2BeforeFirst = h2s.filter((h) => h.at < firstAt).length;
+    const midMissing = h2BeforeFirst >= 3;
+    let placedMid = false;
+    if (midMissing) {
+      const eligible = h2s.filter(
+        (h) => h.at > topAt + 400 && h.at < firstAt - 500 && !/결론|마무리|출처|자주 묻는/.test(h.text)
+      );
+      if (eligible.length) {
+        const target = html.length * 0.45;
+        const mid = eligible.reduce((best, h) => (Math.abs(h.at - target) < Math.abs(best.at - target) ? h : best));
+        insertions.push({ at: mid.at, html: cta(pickCand(1), 'mid') });
+        placedMid = true;
+      }
+    }
+    if (!placedMid && concl && !hasNear(concl.at, 3500)) {
+      insertions.push({ at: concl.at, html: cta(pickCand(labelled.length - 1), 'conclusion') });
+    }
+  }
+
+  let out = html;
+  for (const ins of insertions.sort((a, b) => b.at - a.at)) {
+    out = out.slice(0, ins.at) + ins.html + out.slice(ins.at);
+  }
+  return out;
+}
+
 /** 제휴 링크가 들어 있는 글 상단 고지 */
 function affiliateTop(body) {
   const hasCoupang = /link\.coupang\.com/.test(body), hasNaver = /href="https?:\/\/naver\.me\//.test(body);
@@ -454,10 +541,10 @@ const DETAIL_CSS = `
 .pd-side{border:1px solid #e5e7eb;border-radius:16px;padding:16px;background:#fff}
 @media(min-width:760px){.pd-side{position:sticky;top:76px}}
 .pd-actions{display:flex;justify-content:space-around;gap:8px;margin:0 0 14px}
-.pd-actions button{border:0;background:none;font:inherit;font-size:13px;font-weight:700;color:#374151;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;padding:4px 8px}
+.pd-actions button{border:0;background:none;font:inherit;font-size:13px;font-weight:700;color:#374151;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;padding:4px 8px;min-height:44px}
 .pd-actions i{font-style:normal;font-size:20px;line-height:1}
 .pd-actions button[aria-pressed="true"]{color:#2563eb}
-.pd-pick-btn{display:block;text-align:center;border:1.5px solid #2563eb;color:#2563eb;font-weight:800;border-radius:999px;padding:10px 12px}
+.pd-pick-btn{display:grid;place-items:center;text-align:center;border:1.5px solid #2563eb;color:#2563eb;font-weight:800;border-radius:999px;padding:10px 12px;min-height:44px}
 .pd-pick-btn:hover{background:#eef4ff;text-decoration:none}
 .pd-share-msg{font-size:12px;color:#6b7280;text-align:center;margin:8px 0 0;min-height:1em}
 .post-detail h1{font-size:30px;line-height:1.3;letter-spacing:-.03em;margin:10px 0 14px}
@@ -498,9 +585,10 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
   const heroImg = thumbForPost(post);
   const hasPicks = post.body.includes('class="picks"');
   const picksHref = hasPicks ? '#picks' : '#weekly';
-  const bodyHtml = hasPicks
-    ? markSponsored(insertFigure(post.body, figure)).replace('<div class="picks">', '<div class="picks" id="picks">')
-    : markSponsored(insertFigure(post.body, figure));
+  // 픽 블록은 <section class="picks"> 로 나가므로 section/div 양쪽에 id를 붙인다 (#picks 앵커)
+  const bodyHtml = placeCoupangCtas(markSponsored(insertFigure(post.body, figure)), hasPicks)
+    .replace('<section class="picks"', '<section class="picks" id="picks"')
+    .replace('<div class="picks">', '<div class="picks" id="picks">');
 
   const iso = post.date.replace(/\./g, '-');
   const hasSources = Boolean(post.sources?.length || (POST_SOURCES[post.slug] ?? []).length);
