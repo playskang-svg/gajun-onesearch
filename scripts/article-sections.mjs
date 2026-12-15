@@ -6,6 +6,7 @@ import { PINDA_PRODUCTS } from '../content/pinda-products.mjs';
 import { PINDA_MAP } from '../content/pinda-map.mjs';
 import { NS_CATS } from '../content/ns-cats.mjs';
 import { videosFor } from '../content/youtube-videos.mjs';
+import { catOfPost, CAT_BY_PINDA } from './post-cat.mjs';
 
 const PINDA = 'https://gajun.pinda.kr';
 const REL = 'nofollow sponsored noopener';
@@ -21,36 +22,58 @@ const priceRow = (p) => {
 };
 export const catLabel = (id) => (CATEGORIES.find((c) => c.id === id) || {}).name || id;
 
-// 글 카테고리 → 대표 이미지로 쓸 노써치식 카테고리
-const CAT_NS = {
-  washer: 'washing-machine', aircon: 'air-conditioner', fridge: 'refrigerator', tv: 'tv',
-  cleaner: 'robotic-vacuum-cleaner', kitchen: 'dish-washer', digital: 'notebook',
-  common: 'air-purifier', season: 'humidifier', beauty: 'hair-dryer',
+// 단일 가전에 해당하지 않는 일반 관리·요금 글 전용 주제 카드 (엉뚱한 제품 사진 대체 방지)
+const GENERAL_THUMBS = {
+  'boiler-inspection-before-winter': '/img/thumb-boiler-inspection.svg',
+  'pipe-freeze-heating-cable-guide': '/img/thumb-heating-cable.svg',
+  'energy-grade': '/img/thumb-energy-grade.svg',
+  'electricity-cost': '/img/thumb-electricity-cost.svg',
+  'wet-snow-clothes-shoes-drying-order': '/img/thumb-wet-clothes-drying.svg',
+  'winter-rain-ventilation-humidity-order': '/img/thumb-winter-ventilation.svg',
 };
 const hash = (s) => [...String(s)].reduce((a, ch) => (a * 31 + ch.charCodeAt(0)) >>> 0, 7);
+const EXCLUDE_STORE_RE = /산업용|공업용|세탁기.*건조기|건조기.*세탁기/;
 
-/** 글 카드 썸네일: 연결 상품 사진 → 카테고리 대표 상품 사진 → 빈 문자열(플레이스홀더). */
+/** 글 카드 썸네일: 지정 썸네일 → 본문 전용 썸네일 → 일반 주제 카드 → 글의 실제 제품(catOfPost) 사진 → 빈 문자열.
+ *  대분류(주방→식기세척기, 계절→가습기 등) 폴백은 제품 불일치를 유발하므로 절대 쓰지 않는다. */
 export function thumbForPost(post) {
+  if (!post) return '';
   if (post.thumb) return post.thumb;
+  const bodyThumb = /<img[^>]+src="(\/img\/(?!btn_)[^"]*-thumb\.(?:jpg|jpeg|png|webp|svg))"/i.exec(post.body || '');
+  if (bodyThumb) return bodyThumb[1];
+  if (GENERAL_THUMBS[post.slug]) return GENERAL_THUMBS[post.slug];
+
+  const nsId = catOfPost(post);
   const mapped = PINDA_MAP[post.slug];
   if (mapped) {
-    const focus = PINDA_PRODUCTS.find((p) => p.slug === mapped[1]);
-    if (focus?.image) return PINDA + focus.image;
-    const rep = PINDA_PRODUCTS.find((p) => p.category === mapped[0] && p.image);
-    if (rep) return PINDA + rep.image;
+    const mappedNsId = CAT_BY_PINDA[mapped[0]]?.id;
+    // 제목 판정(catOfPost)과 PINDA_MAP이 같은 제품군일 때만 포커스 모델 사진을 쓴다
+    if (!nsId || mappedNsId === nsId) {
+      const focus = PINDA_PRODUCTS.find((p) => p.slug === mapped[1]);
+      if (focus?.image) return PINDA + focus.image;
+    }
   }
-  const c = NS_CATS[CAT_NS[post.category]];
+
+  const c = nsId ? NS_CATS[nsId] : null;
   if (c) {
-    const clean = (c.store || []).filter((s) => s.img && s.c >= 0.5);
+    if (c.pinda) {
+      const pindaList = PINDA_PRODUCTS.filter((p) => p.category === c.pinda && p.image);
+      if (pindaList.length) return PINDA + pindaList[hash(post.slug) % pindaList.length].image;
+    }
+    const clean = (c.store || []).filter((s) => s.img && s.c >= 0.5 && !EXCLUDE_STORE_RE.test(s.name || ''));
     if (clean.length) return clean[hash(post.slug) % clean.length].img;
+    const anyClean = (c.store || []).filter((s) => s.img && s.c >= 0.5);
+    if (anyClean.length) return anyClean[hash(post.slug) % anyClean.length].img;
     if (c.icon) return c.icon;
   }
   return '';
 }
 
-const thumbHtml = (src, alt, cls = 'ap-thumb') => (src
-  ? `<span class="${cls}"><img src="${esc(src)}" alt="${esc(alt)}" loading="lazy"></span>`
-  : `<span class="${cls} ap-ph" aria-hidden="true"><b>${esc(String(alt).slice(0, 1))}</b></span>`);
+const thumbHtml = (src, alt, cls = 'ap-thumb') => {
+  if (!src) return `<span class="${cls} ap-ph" aria-hidden="true"><b>${esc(String(alt).slice(0, 1))}</b></span>`;
+  const photoCls = src.startsWith('/img/') ? ' photo' : '';
+  return `<span class="${cls}${photoCls}"><img src="${esc(src)}" alt="${esc(alt)}" loading="lazy"></span>`;
+};
 
 // 탭 필터: 버튼 data-ap-tab, 카드 data-ap-cat. 전체(all)는 모두 표시. JS 없으면 전체가 보인다.
 const tabsHtml = (uid, tabs) => (tabs.length > 1
@@ -165,6 +188,7 @@ export const AP_CSS = `
 .ap-card:hover b{text-decoration:underline}
 .ap-thumb{display:grid;place-items:center;aspect-ratio:4/3;background:#f3f5f8;border-radius:14px;overflow:hidden;margin:0 0 8px}
 .ap-thumb img{width:82%;height:82%;object-fit:contain;mix-blend-mode:multiply}
+.ap-thumb.photo img,.ap-guide-img.photo img{width:100%;height:100%;object-fit:cover;mix-blend-mode:normal}
 .ap-ph b{font-size:34px;color:#9ca3af}
 .ap-card b{display:block;font-size:15px;line-height:1.4;letter-spacing:-.02em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .ap-date{display:block;font-size:12px;color:#9ca3af;margin-top:4px}

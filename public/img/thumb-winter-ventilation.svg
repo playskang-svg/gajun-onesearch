@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f766e"/><stop offset="100%" stop-color="#134e4a"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="64" y="96" width="184" height="44" rx="22" fill="#5eead4"/>
+  <text x="156" y="125" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="22" font-weight="800" fill="#134e4a" text-anchor="middle">겨울 실내 습도</text>
+  <text x="64" y="232" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="60" font-weight="900" fill="#ffffff">겨울비 오는 날</text>
+  <text x="64" y="310" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="60" font-weight="900" fill="#5eead4">환기·습도 순서</text>
+  <text x="64" y="388" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="28" font-weight="600" fill="#ccfbf1">짧은 환기 → 제습·가습 나눠 쓰는 기준</text>
+  <rect x="64" y="456" width="672" height="4" rx="2" fill="#0d9488"/>
+  <text x="64" y="512" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="24" font-weight="700" fill="#99f6e4">결로·곰팡이 막는 적정 습도 관리</text>
+</svg>

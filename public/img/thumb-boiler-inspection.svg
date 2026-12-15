@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1e293b"/><stop offset="100%" stop-color="#0f172a"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="64" y="96" width="176" height="44" rx="22" fill="#f59e0b"/>
+  <text x="152" y="125" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="22" font-weight="800" fill="#0f172a" text-anchor="middle">겨울 안전 점검</text>
+  <text x="64" y="232" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="62" font-weight="900" fill="#ffffff">보일러 가동 전</text>
+  <text x="64" y="310" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="62" font-weight="900" fill="#fbbf24">필수 점검 5가지</text>
+  <text x="64" y="388" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="28" font-weight="600" fill="#cbd5e1">연통·누수·수압·일산화탄소 위험 신호</text>
+  <rect x="64" y="456" width="672" height="4" rx="2" fill="#334155"/>
+  <text x="64" y="512" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="24" font-weight="700" fill="#94a3b8">직접 확인 항목 vs 업체 호출 기준</text>
+</svg>

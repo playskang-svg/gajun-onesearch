@@ -19,6 +19,7 @@ import { PINDA_MAP } from '../content/pinda-map.mjs';
 import { card, priceBand, exactPrice, PRICE_VERIFIED_AT, scoreBars, quotes, moreQuotes, score } from '../content/pinda-picks.mjs';
 import { head, header, footer, esc } from './template.mjs';
 import { afterPicksStack, guideSection, thumbForPost, weeklySection } from './article-sections.mjs';
+import { catOfPost, CAT_BY_PINDA } from './post-cat.mjs';
 
 const PINDA = 'https://gajun.pinda.kr';
 const REL = 'nofollow sponsored noopener';
@@ -27,40 +28,11 @@ const fmt = (n) => Number(n || 0).toLocaleString('ko-KR');
 const img = (p) => `${PINDA}${p.image}`;
 
 
-const CAT_BY_PINDA = Object.fromEntries(Object.values(NS_CATS).filter((c) => c.pinda).map((c) => [c.pinda, c]));
 const prodsOf = (c) => (c.pinda ? PINDA_PRODUCTS.filter((p) => p.category === c.pinda).sort((a, b) => a.rank - b.rank) : []);
 const byScore = (list) => [...list].sort((a, b) => (score(b.slug) ?? 0) - (score(a.slug) ?? 0) || a.rank - b.rank);
 const catOfProduct = (p) => CAT_BY_PINDA[p.category];
 const pname = (c) => c.name.replace(/\(.*\)/, '');
 
-// ── 글 ↔ 카테고리 연결 (제목에 들어간 이름으로 판정, 긴 별칭 우선)
-const ALIAS = {
-  'robotic-vacuum-cleaner': ['로봇청소기'], 'cordless-vacuum-cleaner': ['무선청소기', '차이슨', '스틱청소기'],
-  'portable-vacuum-cleaner': ['핸디청소기', '미니청소기', '차량용 청소기', '차량청소기'], 'mop-cleaner': ['물걸레청소기', '스팀청소기'],
-  'corded-vacuum-cleaner': ['유선청소기'], airduster: ['에어건'], 'air-purifier': ['공기청정기'], dehumidifier: ['제습기'],
-  humidifier: ['가습기'], 'air-circulator': ['서큘레이터'], 'electric-heater': ['전기히터', '전기난로', '오방난로', '라디에이터', '발난로', '난방기'],
-  'fan-heater': ['온풍기'], 'bathroom-heater': ['욕실 온풍기'], 'electric-mattress': ['전기장판', '전기매트', '전기요', '탄소매트'],
-  'water-heated-mattress': ['온수매트'], 'air-fryer': ['에어프라이어'], 'rice-cooker': ['밥솥'], 'dish-washer': ['식기세척기'],
-  'garbage-disposer': ['음식물처리기'], 'coffee-machine': ['커피머신', '돌체구스토', '버츄오'], 'electric-pot': ['전기포트', '커피포트'],
-  blender: ['믹서기', '블렌더'], 'drying-machine': ['건조기 ', '건조기,', '건조기 추천', '미니 건조기', '미니건조기', '건조기 전기세', '건조기 청소', '건조기 수명', '빨래 건조기'],
-  'clothing-purifier': ['스타일러', '의류관리기', '에어드레서'], 'hair-dryer': ['드라이기'], 'electric-toothbrush': ['전동칫솔', '음파 칫솔'],
-  'electric-razor': ['면도기'], 'washing-machine': ['세탁기'], refrigerator: ['냉장고 ', '냉장고,', '업소용냉장고'], 'kimchi-refrigerator': ['김치냉장고'],
-  'mini-refrigerator': ['작은냉장고', '소형 냉장고'], tv: ['TV', 'OLED', '사운드바'], 'air-conditioner': ['에어컨', '실외기'],
-  'electric-cooktop': ['인덕션', '전기레인지', '하이라이트'], 'water-purifier': ['정수기'], 'ice-maker': ['제빙기'],
-  'beam-projector': ['빔프로젝터'], notebook: ['노트북'], monitor: ['모니터'], 'electric-hand-warmer': ['손난로'], microwave: ['전자레인지'],
-};
-const ALIAS_FLAT = Object.entries(ALIAS).flatMap(([id, arr]) => arr.map((a) => [a, id])).sort((a, b) => b[0].length - a[0].length);
-function catOfPost(p) {
-  const t = p.title + ' ';
-  let best = null, at = 1e9;
-  for (const [a, id] of ALIAS_FLAT) { const i = t.indexOf(a); if (i >= 0 && i < at) { at = i; best = id; } }
-  if (best) return best;
-  const m = PINDA_MAP[p.slug];
-  if (m && CAT_BY_PINDA[m[0]]) return CAT_BY_PINDA[m[0]].id;
-  const r = /gajun\.pinda\.kr\/review\/([a-z0-9-]+)/.exec(p.body || '');
-  const prod = r && PINDA_PRODUCTS.find((x) => x.slug === r[1]);
-  return prod && CAT_BY_PINDA[prod.category] ? CAT_BY_PINDA[prod.category].id : null;
-}
 const BUY_RE = /추천|비교|순위|고르|TOP|가성비|후기|vs|사기 전|살 만|찾는다면|몇 L|몇 cm|몇 리터|용량|인용|중 무엇|중 뭐|맞을까/;
 const kindOf = (p) => (BUY_RE.test(p.title) ? 'buy' : 'wiki');
 

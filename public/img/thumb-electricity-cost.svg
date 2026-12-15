@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1d4ed8"/><stop offset="100%" stop-color="#1e3a8a"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="64" y="96" width="184" height="44" rx="22" fill="#fde047"/>
+  <text x="156" y="125" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="22" font-weight="800" fill="#1e3a8a" text-anchor="middle">전기요금 계산</text>
+  <text x="64" y="232" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="62" font-weight="900" fill="#ffffff">가전 전기요금</text>
+  <text x="64" y="310" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="62" font-weight="900" fill="#fde047">W → 원 계산법</text>
+  <text x="64" y="388" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="28" font-weight="600" fill="#dbeafe">소비전력·사용시간·누진구간 적용 순서</text>
+  <rect x="64" y="456" width="672" height="4" rx="2" fill="#2563eb"/>
+  <text x="64" y="512" font-family="'Pretendard','Malgun Gothic',sans-serif" font-size="24" font-weight="700" fill="#bfdbfe">한전 주택용 저압 요금표 기준</text>
+</svg>
