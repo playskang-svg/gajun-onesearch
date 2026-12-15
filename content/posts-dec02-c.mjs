@@ -68,6 +68,8 @@ export const dec02CPosts = [
   <p style="margin:0">아래 링크는 네이버 쇼핑 커넥트 활동의 일환으로, 구매가 이뤄지면 일정액의 수수료를 받을 수 있는 링크입니다. 구매자가 내는 가격은 달라지지 않습니다.</p>
 </div>
 <p>사기 전에 소비전력(W)과 타이머 유무를 확인하세요. 신일N위시웨이 7핀 24시간 타이머 라디에이터는 2026년 12월 2일 표시가 68,000원이었습니다(가격 수시 변동).</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">난방기를 새로 장만한다면 소비전력(W)과 타이머·과열 차단 기능부터 제품 상세에서 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inltRl5mDc" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 포첸 2단 쿼츠 히터 LM-FH700 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <p style="text-align:center;margin:18px 0"><a href="https://naver.me/x4lSN16s" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="네이버 쇼핑에서 신일 7핀 오일 라디에이터 소비전력과 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 
 <h2>결론</h2>
@@ -141,6 +143,8 @@ LG전자 2026년형 3벌 모델 기준 표준 스타일링 29분, 표준 살균 
   <p style="margin:0">아래 링크는 네이버 쇼핑 커넥트 활동의 일환으로, 구매가 이뤄지면 일정액의 수수료를 받을 수 있는 링크입니다. 구매자가 내는 가격은 달라지지 않습니다.</p>
 </div>
 <p>구매 전에 쓸 코스(살균·바이러스·아기옷)와 소요시간 표기를 확인하세요. LG 스타일러 5벌(SC5MBR42S)은 2026년 12월 2일 표시가 1,548,000원이었습니다(가격 수시 변동).</p>
+<p class="aff-lead" style="margin:18px 0 4px;text-align:center">스타일러를 고른다면 용량(벌 수)과 살균 코스 구성부터 제품 상세에서 확인해 보세요.</p>
+<p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlwHKHPEa" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG전자 오브제컬렉션 스타일러 SC5MBR4ES 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <p style="text-align:center;margin:18px 0"><a href="https://naver.me/5l2vckVz" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="네이버 쇼핑에서 LG 스타일러 5벌 코스 구성과 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 
 <h2>결론</h2>
