@@ -190,6 +190,7 @@ export const cleanerPosts = [
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">차량용으로 고른다면 모드별 사용시간과 노즐 구성, 보관 조건을 제품 사양에서 함께 확인하세요.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlmVV69rU" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 프리라벨 무선 차량용 진공 청소기 에어건 LS-3000 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 
+<p>함께 확인하면 좋은 글: <a href="/guide/cordless-vacuum-suction-drop-filter-check/">무선청소기 흡입력 약해짐 점검 글</a></p>
 <h2>결론</h2>
 <p>무선청소기의 사용시간·충전시간·소음은 제품과 모드에 따라 크게 달랐고, 흡입력은 단위에 따라 숫자가 달라 보였습니다.</p>
 <div class="box tip">

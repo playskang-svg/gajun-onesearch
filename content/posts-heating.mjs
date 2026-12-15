@@ -224,6 +224,7 @@ export const heatingPosts = [
 </ul>
 <p>해당된다면 용량보다 등급·소음·사용 온도 범위를 먼저 보세요.</p>
 
+<p>함께 확인하면 좋은 글: <a href="/guide/winter-bathroom-mold-ventilation-order/">겨울 욕실 곰팡이 환기 순서 글</a></p>
 <h2>결론</h2>
 <div class="box tip">
   <div class="bt">✅ 한 줄 정리</div>

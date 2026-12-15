@@ -506,6 +506,7 @@ export const commonPosts = [
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">가습기 물때(흰 석회)는 구연산을 물에 녹여 불린 뒤 헹구면 잘 빠집니다.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6jcqBZPE" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 세척용 구연산 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 <p><strong>함께 확인하세요</strong>: 필터가 있는 가습기라면 <a href="/guide/humidifier-filter-guide/">가습기 필터 교체 주기 글</a>, 세척이 부담되면 <a href="/guide/heated-humidifier-guide/">가열식 가습기 전기요금 글</a>도 참고하세요.</p>
+<p>함께 확인하면 좋은 글: <a href="/guide/humidifier-white-dust-ultrasonic-water/">초음파 가습기 백분현상 글</a></p>
 <h2>결론</h2>
 <p>가습 방식별 차이는 <a href="/guide/humidifier-types-guide/">가습기 종류 비교</a>, 아기 방에서 쓸 때 주의할 점은 <a href="/guide/humidifier-newborn-safety/">신생아 가습기 안전</a>에 정리했습니다.</p>
 <p>가습기 방식이 무엇이든 위생 관리의 기본은 같습니다. <strong>매일 물 교체, 주기적 세척, 완전 건조</strong> 세 가지만 지켜도 가습기로 인한 위생 문제는 대부분 예방할 수 있습니다.</p>
@@ -826,6 +827,7 @@ export const commonPosts = [
 <p>같은 전기난방이라도 방식에 따라 <strong>전기요금이 월 1만 원대에서 6만 원대까지</strong> 차이가 납니다.</p>
 
 
+<p>함께 확인하면 좋은 글: <a href="/guide/electric-heater-sleep-timer-safety/">전기히터 타이머 취침 조건 글</a></p>
 <h2>전기히터는 왜 방식에 따라 전기요금이 다른가요?</h2>
 <p>전기를 열로 바꾸는 원리는 같지만 <strong>열을 전달하는 방식</strong>(복사·대류·복합)이 달라 소비전력이 400W대부터 3,000W까지 벌어집니다. 앞사람만 데우는 복사식은 전력이 적게 들고, 방 전체를 데우는 대류식은 많이 듭니다.</p>
 <div class="tscroll">

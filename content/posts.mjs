@@ -26,6 +26,7 @@ import { dec14Posts } from './posts-dec14.mjs';
 import { dec14bPosts } from './posts-dec14b.mjs';
 import { dec14BPosts } from './posts-dec14-b.mjs';
 import { dec15Posts } from './posts-dec15.mjs';
+import { dec15bPosts } from './posts-dec15-b.mjs';
 
 export const posts = [
   ...washerPosts,
@@ -56,6 +57,7 @@ export const posts = [
   ...dec14bPosts,
   ...dec14BPosts,
   ...dec15Posts,
+  ...dec15bPosts,
 ]
   // 최신순
   .sort((a, b) => b.date.localeCompare(a.date));

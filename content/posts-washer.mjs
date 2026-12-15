@@ -901,6 +901,7 @@ export const washerPosts = [
 </ul>
 <p>빨래가 적고 햇빛 좋은 자리가 있다면 제습기와 건조대 조합이 더 가볍습니다.</p>
 
+<p>함께 확인하면 좋은 글: <a href="/guide/dryer-4kg-vs-21kg-capacity-table/">건조기 4kg vs 21kg 용량 비교표</a></p>
 <h2>결론</h2>
 <div class="box tip">
   <div class="bt">✅ 한 줄 정리</div>
