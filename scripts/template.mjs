@@ -278,7 +278,7 @@ footer .fnav a{color:#4b5563;font-weight:600}
 `;
 
 export function head({ title, description, canonical, keywords, noindex = false, type = 'article', image = '' }) {
-  const ogImage = image ? (image.startsWith('http') ? image : SITE.domain + image) : '';
+  const ogImage = image ? (image.startsWith('http') ? image : SITE.domain + image) : `${SITE.domain}/img/humidifier-filter-thumb.jpg`;
   return `<!doctype html>
 <html lang="ko">
 <head>
@@ -516,6 +516,7 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
       author: { '@type': 'Organization', name: SITE.name, url: SITE.domain },
       publisher: { '@type': 'Organization', name: SITE.name, url: SITE.domain },
       mainEntityOfPage: url,
+      ...(heroImg ? { image: heroImg.startsWith('http') ? heroImg : SITE.domain + heroImg } : {}),
     },
     {
       '@type': 'BreadcrumbList',
@@ -550,7 +551,7 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
       canonical: url,
       keywords: post.keywords.join(', '),
       noindex: options.noindex ?? false,
-      image: post.thumb || (String(post.body).match(/src="(\/img\/(?!btn_)[^"]+)"/) || [])[1] || (String(post.body).match(/<img[^>]+src="(https:\/\/[^"]+)"/) || [])[1] || '',
+      image: post.thumb || (String(post.body).match(/src="(\/img\/(?!btn_)[^"]+)"/) || [])[1] || (String(post.body).match(/<img[^>]+src="(https:\/\/[^"]+)"/) || [])[1] || heroImg || '',
     }) +
     header(post.category) +
     `<main id="main-content"><div class="wrap post-detail" id="top">

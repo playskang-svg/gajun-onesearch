@@ -42,12 +42,20 @@ const heldSlugs = new Set(heldPosts.map((p) => p.slug));
 const unlinkHeld = (html) =>
   html.replace(/<a href="\/guide\/([a-z0-9-]+)\/?"[^>]*>([\s\S]*?)<\/a>/g, (m, slug, text) => (heldSlugs.has(slug) ? text : m));
 
-/** 같은 카테고리 우선, 부족하면 다른 공개 글로 채워 3개 */
+/** 같은 카테고리 우선, 부족하면 다른 공개 글로 채운다.
+ * 시작 위치를 글 slug 기준으로 돌려, 앞쪽 글만 내부링크를 몰아받지 않고
+ * 오래된 글까지 관련 글 링크가 닿게 한다(결정적 회전이라 빌드마다 동일). */
 function relatedFor(post) {
-  // 글목록 섹션용 10편: 같은 카테고리 먼저(최신순), 나머지는 다른 카테고리로 채워 탭 필터가 동작하게 한다.
+  const rotate = (list, seed) => {
+    if (list.length < 2) return list;
+    let h = 0;
+    for (const ch of seed) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    const at = h % list.length;
+    return [...list.slice(at), ...list.slice(0, at)];
+  };
   const same = publicPosts.filter((p) => p.category === post.category && p.slug !== post.slug);
   const other = publicPosts.filter((p) => p.category !== post.category);
-  return [...same.slice(0, 6), ...other].slice(0, 10);
+  return [...rotate(same, post.slug).slice(0, 6), ...rotate(other, post.slug + ':other')].slice(0, 10);
 }
 
 // ── 글 상세 (REDIRECTS 에 있는 옛 주소는 새 글로 보내는 stub 만 쓴다)
@@ -141,14 +149,16 @@ const nsUrls = buildNs({ write, publicPosts });
 
 // ── sitemap.xml (앱 홈 + 허브 + 카테고리 + 글 + 정책)
 const today = new Date().toISOString().slice(0, 10);
+const latestMod = (list) => list.map((p) => postModIso(p)).sort().at(-1);
 const urls = [
-  { loc: `${SITE.domain}/`, pri: '1.0', freq: 'weekly' },
-  { loc: `${SITE.domain}/guide/`, pri: '0.9', freq: 'weekly' },
+  { loc: `${SITE.domain}/`, pri: '1.0', freq: 'weekly', mod: latestMod(publicPosts) },
+  { loc: `${SITE.domain}/guide/`, pri: '0.9', freq: 'weekly', mod: latestMod(publicPosts) },
   { loc: `${SITE.domain}/compare/`, pri: '0.6', freq: 'yearly' },
   ...CATEGORIES.filter((c) => publicPosts.some((p) => p.category === c.id)).map((c) => ({
     loc: `${SITE.domain}/guide/category/${c.id}/`,
     pri: '0.7',
     freq: 'weekly',
+    mod: latestMod(publicPosts.filter((p) => p.category === c.id)),
   })),
   ...publicPosts.map((p) => ({ loc: `${SITE.domain}/guide/${p.slug}/`, pri: '0.8', freq: 'monthly', mod: postModIso(p) })),
   ...pages.map((p) => ({ loc: `${SITE.domain}/guide/${p.slug}/`, pri: '0.3', freq: 'yearly' })),
@@ -171,13 +181,13 @@ ${urls
 
 // ── rss.xml (글만, 최신순)
 const rssItems = publicPosts
-  .slice(0, 20)
+  .slice(0, 30)
   .map((p) => {
     const d = new Date(p.date.replace(/\./g, '-') + 'T09:00:00+09:00');
     return `    <item>
       <title>${p.title.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</title>
       <link>${SITE.domain}/guide/${p.slug}/</link>
-      <guid>${SITE.domain}/guide/${p.slug}/</guid>
+      <guid isPermaLink="true">${SITE.domain}/guide/${p.slug}/</guid>
       <pubDate>${d.toUTCString()}</pubDate>
       <description>${p.summary.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</description>
     </item>`;
@@ -187,12 +197,14 @@ const rssItems = publicPosts
 write(
   'rss.xml',
   `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>${SITE.name}</title>
     <link>${SITE.domain}/</link>
+    <atom:link href="${SITE.domain}/rss.xml" rel="self" type="application/rss+xml"/>
     <description>${SITE.description}</description>
     <language>ko</language>
+    <lastBuildDate>${new Date((latestMod(publicPosts) || today) + 'T09:00:00+09:00').toUTCString()}</lastBuildDate>
 ${rssItems}
   </channel>
 </rss>
