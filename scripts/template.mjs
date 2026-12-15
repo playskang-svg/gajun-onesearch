@@ -177,6 +177,7 @@ th{background:#f9fafb;font-weight:800;white-space:nowrap}
 .card:hover{border-color:#93c5fd;text-decoration:none;box-shadow:0 4px 14px rgba(37,99,235,.08)}
 .card .cthumb{display:grid;place-items:center;aspect-ratio:4/3;background:#f3f5f8;border-radius:10px;overflow:hidden;margin:0 0 10px}
 .card .cthumb img{width:82%;height:82%;object-fit:contain;mix-blend-mode:multiply}
+.card .cthumb.photo{aspect-ratio:1200/630}
 .card .cthumb.photo img{width:100%;height:100%;object-fit:cover;mix-blend-mode:normal}
 .card .cthumb.ph b{font-size:32px;color:#9ca3af}
 .card .k{font-size:11.5px;font-weight:800;color:#2563eb;margin:0 0 4px}
