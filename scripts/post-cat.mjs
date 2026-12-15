@@ -20,6 +20,7 @@ const SLUG_CAT = {
   'wet-snow-clothes-shoes-drying-order': null,
   'winter-rain-ventilation-humidity-order': null,
   'ultrasonic-cleaner-guide': null,
+  'winter-bathroom-mold-ventilation-order': null,
 };
 
 // 제목 키워드 → NS_CATS id (긴 별칭 우선, 전기요금 오매칭 방지를 위해 '전기요'는 뒤에 '금'이 없을 때만)
