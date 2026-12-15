@@ -103,8 +103,8 @@ const postCard = (p, catLabel) => {
 };
 const secH = (title, more, sub) => `<div class="sh"><h2>${esc(title)}</h2>${more ? `<a href="${more}">더보기 ›</a>` : ''}</div>${sub ? `<p class="shs">${esc(sub)}</p>` : ''}`;
 const AD = `<p class="adn">쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격은 확인일 기준 가격대이며 수시로 바뀝니다.</p>`;
-const page = ({ title, description, canonical, noindex, tab, body, ld }) =>
-  head({ title, description, canonical, noindex, type: 'website' }) + header(null, tab) + `<main id="main-content" class="ns">${body}</main>` + (ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>` : '') + SCRIPT + footer();
+const page = ({ title, description, canonical, noindex, tab, body, ld, image }) =>
+  head({ title, description, canonical, noindex, type: 'website', image }) + header(null, tab) + `<main id="main-content" class="ns">${body}</main>` + (ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>` : '') + SCRIPT + footer();
 
 // 그룹 탭 + 전환 스크립트 (JS 없으면 모든 그룹이 차례로 보인다)
 const groupTabs = (id) => `<div class="gtabs" role="tablist" data-gt="${id}">${NS_GROUPS.map((g, i) => `<button role="tab" data-g="${g.key}"${i === 0 ? ' class="on" aria-selected="true"' : ''}>${esc(g.name)}</button>`).join('')}</div>`;
@@ -249,7 +249,7 @@ ${seasonQuick}
     write(`category/${c.id}/index.html`, page({
       title: c.pinda ? `${KW(c).head} 추천 순위 TOP${list.length}, 구매후기 ${fmt(list.reduce((s, p) => s + p.reviewCount, 0))}개로 비교 | ${SITE.name}` : `${KW(c).head} 추천 전 고르는 법, 구매가이드 모음 | ${SITE.name}`,
       description: c.pinda ? `${KW(c).head} 추천 순위가 궁금하다면 판매량 TOP${list.length}를 구매후기 만족도 점수로 비교해 보세요. 고르는 법, 장단점, 구매가이드를 함께 정리했습니다.` : `${KW(c).head} 추천 전에 볼 고르는 법, 관리·전기요금 정보와 쿠팡 인기 상품을 모았습니다.`,
-      canonical: base, noindex: !idxHub, tab: 'category', body: wrap('', inner),
+      canonical: base, noindex: !idxHub, tab: 'category', body: wrap('', inner), image: thumbOf(c),
     }));
     if (idxHub) urls.push({ loc: base, pri: c.pinda ? '0.8' : '0.6', freq: 'weekly' });
 
@@ -384,7 +384,7 @@ ${guides.length ? `<section class="hsec">${secH('관련 구매가이드', `/cate
     write(`product/${p.slug}/index.html`, page({
       title: `${p.name} 후기·장단점, 만족도 ${sc}점 | ${SITE.name}`,
       description: `${p.brand} ${KW(c).head} ${p.model} 후기 ${fmt(p.reviewCount)}개 분석: 만족도 ${sc}점, 판매량 ${p.rank}위. 장단점, 주요 스펙, 이런 분께 맞는지와 구매자 원문 후기.`,
-      canonical: `${SITE.domain}/product/${p.slug}/`, tab: 'store', body,
+      canonical: `${SITE.domain}/product/${p.slug}/`, tab: 'store', body, image: img(p),
       ld: { '@context': 'https://schema.org', '@type': 'Product', name: p.name, brand: { '@type': 'Brand', name: p.brand }, model: p.model, image: img(p), category: c.name },
     }));
     urls.push({ loc: `${SITE.domain}/product/${p.slug}/`, pri: '0.7', freq: 'monthly' });
