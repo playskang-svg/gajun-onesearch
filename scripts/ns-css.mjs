@@ -64,6 +64,7 @@ export const NS_CSS = `
 .gc:hover{text-decoration:none}.gc:hover .gt{color:#2563eb;text-decoration:underline}
 .gci{display:grid;place-items:center;aspect-ratio:4/3;background:#f3f5f8;border-radius:14px;overflow:hidden;margin:0 0 9px}
 .gci img{width:82%;height:82%;object-fit:contain;mix-blend-mode:multiply}
+.gci.photo{aspect-ratio:1200/630}
 .gci.photo img{width:100%;height:100%;object-fit:cover;mix-blend-mode:normal}
 .gci.ph b{font-size:32px;color:#9ca3af}
 .gcb{display:flex;flex-direction:column;gap:3px;min-width:0}
