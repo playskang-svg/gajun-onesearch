@@ -220,11 +220,11 @@ export default function App() {
   const currentCatMeta = CATEGORIES.find((c) => c.id === filterState.categoryId);
 
   return (
-    <div className="min-h-screen bg-[#f8f9fa] flex flex-col font-sans text-gray-900 pb-20">
+    <div className={`min-h-screen bg-[#f8f9fa] flex flex-col font-sans text-gray-900 ${compareList.length > 0 && activeTab !== 'compare' ? 'pb-[calc(12.5rem+env(safe-area-inset-bottom))] md:pb-28' : 'pb-[calc(5rem+env(safe-area-inset-bottom))] md:pb-20'}`}>
       
       {/* Toast popup */}
       {toastMessage && (
-        <div className="fixed top-20 right-4 z-50 bg-slate-900 text-white text-xs font-semibold px-4 py-2.5 rounded-xl shadow-xl border border-slate-700 animate-in slide-in-from-top-2 duration-200">
+        <div className="fixed top-20 right-4 z-50 pointer-events-none bg-slate-900 text-white text-xs font-semibold px-4 py-2.5 rounded-xl shadow-xl border border-slate-700 animate-in slide-in-from-top-2 duration-200">
           {toastMessage}
         </div>
       )}

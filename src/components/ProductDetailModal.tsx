@@ -202,7 +202,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                     href={product.buyUrl || '/store/'}
                     target="_blank"
                     rel="sponsored noopener noreferrer"
-                    className="px-4 py-2 rounded-xl font-bold text-xs sm:text-sm bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white flex items-center gap-1.5 transition shadow-sm"
+                    className="px-4 py-2 rounded-xl font-bold text-xs sm:text-sm bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white flex items-center gap-1.5 transition shadow-sm min-h-[44px]"
                   >
                     <span>{product.mallName || '쿠팡'} 바로가기</span>
                     <ExternalLink className="w-3.5 h-3.5" />

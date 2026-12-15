@@ -193,7 +193,7 @@ export const NS_CSS = `
 .buyinfo{display:flex;align-items:center;gap:12px;border:1px solid #eef0f3;border-radius:14px;padding:12px}
 .buyinfo img{width:56px;height:56px;object-fit:contain;mix-blend-mode:multiply}
 .buyinfo div{flex:1}.buyinfo b{display:block}.buyinfo span{font-size:12px;color:#6b7280}
-.buyinfo .buy{padding:10px 14px;border-radius:10px;font-size:14px}
+.buyinfo .buy{padding:10px 14px;border-radius:10px;font-size:14px;min-height:44px;display:inline-grid;place-items:center}
 .rk-st,.rk.ex{margin-top:6px}
 .slist{display:grid;gap:6px}
 .slist a{display:flex;align-items:center;gap:10px;padding:8px;border-radius:10px;color:#111827}

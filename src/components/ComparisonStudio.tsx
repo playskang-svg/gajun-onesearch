@@ -324,7 +324,7 @@ export const ComparisonStudio: React.FC<ComparisonStudioProps> = ({
                               href={product.buyUrl || '/store/'}
                               target="_blank"
                               rel="sponsored noopener noreferrer"
-                              className="w-full py-2 px-2.5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white rounded-lg text-xs font-bold transition flex items-center justify-center gap-1 shadow-2xs text-center"
+                              className="w-full py-3 px-2.5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white rounded-lg text-xs font-bold transition flex items-center justify-center gap-1 shadow-2xs text-center min-h-[44px]"
                             >
                               <span>{product.mallName || '쿠팡'}에서 가격 확인</span>
                               <ExternalLink className="w-3 h-3" />
