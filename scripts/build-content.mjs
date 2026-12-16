@@ -235,7 +235,7 @@ ${rssItems}
 // ── robots.txt
 // 다음(Daum) 웹마스터도구 소유 확인: 사이트 등록 화면에서 받은 PIN 코드를 DAUM_WEBMASTER_PIN 에 넣으면
 // robots.txt 첫 줄에 '#DaumWebMasterTool:PIN' 이 들어간다. 비워 두면 아무것도 쓰지 않는다.
-const DAUM_WEBMASTER_PIN = '';
+const DAUM_WEBMASTER_PIN = '8b2470d97e0f8743c00734e4e038ee2069e0f9735b92b047c7eb1a0f3136fcf4:q1NETlRFWibVKaVco+1Bow==';
 write(
   'robots.txt',
   `${DAUM_WEBMASTER_PIN ? `#DaumWebMasterTool:${DAUM_WEBMASTER_PIN}\n` : ''}User-agent: *
