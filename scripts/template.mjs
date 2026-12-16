@@ -3,6 +3,7 @@ import { SITE, CATEGORIES } from '../content/site.mjs';
 import { SRC, POST_SOURCES, CHECKED, CHECKED_LABEL } from '../content/sources.mjs';
 import { afterPicksStack, thumbForPost } from './article-sections.mjs';
 import { PINDA_MAP } from '../content/pinda-map.mjs';
+import { videoForPost } from '../content/youtube-videos.mjs';
 
 export const esc = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -546,6 +547,10 @@ const DETAIL_CSS = `
 .pd-actions button[aria-pressed="true"]{color:#2563eb}
 .pd-pick-btn{display:grid;place-items:center;text-align:center;border:1.5px solid #2563eb;color:#2563eb;font-weight:800;border-radius:999px;padding:10px 12px;min-height:44px}
 .pd-pick-btn:hover{background:#eef4ff;text-decoration:none}
+.pd-hero.playing{aspect-ratio:16/9;background:#000}
+.pd-hero iframe{width:100%;height:100%;border:0;display:block}
+.pd-vcap{font-size:12px;color:#6b7280;text-align:center;margin:8px 0 0;line-height:1.5}
+.pd-vcap a{color:#2563eb;font-weight:700}
 .pd-share-msg{font-size:12px;color:#6b7280;text-align:center;margin:8px 0 0;min-height:1em}
 .post-detail h1{font-size:30px;line-height:1.3;letter-spacing:-.03em;margin:10px 0 14px}
 @media(min-width:760px){.post-detail h1{font-size:34px}}
@@ -583,6 +588,7 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
       })
     : '';
   const heroImg = thumbForPost(post);
+  const vid = videoForPost(post);
   const hasPicks = post.body.includes('class="picks"');
   const picksHref = hasPicks ? '#picks' : '#weekly';
   // 픽 블록은 <section class="picks"> 로 나가므로 section/div 양쪽에 id를 붙인다 (#picks 앵커)
@@ -647,13 +653,14 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
   <details class="pd-cat"><summary>${esc(catName(post.category))} <span aria-hidden="true">▾</span></summary><nav>${CATEGORIES.map((c) => `<a href="/guide/category/${c.id}/">${esc(c.name)}</a>`).join('')}</nav></details>
   <nav class="pd-tabs" aria-label="글 안 이동"><a href="#top" class="on">통합</a><a href="${picksHref}">픽</a><a href="#weekly">랭킹</a><a href="#articles">탐색</a><a href="#guides">구매가이드</a></nav>
   <div class="pd-hero-row">
-    <div class="pd-hero">${heroImg ? `<img src="${esc(heroImg)}" alt="${esc(post.title)} 대표 이미지">` : `<span aria-hidden="true">${esc(catName(post.category).slice(0, 1))}</span>`}</div>
+    <div class="pd-hero" data-pd-hero>${heroImg ? `<img src="${esc(heroImg)}" alt="${esc(post.title)} 대표 이미지">` : `<span aria-hidden="true">${esc(catName(post.category).slice(0, 1))}</span>`}</div>
     <aside class="pd-side">
       <div class="pd-actions">
         <button type="button" data-pd-bookmark aria-pressed="false"><i aria-hidden="true">🔖</i>북마크</button>
         <button type="button" data-pd-share><i aria-hidden="true">↗</i>공유</button>
       </div>
-      <a class="pd-pick-btn" href="${picksHref}">추천제품 보기</a>
+      <a class="pd-pick-btn" href="https://www.youtube.com/watch?v=${esc(vid.id)}" target="_blank" rel="noopener" data-pd-video="${esc(vid.id)}" data-pd-picks="${picksHref}" title="${esc(vid.title)}">▶ 추천제품 보기</a>
+      <p class="pd-vcap" data-pd-vcap hidden>${esc(vid.channel)} · 유튜브 영상<br><a href="${picksHref}">추천제품 목록 보기 ↓</a></p>
       <p class="pd-share-msg" data-pd-msg role="status"></p>
     </aside>
   </div>
@@ -677,7 +684,7 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
   ${sourcesSection(post)}
   ${byline(iso, modIso)}
   ${rel}
-  <script>(function(){var msg=document.querySelector('[data-pd-msg]');var share=document.querySelector('[data-pd-share]');if(share)share.addEventListener('click',function(){var data={title:document.title,url:location.href};if(navigator.share){navigator.share(data).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(function(){msg.textContent='링크를 복사했습니다.'}).catch(function(){msg.textContent='주소창의 링크를 복사해 공유하세요.'})}else{msg.textContent='주소창의 링크를 복사해 공유하세요.'}});var bm=document.querySelector('[data-pd-bookmark]');if(bm){var key='pd-bookmark:'+location.pathname;try{bm.setAttribute('aria-pressed',localStorage.getItem(key)?'true':'false')}catch(e){}bm.addEventListener('click',function(){var on=bm.getAttribute('aria-pressed')!=='true';bm.setAttribute('aria-pressed',String(on));try{on?localStorage.setItem(key,'1'):localStorage.removeItem(key)}catch(e){}msg.textContent=on?'이 브라우저에 북마크했습니다.':'북마크를 해제했습니다.'})}})()</script>
+  <script>(function(){var vb=document.querySelector('[data-pd-video]'),hero=document.querySelector('[data-pd-hero]');if(vb&&hero)vb.addEventListener('click',function(e){if(vb.dataset.played){vb.removeAttribute('target');return}e.preventDefault();vb.dataset.played='1';var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+vb.dataset.pdVideo+'?autoplay=1&rel=0&playsinline=1';f.title=vb.title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;hero.innerHTML='';hero.classList.add('playing');hero.appendChild(f);vb.href=vb.dataset.pdPicks;vb.textContent='추천제품 목록 보기 ↓';var c=document.querySelector('[data-pd-vcap]');if(c)c.hidden=false;if(hero.getBoundingClientRect().top<0)hero.scrollIntoView({behavior:'smooth',block:'start'})});var msg=document.querySelector('[data-pd-msg]');var share=document.querySelector('[data-pd-share]');if(share)share.addEventListener('click',function(){var data={title:document.title,url:location.href};if(navigator.share){navigator.share(data).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(function(){msg.textContent='링크를 복사했습니다.'}).catch(function(){msg.textContent='주소창의 링크를 복사해 공유하세요.'})}else{msg.textContent='주소창의 링크를 복사해 공유하세요.'}});var bm=document.querySelector('[data-pd-bookmark]');if(bm){var key='pd-bookmark:'+location.pathname;try{bm.setAttribute('aria-pressed',localStorage.getItem(key)?'true':'false')}catch(e){}bm.addEventListener('click',function(){var on=bm.getAttribute('aria-pressed')!=='true';bm.setAttribute('aria-pressed',String(on));try{on?localStorage.setItem(key,'1'):localStorage.removeItem(key)}catch(e){}msg.textContent=on?'이 브라우저에 북마크했습니다.':'북마크를 해제했습니다.'})}})()</script>
 </div></main>` +
     `<script type="application/ld+json">${JSON.stringify(ld)}</script>` +
     footer()
