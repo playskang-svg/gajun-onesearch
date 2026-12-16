@@ -99,6 +99,7 @@ ${compareTable('electric-blanket')}
   <li><b>사용 습관:</b> 접은 채 켜지 말고, 잘 때는 낮은 단계로 저온화상을 막습니다.</li>
 </ol>
 
+<p>전기장판을 세탁기에 돌려도 되는지 헷갈린다면 <a href="/guide/electric-blanket-washing-guide/">전기장판 세탁 순서 글</a>을 먼저 보세요.</p>
 <h2>결론</h2>
 <p>싱글 침대는 100x180cm, 150W 안팎이면 한 달 추가 요금이 대부분 1만 원 안쪽입니다. 예산과 후기 규모는 HL-D205 M, 자동 꺼짐과 온열 만족은 27년형 탄소매트입니다.</p>
 <div class="box tip">
@@ -194,6 +195,7 @@ ${compareTable('electric-blanket')}
   <li><b>바닥 냉기가 심한 집:</b> <a href="/guide/heating-mat-compare/">온수매트와의 차이</a>도 확인</li>
 </ul>
 
+<p>몇 단계로 켜고 자야 하는지는 <a href="/guide/electric-blanket-temperature-low-burn/">전기장판 온도와 저온화상 글</a>에서 온도·시간 기준으로 확인할 수 있습니다.</p>
 <h2>결론</h2>
 <p>더블 135x180cm는 퀸보다 조금 작고, 조절기 개수부터 확인해야 합니다. 한 장으로 끝내려면 27년형 프리미엄, 온도를 따로 맞추려면 싱글 두 장입니다.</p>
 <div class="box tip">
@@ -374,6 +376,8 @@ ${compareTable('electric-blanket')}
 
 
 
+<p>몇 단계로 켜고 자야 하는지는 <a href="/guide/electric-blanket-temperature-low-burn/">전기장판 온도와 저온화상 글</a>에서 온도·시간 기준으로 확인할 수 있습니다.</p>
+<p>전기장판을 세탁기에 돌려도 되는지 헷갈린다면 <a href="/guide/electric-blanket-washing-guide/">전기장판 세탁 순서 글</a>을 먼저 보세요.</p>
 <h2>결론</h2>
 <p>기준을 정하면 고르기 쉽습니다. 어느 제품이든 크기, 꺼짐 기능, KC 번호를 먼저 확인하세요.</p>
 <div class="box tip">
@@ -836,6 +840,7 @@ ${card(DB, { why: '빨래는 밖에서 해결하고 샤워 뒤 습기만 잡을 
 </ul>
 <p>목표 습도를 50~60%로 두고 자동제습을 쓰면 압축기가 쉬는 시간이 늘어 소음과 전기가 함께 줄어듭니다. 본체가 놓을 자리에 들어가는지 상세페이지 치수로 미리 확인하세요.</p>
 
+<p>미니 제습기가 기대보다 약하게 느껴진다면 방식 차이일 수 있습니다. <a href="/guide/peltier-vs-compressor-dehumidifier/">펠티어 vs 컴프레서 제습기 비교표</a>에서 하루 제습량과 소음을 나란히 비교했습니다.</p>
 <h2>결론</h2>
 <p>갈림길은 실내 빨래입니다. 빨래를 말리면 12L급 위닉스 뽀송, 샤워 습기와 옷장 냄새만이면 DB-DH7로 충분합니다.</p>
 <div class="box tip">
@@ -926,6 +931,7 @@ ${compareTable('dehumidifier')}
 </ol>
 <p>물통이 하루 만에 가득 차 멈추는 일이 반복되면 미니가 감당할 수준을 넘은 것이고, 매일 조금씩 고인다면 자리가 맞는 것입니다. 이 순서를 지켜도 천장이나 실리콘에 곰팡이가 계속 생기면 환기 설비 점검이 먼저입니다.</p>
 
+<p>미니 제습기가 기대보다 약하게 느껴진다면 방식 차이일 수 있습니다. <a href="/guide/peltier-vs-compressor-dehumidifier/">펠티어 vs 컴프레서 제습기 비교표</a>에서 하루 제습량과 소음을 나란히 비교했습니다.</p>
 <h2>결론</h2>
 <p>미니 제습기는 환기팬 다음 단계입니다. 문 앞에서 남은 습기를 잡는 용도면 DB-DH7, 습기가 집 전체로 번지면 12L급 이상입니다.</p>
 <div class="box tip">

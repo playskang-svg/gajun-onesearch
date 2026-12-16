@@ -92,6 +92,7 @@ export const dec10Posts = [
 
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">싱글·더블 중 크기를 정했다면 같은 크기끼리 소비전력을 비교해 보세요.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6H6hsWU8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 탄소열선 전기요 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p>몇 단계로 켜고 자야 하는지는 <a href="/guide/electric-blanket-temperature-low-burn/">전기장판 온도와 저온화상 글</a>에서 온도·시간 기준으로 확인할 수 있습니다.</p>
 <h2>결론</h2>
 <p>난방비 부담이 크면 공기를 데우는 난방기 시간을 줄이고 장판으로 잠자리 온도를 맞추는 쪽이 유리합니다.</p>
 <div class="box tip">

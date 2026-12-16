@@ -476,6 +476,7 @@ ${compareTable('styler')}
 <li><b>코스와 요금:</b> <a href="/guide/styler-sterilize-vs-standard-course/">스타일러 살균 코스 글</a>, <a href="/guide/air-styler-electricity-cost/">스타일러 전기요금 글</a></li>
 <li><b>기대치:</b> 세탁 대체 여부는 <a href="/guide/air-styler-guide/">의류관리기 효과 글</a>에 소비자원 시험으로 정리했습니다.</li>
 </ul>
+<p>겨울에 롱패딩을 넣어도 되는지 궁금하다면 <a href="/guide/styler-padding-care/">스타일러 패딩 관리 글</a>에서 코스와 한계를 확인하세요.</p>
 <h2>결론</h2>
 <p>만족도는 사실상 같습니다. 좁은 자리, 낮은 예산, 드레스룸 제습이면 에어드레서, 스팀 표기와 정장 관리가 중요하면 스타일러입니다.</p>
 <div class="box tip"><div class="bt">한 줄 정리</div><p style="margin:0">✅ 만족도는 같음, 폭 445mm·80만 원대는 에어드레서, 스팀 표기·정장 관리는 스타일러.</p></div>
@@ -939,6 +940,7 @@ ${compareTable('electric-shaver')}
 <li><b>표기 빈칸:</b> 브라운 300s는 정격·출시가 '컨텐츠참조', DS는 사용·충전시간이 없습니다.</li>
 <li><b>모델명:</b> DS는 상품명 DSTH-S7000, 부품번호 DSTH-7000이라 옵션을 확인하세요.</li>
 </ul>
+<p>쓰던 면도기가 예전만 못하다면 본체보다 날을 먼저 의심해 보세요. 교체 시기와 신호는 <a href="/guide/electric-shaver-head-replacement-cycle/">전기면도기 헤드 교체주기 글</a>에 정리했습니다.</p>
 <h2>결론</h2>
 <p>헤드 방식으로 나누고 방수와 사용시간으로 좁히세요. 전체방수·60분은 필립스 3000, 일자형과 후기 규모는 브라운 300s, 최저 가격대는 DS입니다.</p>
 <div class="box tip"><div class="bt">한 줄 정리</div><p style="margin:0">✅ 쓰던 헤드 방식 그대로, 물 세척은 전체방수, 충전 간격은 60분 vs 30분, 설문과 별점은 같이 보기.</p></div>
@@ -1005,6 +1007,7 @@ ${compareTable('electric-shaver')}
 <li>일자형을 쓰던 분은 원형 헤드 적응 기간을 생각해 두세요.</li>
 <li>'자극이 없어요' 86%는 설문 결과일 뿐입니다. 문제가 생기면 피부과 상담을 받으세요.</li>
 </ul>
+<p>쓰던 면도기가 예전만 못하다면 본체보다 날을 먼저 의심해 보세요. 교체 시기와 신호는 <a href="/guide/electric-shaver-head-replacement-cycle/">전기면도기 헤드 교체주기 글</a>에 정리했습니다.</p>
 <h2>결론</h2>
 <p>S3243은 자극·세척 응답, 전체방수, 60분이 강점인 판매량 1위 회전식입니다. 교체 헤드 가격까지 확인하고 매일 편하게 쓸 면도기로 고르세요.</p>
 <div class="box tip"><div class="bt">한 줄 정리</div><p style="margin:0">✅ 전체방수·60분·자극 응답 86%가 강점, 절삭력 54%는 감안, 교체 헤드 가격은 사기 전에 확인.</p></div>
@@ -1075,6 +1078,7 @@ ${compareTable('electric-shaver')}
 <li><b>교체 헤드:</b> 가격과 주기는 정품 기준으로 따로 확인하세요.</li>
 <li><b>피부:</b> 트러블이 반복되면 피부과 상담을 받으세요.</li>
 </ul>
+<p>쓰던 면도기가 예전만 못하다면 본체보다 날을 먼저 의심해 보세요. 교체 시기와 신호는 <a href="/guide/electric-shaver-head-replacement-cycle/">전기면도기 헤드 교체주기 글</a>에 정리했습니다.</p>
 <h2>결론</h2>
 <p>300s는 일자형을 4만 원대에 고르려는 분에게 후기 규모와 낮은 불만 비율로 안심할 수 있는 모델입니다. 물 세척과 긴 사용시간은 필립스 3000, 트리머는 310BT와 비교하세요.</p>
 <div class="box tip"><div class="bt">한 줄 정리</div><p style="margin:0">✅ 일자형·후기 2만 4천 개·불만 2%는 브라운 300s, 전체방수·60분은 필립스, 트리머는 310BT 확인.</p></div>

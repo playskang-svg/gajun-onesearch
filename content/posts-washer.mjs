@@ -569,6 +569,7 @@ export const washerPosts = [
 
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">의류관리기를 고를 때는 한 번에 넣는 벌 수와 설치 공간(폭·깊이)을 먼저 재 보세요.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6hUZTp1M" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG 스타일러 5벌 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p>겨울에 롱패딩을 넣어도 되는지 궁금하다면 <a href="/guide/styler-padding-care/">스타일러 패딩 관리 글</a>에서 코스와 한계를 확인하세요.</p>
 <h2>결론</h2>
 <p>의류관리기는 냄새를 줄이고 구김을 어느 정도 펴며 건조까지 하는 보조 가전입니다. 다림질과 세탁을 대신하는 제품으로 시험된 것은 아닙니다.</p>
 <div class="box tip">
@@ -820,6 +821,7 @@ export const washerPosts = [
 
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">전기요금까지 계산해 보고 들일지 정했다면, 벌 수와 코스 구성을 제품 상세에서 비교해 보세요.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6hUZTp1M" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 LG 스타일러 5벌 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p>겨울에 롱패딩을 넣어도 되는지 궁금하다면 <a href="/guide/styler-padding-care/">스타일러 패딩 관리 글</a>에서 코스와 한계를 확인하세요.</p>
 <h2>결론</h2>
 <p>시험 제품 기준 1회 전기요금은 60원 안팎입니다. 사용하는 코스의 전력량과 우리 집 누진 구간을 확인하는 쪽이 정확합니다.</p>
 <div class="box tip">
