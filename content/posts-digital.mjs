@@ -47,6 +47,8 @@ export const digitalPosts = [
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">쿨러 먼지 청소에 쓸 핸디 청소기 사양도 함께 살펴보세요.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/inlmHT7GUe" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 디에스가추몰 충전식 무선 멀티 핸디 청소기 YQ-669 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
 
+<h3>함께 보면 좋은 노트북 글</h3>
+<p>쿨러 먼지를 청소한 뒤에도 바닥이 뜨겁다면 <a href="/guide/laptop-cooling-pad/">노트북 쿨링패드 고르는 기준</a>을 참고하세요. 배터리 교체 비용과 새 노트북 가격을 비교해 보는 중이라면 <a href="/guide/budget-laptop-recommend/">가성비 노트북 고르는 법</a>에 예산별 기준을 정리해 두었습니다.</p>
 `,
   },
   {

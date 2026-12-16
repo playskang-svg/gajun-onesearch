@@ -569,6 +569,19 @@ export function postModIso(post) {
   return reviewedIso ?? (hasSources && CHECKED > iso ? CHECKED : iso);
 }
 
+
+/** 글 끝 이전 글·다음 글(같은 카테고리, 날짜순) + 많이 읽은 글. 세션당 페이지 수를 늘리려는 장치. */
+const PV_CSS = '.pd-nav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:28px 0 8px}.pd-nav a{display:block;border:1px solid #e5e7eb;border-radius:10px;padding:12px 14px;text-decoration:none;color:inherit;line-height:1.45}.pd-nav a:hover{border-color:#2563eb}.pd-nav small{display:block;color:#6b7280;font-size:12px;margin-bottom:4px}.pd-nav .nx{text-align:right}.pd-pop{margin:18px 0 8px;padding:14px 16px;background:#f8fafc;border-radius:10px}.pd-pop h2{font-size:16px;margin:0 0 8px}.pd-pop ol{margin:0;padding-left:20px}.pd-pop li{margin:4px 0}@media(max-width:560px){.pd-nav{grid-template-columns:1fr}.pd-nav .nx{text-align:left}}';
+function pvNav(prev, next) {
+  if (!prev && !next) return '';
+  const a = (p, label, cls) => (p ? `<a class="${cls}" href="/guide/${p.slug}/"><small>${label}</small>${esc(p.title)}</a>` : '<span></span>');
+  return `<nav class="pd-nav" aria-label="이전 글과 다음 글">${a(prev, '← 이전 글', 'pv')}${a(next, '다음 글 →', 'nx')}</nav>`;
+}
+function pvPopular(list) {
+  if (!list?.length) return '';
+  return `<section class="pd-pop" aria-label="많이 읽은 글"><h2>요즘 많이 읽은 글</h2><ol>${list.map((p) => `<li><a href="/guide/${p.slug}/">${esc(p.title)}</a></li>`).join('')}</ol></section>`;
+}
+
 export function renderPost(post, related = [], figure = '', faqList = [], options = {}) {
   const url = `${SITE.domain}/guide/${post.slug}/`;
   // 픽 다음 스택: 글목록 → 관련 유튜브 → 이번주 인기 상품 → 구매가이드 (article-sections.mjs)
@@ -683,6 +696,7 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
   ${faqSection(faqList)}
   ${sourcesSection(post)}
   ${byline(iso, modIso)}
+  <style>${PV_CSS}</style>${pvNav(options.prev, options.next)}${pvPopular(options.popular)}
   ${rel}
   <script>(function(){var vb=document.querySelector('[data-pd-video]'),hero=document.querySelector('[data-pd-hero]');if(vb&&hero)vb.addEventListener('click',function(e){if(vb.dataset.played){vb.removeAttribute('target');return}e.preventDefault();vb.dataset.played='1';var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+vb.dataset.pdVideo+'?autoplay=1&rel=0&playsinline=1';f.title=vb.title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;hero.innerHTML='';hero.classList.add('playing');hero.appendChild(f);vb.href=vb.dataset.pdPicks;vb.textContent='추천제품 목록 보기 ↓';var c=document.querySelector('[data-pd-vcap]');if(c)c.hidden=false;if(hero.getBoundingClientRect().top<0)hero.scrollIntoView({behavior:'smooth',block:'start'})});var msg=document.querySelector('[data-pd-msg]');var share=document.querySelector('[data-pd-share]');if(share)share.addEventListener('click',function(){var data={title:document.title,url:location.href};if(navigator.share){navigator.share(data).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(function(){msg.textContent='링크를 복사했습니다.'}).catch(function(){msg.textContent='주소창의 링크를 복사해 공유하세요.'})}else{msg.textContent='주소창의 링크를 복사해 공유하세요.'}});var bm=document.querySelector('[data-pd-bookmark]');if(bm){var key='pd-bookmark:'+location.pathname;try{bm.setAttribute('aria-pressed',localStorage.getItem(key)?'true':'false')}catch(e){}bm.addEventListener('click',function(){var on=bm.getAttribute('aria-pressed')!=='true';bm.setAttribute('aria-pressed',String(on));try{on?localStorage.setItem(key,'1'):localStorage.removeItem(key)}catch(e){}msg.textContent=on?'이 브라우저에 북마크했습니다.':'북마크를 해제했습니다.'})}})()</script>
 </div></main>` +

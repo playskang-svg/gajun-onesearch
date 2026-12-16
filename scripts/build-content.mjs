@@ -14,6 +14,7 @@ import { buildNs } from './ns-site.mjs';
 import { addPhotos } from '../content/post-photos.mjs';
 import { PINDA_PRODUCTS } from '../content/pinda-products.mjs';
 import { expandCoupangCards } from './article-sections.mjs';
+import { POPULAR_SLUGS } from '../content/popular.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = resolve(ROOT, 'dist');
@@ -68,12 +69,32 @@ for (const [from, to] of Object.entries(REDIRECTS)) {
 write('_redirects', Object.entries(REDIRECTS).map(([from, to]) => `${from} ${to} 301`).join('\n') + '\n');
 
 const publicSlugSet = new Set(publicPosts.map((p) => p.slug));
+const bySlug = new Map(publicPosts.map((p) => [p.slug, p]));
+const popularPosts = POPULAR_SLUGS.map((s) => bySlug.get(s)).filter(Boolean);
+/** 같은 카테고리 안에서 날짜순으로 이전 글·다음 글을 고른다 (공개 글만). */
+const catOrder = new Map();
+for (const p of [...publicPosts].sort((a, b) => a.date.localeCompare(b.date) || a.slug.localeCompare(b.slug))) {
+  if (!catOrder.has(p.category)) catOrder.set(p.category, []);
+  catOrder.get(p.category).push(p);
+}
+function neighbors(post) {
+  const list = catOrder.get(post.category) || [];
+  const i = list.indexOf(post);
+  if (i < 0 || list.length < 2) return {};
+  return { prev: list[(i - 1 + list.length) % list.length], next: list[(i + 1) % list.length] };
+}
+/** 관련 글 상자와 겹치지 않는 인기 글 최대 4편 */
+function popularFor(post, related) {
+  const skip = new Set([post.slug, ...related.map((p) => p.slug)]);
+  return popularPosts.filter((p) => !skip.has(p.slug)).slice(0, 4);
+}
 for (const post of posts.filter((p) => !redirected(p))) {
   const fig = figures[post.slug] ? figures[post.slug]() : '';
   const noindex = !publicPosts.includes(post);
+  const rel = relatedFor(post);
   write(
     `guide/${post.slug}/index.html`,
-    unlinkHeld(renderPost(addPhotos(visualize(withPinda({ ...post, body: expandCoupangCards(post.body) }, publicSlugSet))), relatedFor(post), fig, faqs[post.slug]?.length ? faqs[post.slug] : post.faq ?? [], { noindex }))
+    unlinkHeld(renderPost(addPhotos(visualize(withPinda({ ...post, body: expandCoupangCards(post.body) }, publicSlugSet))), rel, fig, faqs[post.slug]?.length ? faqs[post.slug] : post.faq ?? [], { noindex, ...(noindex ? {} : neighbors(post)), popular: noindex ? [] : popularFor(post, rel) }))
   );
 }
 
