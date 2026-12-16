@@ -99,6 +99,53 @@ export function videosFor(key, limit = 4) {
 // 글 주제별 대표 영상 (2026-12-16 유튜브 검색 + oEmbed로 존재·제목·채널·임베드 허용 확인).
 // 글 상단 "추천제품 보기"를 누르면 이 중 하나가 대표 이미지 자리에서 재생된다.
 export const TOPIC_VIDEOS = {
+  // 2026-12-16 IT 키워드 100편용 주제(유튜브 검색 + oEmbed 200 확인)
+  tablet: [
+    { id: '6kts5yixj14', title: "아이패드 뭐 사야 할까? 2026 하반기 아이패드 구매가이드", channel: "심플 Simple" },
+    { id: 'pFI_AcmuvFs', title: "2026 아이패드 사기 전 무조건 필독 초보자용 아이패드 2026년 구매가이드 대공개! 제발 비싸게 사지 마세요 l 태블릿추천ㅣ아이패드ㅣ아이패드미니ㅣ아이패드에어ㅣ아이패드추천", channel: "잇테크ITech " },
+    { id: '552ox4Zssp8', title: "아이패드 이제 이렇게 사세요 | 2026 아이패드 구매가이드", channel: "심플 Simple" },
+    { id: 'CwXHFfhO75E', title: "갤럭시탭 구매 전 필수 시청, 2026년 최종판 총정리 구매가이드! 150만 원 아끼는 방법ㅣ태블릿추천ㅣ갤럭시탭S10FEㅣ갤럭시탭S11ㅣ갤럭시탭A11ㅣ가성비태블릿ㅣ갤럭시탭S12", channel: "잇테크ITech " },
+  ],
+  galaxytab: [
+    { id: 'CwXHFfhO75E', title: "갤럭시탭 구매 전 필수 시청, 2026년 최종판 총정리 구매가이드! 150만 원 아끼는 방법ㅣ태블릿추천ㅣ갤럭시탭S10FEㅣ갤럭시탭S11ㅣ갤럭시탭A11ㅣ가성비태블릿ㅣ갤럭시탭S12", channel: "잇테크ITech " },
+    { id: 'UDXkVqLQS9o', title: "2026 최종판 태블릿 추천, 갤럭시탭 사기 전에 반값 레노버 태블릿, 이 중에서 고르세요! 가성비 태블릿 추천 BEST5 [태블릿추천, 가성비태블릿, 갤럭시탭, 샤오신패드]", channel: "잇테크ITech " },
+    { id: 'cEjIXnoyBlk', title: "2026 갤럭시탭 사기 전에 이거 모르면 돈 날립니다 용도별 종결 가성비 갤럭시탭 완벽 구매가이드 가성비 태블릿 추천 BEST4 [태블릿추천, 갤럭시탭]", channel: "리뷰하는 펭귄 '리펭'" },
+  ],
+  keyboard: [
+    { id: 'WTyljOGmpbE', title: "키보드에 쓴 돈만 1억! 2025년 최고의 키보드는?", channel: "눈쟁이" },
+    { id: 'C7EJvbGhSPM', title: "2026 가성비 게이밍 키보드 추천3 | 굳이 30만 원 주고 로지텍, 레이저 사지 마세요.", channel: "리뷰냥이" },
+    { id: 'BDv2JIX_hUs', title: "기계식 키보드 추천? 입문? 하나도 모르는 제가 물어봤습니다", channel: "비됴클래스" },
+  ],
+  mouse: [
+    { id: 'RRaqW9gge64', title: "마우스에 쓴 돈만 4천만원! 2026년 최고의 마우스는?", channel: "눈쟁이" },
+    { id: 'KJGp1Z8T9AY', title: "2026 가성비 끝판왕 마우스 TOP5 골라봤습니다.", channel: "게임장비리뷰 겜용이" },
+    { id: 'TU4XBf1meSs', title: "로지텍 마우스 10개 넘게 써보고 딱 3개만 추천합니다! (휴대용·사무용·게임용)", channel: "알뜰연구소" },
+  ],
+  pc: [
+    { id: 'T06f5rEIW6o', title: "최신 컴퓨터견적 추천｜그래픽카드 가격 상승! 가격대별 가성비 게이밍 PC 사 총정리", channel: "벡스컴" },
+    { id: 'c4o8ErKqvwU', title: "컴퓨터견적 추천｜그래픽카드 가격 상승! 가격대별 게이밍 PC 사양 월간 총정리", channel: "벡스컴" },
+    { id: 'MESv8SekIWo', title: "12월 컴퓨터견적 추천｜DDR4 가격인하! 가격대별 게이밍 PC 사양 월간 총정리", channel: "벡스컴" },
+  ],
+  audio: [
+    { id: 'ndeGX8dCzCc', title: "2026년 게이밍헤드셋 추천 | 딱 3개만 보세요, 용도별 끝판왕 종결해드립니다.", channel: "리뷰냥이" },
+    { id: 'g9MyyxhAtjY', title: "2026 게이밍 헤드셋 추천 I 공간감, 음질 좋은 헤드셋은 뭘까? I 로지텍 아스트로 A50, 하엑클3, 스틸시리즈", channel: "리뷰시성비" },
+    { id: 'zreGk4EqVdc', title: "게이밍 헤드셋 추천 꼭 비싼거 살 필요 없는 이유? 검증된 게이밍 헤드셋 명작 BEST5!", channel: "리뷰하는 지름신" },
+  ],
+  charger: [
+    { id: 'bHcnwk0VXiI', title: "쿨링팬 달고 끝판왕이라는 맥세이프 보조배터리? 다들 추천해서 사봄 ㅋㅋ", channel: "ITSub잇섭" },
+    { id: 'WrAGZu7dRB0', title: "보조배터리 추천 2026 TOP5 | 비행기 타기 전에, 바뀐 기준부터 보세요", channel: "리정남 - 상품리뷰정리하는남자" },
+    { id: '8NG6I0g_gHU', title: "보조배터리 광인의 내돈내산 1티어 보조배터리 추천", channel: "제인킴" },
+  ],
+  network: [
+    { id: 'R81qEmIUHlI', title: "2026 공유기 추천 TOP3 | 3가지 끝내는 공유기 선택 가이드", channel: "리뷰냥이" },
+    { id: 'vsS0A6BwaKE', title: "인터넷 가입하면 공짜로 주는 공유기 과연 쓸만할까? 직접 테스트 해봤습니다 ㅋㅋ", channel: "ITSub잇섭" },
+    { id: 'JCdwLgw_74k', title: "팰월드 때문에 공유기 새로 삽니다;; 쓸데없이 진지한 가정용 유무선공유기 고르기 ㅋㅋㅋ", channel: "ITSub잇섭" },
+  ],
+  printer: [
+    { id: 'zBPALny_N_I', title: "프린터, 제발 아무거나 사지 마세요! (앱손·캐논·삼성·브라더 완벽 비교) | 복합기 프린터 추천", channel: "김타치" },
+    { id: 'Q-sLS9hGKxQ', title: "2026 가정용 프린터, 캐논 살 뻔하다 엡손 L6390 산 이유? (20~40만원대·자동양면·스캔복사 비교), 광고X", channel: "꼼꼼리뷰, 살림꿀템!" },
+    { id: 'neknwzDBles', title: "제발 '싼 거' 말고 '맞는 거' 사세요! 프린터 3종 TOP9 장단점 총정리 | 무한잉크 프린터 복합기 | 컬러 흑백 레이저 프린터 복합기 추천", channel: "김타치" },
+  ],
   ice: [
     { id: '-6wwc06mgPE', title: "가정용 제빙기 추천 전 꼭 보세요｜냉동실 얼음틀과 직접 비교해봤습니다", channel: "파이널컷무비 finalcut-m" },
   ],
@@ -311,10 +358,20 @@ const CAT_TOPIC = {
 };
 
 /** 글 주제 키. 제목 → 키워드 → 카테고리 기본값 순. */
+// IT(digital) 글 전용 규칙. 가전 글 제목의 '키보드'·'포트' 같은 단어에 끌려가지 않게 digital 글에만 적용한다.
+const DIGITAL_RULES = [
+  ['galaxytab', /갤럭시탭|갤탭/], ['tablet', /아이패드|태블릿|애플펜슬|액정타블렛|타블렛/],
+  ['notebook', /노트북|맥북|갤럭시북|그램|레노버/],
+  ['keyboard', /키보드|스위치/], ['mouse', /마우스/],
+  ['pc', /그래픽카드|RTX|RX 9|CPU|SSD|외장하드|램 |파워서플라이|메인보드|컴퓨터|조립PC|완본체|미니PC|배그|발로란트/],
+  ['audio', /헤드셋|이어폰|마이크|웹캠/], ['charger', /보조배터리|충전기|허브|멀티탭|맥세이프/],
+  ['network', /공유기|와이파이|랜카드/], ['printer', /프린터|복합기/],
+];
+
 export function topicFor(post) {
   for (const text of [post.title, ...(post.keywords || [])]) {
     let best = null;
-    for (const [key, re] of TOPIC_RULES) {
+    for (const [key, re] of (post.category === 'digital' ? [...DIGITAL_RULES, ...TOPIC_RULES] : TOPIC_RULES)) {
       const at = String(text || '').search(re);
       if (at >= 0 && (!best || at < best.at)) best = { key, at };
     }
