@@ -1,0 +1,182 @@
+{
+ "drum-washer-door-locked": {
+  "hero": "/img/guide/drum-washer-door-locked-1.jpg",
+  "heroAlt": "잠금 표시가 켜진 드럼세탁기 앞에서 기다리는 모습",
+  "mid": "/img/guide/drum-washer-door-locked-2.jpg",
+  "midAlt": "통 안에 물이 남은 드럼세탁기 문과 일시정지 버튼"
+ },
+ "washer-spin-noise-causes": {
+  "hero": "/img/guide/washer-spin-noise-causes-1.jpg",
+  "heroAlt": "탈수 중 흔들리는 세탁기를 살펴보는 모습",
+  "mid": "/img/guide/washer-spin-noise-causes-2.jpg",
+  "midAlt": "세탁기 수평과 다리 높이를 맞추는 모습"
+ },
+ "fridge-noise-causes": {
+  "hero": "/img/guide/fridge-noise-causes-1.jpg",
+  "heroAlt": "밤에 냉장고 소리를 듣는 모습",
+  "mid": "/img/guide/fridge-noise-causes-2.jpg",
+  "midAlt": "냉장고 뒤 공간과 바닥 수평을 확인하는 모습"
+ },
+ "kimchi-fridge-noise": {
+  "hero": "/img/guide/kimchi-fridge-noise-1.jpg",
+  "heroAlt": "서랍형 김치냉장고와 김치통",
+  "mid": "/img/guide/kimchi-fridge-noise-2.jpg",
+  "midAlt": "김치냉장고 주변 간격과 내부를 확인하는 모습"
+ },
+ "gas-dryer-vent-duct": {
+  "hero": "/img/guide/gas-dryer-vent-duct-1.jpg",
+  "heroAlt": "배기 연통이 연결된 가스건조기 설치 모습",
+  "mid": "/img/guide/gas-dryer-vent-duct-2.jpg",
+  "midAlt": "벽을 지나 바깥으로 이어지는 건조기 연통 구조"
+ },
+ "styler-knit-care": {
+  "hero": "/img/guide/styler-knit-care-1.jpg",
+  "heroAlt": "의류관리기 선반에 니트를 눕혀 넣은 모습",
+  "mid": "/img/guide/styler-knit-care-2.jpg",
+  "midAlt": "옷걸이에 걸어 늘어난 니트와 눕혀 둔 니트 비교"
+ },
+ "robot-vacuum-threshold-height": {
+  "hero": "/img/guide/robot-vacuum-threshold-height-1.jpg",
+  "heroAlt": "문턱 앞에 선 로봇청소기",
+  "mid": "/img/guide/robot-vacuum-threshold-height-2.jpg",
+  "midAlt": "문턱 높이를 자로 재는 모습"
+ },
+ "lg-cordless-vacuum-battery-replace": {
+  "hero": "/img/guide/lg-cordless-vacuum-battery-replace-1.jpg",
+  "heroAlt": "충전 거치대의 무선청소기와 분리한 배터리",
+  "mid": "/img/guide/lg-cordless-vacuum-battery-replace-2.jpg",
+  "midAlt": "무선청소기 먼지통과 필터를 비우는 모습"
+ },
+ "samsung-cordless-vacuum-battery-replace": {
+  "hero": "/img/guide/samsung-cordless-vacuum-battery-replace-1.jpg",
+  "heroAlt": "무선청소기 배터리 표시를 확인하는 모습",
+  "mid": "/img/guide/samsung-cordless-vacuum-battery-replace-2.jpg",
+  "midAlt": "배터리를 분리한 무선청소기와 충전기"
+ },
+ "air-purifier-filter-disposal": {
+  "hero": "/img/guide/air-purifier-filter-disposal-1.jpg",
+  "heroAlt": "공기청정기에서 다 쓴 필터를 꺼내는 모습",
+  "mid": "/img/guide/air-purifier-filter-disposal-2.jpg",
+  "midAlt": "먼지가 날리지 않게 봉투에 담아 버리는 필터"
+ },
+ "airfryer-parchment-paper": {
+  "hero": "/img/guide/airfryer-parchment-paper-1.jpg",
+  "heroAlt": "에어프라이어 바스켓과 종이호일",
+  "mid": "/img/guide/airfryer-parchment-paper-2.jpg",
+  "midAlt": "음식으로 눌러 깐 종이호일"
+ },
+ "airfryer-roasted-chestnuts": {
+  "hero": "/img/guide/airfryer-roasted-chestnuts-1.jpg",
+  "heroAlt": "에어프라이어 바스켓 속 군밤",
+  "mid": "/img/guide/airfryer-roasted-chestnuts-2.jpg",
+  "midAlt": "생밤에 칼집을 내는 모습"
+ },
+ "airfryer-sweet-potato-time": {
+  "hero": "/img/guide/airfryer-sweet-potato-time-1.jpg",
+  "heroAlt": "에어프라이어에서 구운 고구마",
+  "mid": "/img/guide/airfryer-sweet-potato-time-2.jpg",
+  "midAlt": "크기별로 나란히 놓은 고구마"
+ },
+ "rice-cooker-baked-eggs": {
+  "hero": "/img/guide/rice-cooker-baked-eggs-1.jpg",
+  "heroAlt": "밥솥 안의 구운계란",
+  "mid": "/img/guide/rice-cooker-baked-eggs-2.jpg",
+  "midAlt": "밥솥 설명서를 확인하는 모습"
+ },
+ "microwave-safe-containers": {
+  "hero": "/img/guide/microwave-safe-containers-1.jpg",
+  "heroAlt": "전자레인지와 여러 재질의 용기",
+  "mid": "/img/guide/microwave-safe-containers-2.jpg",
+  "midAlt": "용기 바닥의 표시를 확인하는 모습"
+ },
+ "power-strip-disposal": {
+  "hero": "/img/guide/power-strip-disposal-1.jpg",
+  "heroAlt": "정리한 헌 멀티탭과 소형가전 수거함",
+  "mid": "/img/guide/power-strip-disposal-2.jpg",
+  "midAlt": "멀티탭을 수거함에 가져가는 모습"
+ },
+ "electricity-progressive-rate-winter": {
+  "hero": "/img/guide/electricity-progressive-rate-winter-1.jpg",
+  "heroAlt": "겨울철 난방기기를 켠 거실",
+  "mid": "/img/guide/electricity-progressive-rate-winter-2.jpg",
+  "midAlt": "단계가 올라가는 누진 구간 개념도"
+ },
+ "boiler-away-mode-vs-off": {
+  "hero": "/img/guide/boiler-away-mode-vs-off-1.jpg",
+  "heroAlt": "외출 전 보일러 조절기를 보는 모습",
+  "mid": "/img/guide/boiler-away-mode-vs-off-2.jpg",
+  "midAlt": "보온재를 감은 보일러 배관"
+ },
+ "projector-how-to-connect": {
+  "hero": "/img/guide/projector-how-to-connect-1.jpg",
+  "heroAlt": "노트북과 연결한 빔프로젝터",
+  "mid": "/img/guide/projector-how-to-connect-2.jpg",
+  "midAlt": "휴대폰·노트북·스틱 연결 방식"
+ },
+ "projector-throw-distance": {
+  "hero": "/img/guide/projector-throw-distance-1.jpg",
+  "heroAlt": "거리를 두고 벽에 투사하는 빔프로젝터",
+  "mid": "/img/guide/projector-throw-distance-2.jpg",
+  "midAlt": "투사거리를 재는 모습"
+ },
+ "electric-heater-tip-over-switch": {
+  "hero": "/img/guide/electric-heater-tip-over-switch-1.jpg",
+  "heroAlt": "거실 바닥에 놓인 전기히터",
+  "mid": "/img/guide/electric-heater-tip-over-switch-2.jpg",
+  "midAlt": "히터 바닥의 넘어짐 스위치를 확인하는 모습"
+ },
+ "electric-heater-burning-smell": {
+  "hero": "/img/guide/electric-heater-burning-smell-1.jpg",
+  "heroAlt": "히터를 처음 켜고 냄새를 확인하는 모습",
+  "mid": "/img/guide/electric-heater-burning-smell-2.jpg",
+  "midAlt": "히터 플러그를 콘센트에서 뽑는 모습"
+ },
+ "electric-blanket-emf": {
+  "hero": "/img/guide/electric-blanket-emf-1.jpg",
+  "heroAlt": "담요를 덮은 전기장판과 떨어진 조절기",
+  "mid": "/img/guide/electric-blanket-emf-2.jpg",
+  "midAlt": "전기장판 위에 두툼한 담요를 깐 모습"
+ },
+ "electric-blanket-storage": {
+  "hero": "/img/guide/electric-blanket-storage-1.jpg",
+  "heroAlt": "전기장판을 말아서 정리하는 모습",
+  "mid": "/img/guide/electric-blanket-storage-2.jpg",
+  "midAlt": "보관 가방에 넣어 선반 위에 둔 전기장판"
+ },
+ "hot-water-mat-storage-drain": {
+  "hero": "/img/guide/hot-water-mat-storage-drain-1.jpg",
+  "heroAlt": "온수매트와 보일러 본체",
+  "mid": "/img/guide/hot-water-mat-storage-drain-2.jpg",
+  "midAlt": "보일러 본체에서 물을 빼는 모습"
+ },
+ "hot-water-mat-principle-refill": {
+  "hero": "/img/guide/hot-water-mat-principle-refill-1.jpg",
+  "heroAlt": "온수매트 속을 도는 따뜻한 물 구조",
+  "mid": "/img/guide/hot-water-mat-principle-refill-2.jpg",
+  "midAlt": "온수매트 보일러에 물을 보충하는 모습"
+ },
+ "heated-humidifier-citric-acid-cleaning": {
+  "hero": "/img/guide/heated-humidifier-citric-acid-cleaning-1.jpg",
+  "heroAlt": "김이 나는 가열식 가습기",
+  "mid": "/img/guide/heated-humidifier-citric-acid-cleaning-2.jpg",
+  "midAlt": "가열식 가습기에 구연산을 넣는 모습"
+ },
+ "dehumidifier-winter-use-temperature": {
+  "hero": "/img/guide/dehumidifier-winter-use-temperature-1.jpg",
+  "heroAlt": "겨울 방에서 쓰는 제습기와 빨래",
+  "mid": "/img/guide/dehumidifier-winter-use-temperature-2.jpg",
+  "midAlt": "제습기 물통을 빼는 모습"
+ },
+ "bathroom-fan-replacement": {
+  "hero": "/img/guide/bathroom-fan-replacement-1.jpg",
+  "heroAlt": "욕실 천장 환풍기",
+  "mid": "/img/guide/bathroom-fan-replacement-2.jpg",
+  "midAlt": "환풍기 커버를 떼어 청소하는 모습"
+ },
+ "electric-shaver-cleaning-solution": {
+  "hero": "/img/guide/electric-shaver-cleaning-solution-1.jpg",
+  "heroAlt": "세척 스테이션에 꽂은 전기면도기",
+  "mid": "/img/guide/electric-shaver-cleaning-solution-2.jpg",
+  "midAlt": "면도기 헤드를 물로 헹구고 솔질하는 모습"
+ }
+}
