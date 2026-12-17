@@ -378,6 +378,7 @@ ${compareTable('electric-blanket')}
 
 <p>몇 단계로 켜고 자야 하는지는 <a href="/guide/electric-blanket-temperature-low-burn/">전기장판 온도와 저온화상 글</a>에서 온도·시간 기준으로 확인할 수 있습니다.</p>
 <p>전기장판을 세탁기에 돌려도 되는지 헷갈린다면 <a href="/guide/electric-blanket-washing-guide/">전기장판 세탁 순서 글</a>을 먼저 보세요.</p>
+<p>이미 쓰는 제품이라면 <a href="/guide/electric-blanket-storage/">전기장판 보관법 글</a>과 <a href="/guide/electric-blanket-emf/">전기장판 전자파 글</a>도 확인해 보세요.</p>
 <h2>결론</h2>
 <p>기준을 정하면 고르기 쉽습니다. 어느 제품이든 크기, 꺼짐 기능, KC 번호를 먼저 확인하세요.</p>
 <div class="box tip">

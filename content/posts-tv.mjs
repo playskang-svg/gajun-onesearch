@@ -136,6 +136,7 @@ export const tvPosts = [
 
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">밝기와 해상도 기준을 확인했다면 가정용 빔프로젝터 사양 표기와 맞춰 보세요.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0kV2JN3Q" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 제우스 L800 Full HD 빔프로젝터 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p>설치 자리를 정할 때는 <a href="/guide/projector-throw-distance/">빔프로젝터 투사거리 계산 글</a>을, 노트북·휴대폰을 연결하는 방법은 <a href="/guide/projector-how-to-connect/">빔프로젝터 연결 방법 글</a>을 참고하세요.</p>
 <h2>빔프로젝터는 어떤 순서로 고르면 되나요?</h2>
 <p>순서는 <strong>① 빛을 차단할 수 있는 시간대를 정하고 → ② 그 조건에 맞는 ANSI 밝기 구간을 잡고 → ③ 설치 거리에서 원하는 화면 크기가 나오는 투사비인지 확인</strong>입니다. 이 셋을 통과한 뒤에 화질과 기능을 비교하면 후보가 몇 개로 줄어듭니다. 가격은 유통 경로와 시기에 따라 계속 달라지므로, 본체값에 스크린·거치·배선 작업까지 합친 총비용으로 비교하세요.</p>
 `,

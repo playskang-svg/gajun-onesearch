@@ -505,6 +505,7 @@ export const heatingPosts = [
 
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">베란다 수도관이 자주 언다면 과열방지 센서가 있는 동파방지 열선을 미리 감아 두는 방법도 있습니다.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jm6eOXySaa" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 동파방지 열선 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p>탈수 때 소리가 커졌다면 <a href="/guide/washer-spin-noise-causes/">세탁기 소음 원인 글</a>을, 세탁이 끝났는데 문이 안 열린다면 <a href="/guide/drum-washer-door-locked/">드럼세탁기 문잠김 글</a>을 보세요.</p>
 <h2>결론</h2>
 <div class="box tip">
   <div class="bt">✅ 한 줄 정리</div>

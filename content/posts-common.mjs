@@ -923,6 +923,7 @@ export const commonPosts = [
 <p style="text-align:center;margin:14px 0"><a href="https://blog.naver.com/topclassbiz/224485275340" target="_blank" rel="noopener nofollow">전기히터 추천, 세라믹·카본·오일 뭐가 맞을까? 전기요금 계산법과 안전 기준 (네이버 블로그)</a></p>
 
 <p><strong>함께 확인하세요</strong>: 2000W급 히터를 멀티탭에 꽂아도 되는지는 <a href="/guide/heater-power-strip-safety/">전기히터 멀티탭 안전 글</a>에 정부 안내와 사고 통계로 정리했습니다.</p>
+<p>히터를 이미 쓰고 있다면 <a href="/guide/electric-heater-tip-over-switch/">전기히터 넘어짐 안전장치 확인 글</a>과 <a href="/guide/electric-heater-burning-smell/">전기히터 탄내 구분 글</a>도 함께 보세요. 요금 구간이 걱정되면 <a href="/guide/electricity-progressive-rate-winter/">전기요금 누진세 구간 계산법 글</a>에서 우리 집 사용량을 넣어 볼 수 있습니다.</p>
 <h2>전기히터를 안전하게 쓰려면 무엇을 지켜야 하나요?</h2>
 <p>가연물은 30cm 이상 떨어뜨리고, 외출·취침 때는 끄고, 멀티탭은 다른 기기와 함께 쓰지 않는 것이 기본입니다. 살 때는 KC 인증으로 과열 차단 장치를 갖췄는지 확인하세요.</p>
 <ol>

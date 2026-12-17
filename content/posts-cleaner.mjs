@@ -89,6 +89,7 @@ export const cleanerPosts = [
 <p>배터리를 바꿀 때 어떤 제품이 맞는지는 흡입력 숫자만으로 정하기 어렵습니다. 무게와 먼지통까지 함께 보고 싶다면 아래 글을 참고해 보세요.</p>
 <p style="text-align:center;margin:14px 0"><a href="https://blog.naver.com/topclassbiz/224485177843" target="_blank" rel="noopener nofollow">무선청소기 추천, 흡입력만 보면 될까? 무게·배터리·먼지통까지 고르는 기준 7가지 (네이버 블로그)</a></p>
 
+<p>교체를 결정했다면 브랜드별 순서를 따로 정리한 <a href="/guide/lg-cordless-vacuum-battery-replace/">LG 무선청소기 배터리 교체 글</a>과 <a href="/guide/samsung-cordless-vacuum-battery-replace/">삼성 무선청소기 배터리 교체 글</a>을 보세요.</p>
 <h2>정품 배터리와 호환 배터리, 무엇을 사야 하나요?</h2>
 <p>교체할 때 인터넷에서 반값에 파는 호환(사제) 배터리를 살지 고민하게 됩니다. 셀 용량만 보지 말고 <strong>배터리 보호 회로(BMS)의 과충전·과온도 차단 기능</strong>이 검증됐는지 확인하세요.</p>
 <p>KC 안전 인증을 반드시 확인해야 충전 중 화재 위험을 피할 수 있습니다.</p>

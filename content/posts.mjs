@@ -36,6 +36,9 @@ import { dec16KwEPosts } from './posts-dec16-kw-e.mjs';
 import { dec16KwFPosts } from './posts-dec16-kw-f.mjs';
 import { dec16KwGPosts } from './posts-dec16-kw-g.mjs';
 import { dec16KwHPosts } from './posts-dec16-kw-h.mjs';
+import { dec17InfoAPosts } from './posts-dec17-info-a.mjs';
+import { dec17InfoBPosts } from './posts-dec17-info-b.mjs';
+import { dec17InfoCPosts } from './posts-dec17-info-c.mjs';
 
 export const posts = [
   ...washerPosts,
@@ -76,6 +79,9 @@ export const posts = [
   ...dec16KwFPosts,
   ...dec16KwGPosts,
   ...dec16KwHPosts,
+  ...dec17InfoAPosts,
+  ...dec17InfoBPosts,
+  ...dec17InfoCPosts,
 ]
   // 최신순
   .sort((a, b) => b.date.localeCompare(a.date));

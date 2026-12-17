@@ -518,6 +518,7 @@ export const fridgePosts = [
 
 <p class="aff-lead" style="margin:18px 0 4px;text-align:center">업소용이 부담스럽다면 가정용 소형 냉장고의 용량과 설치 치수도 함께 확인해 보세요.</p>
 <p style="text-align:center;margin:18px 0"><a href="https://link.coupang.com/a/jr0cujEaU8" target="_blank" rel="nofollow sponsored noopener"><img src="/img/btn_plain.webp" alt="쿠팡에서 마이디어 냉장고 173L MDRT237FGO01 가격 확인하기" width="320" height="92" style="max-width:100%;height:auto" loading="lazy"></a></p>
+<p>들여놓은 뒤 소리가 신경 쓰인다면 <a href="/guide/fridge-noise-causes/">냉장고 소음 원인 글</a>에서 정상 소리와 점검이 필요한 소리를 구분해 보세요.</p>
 <h2>업소용 냉장고, 결국 집에서 써도 되나요?</h2>
 <p>업소용 냉장고를 가정에서 써도 되는지는 공식 자료만으로 단정할 수 없습니다. 확인되는 것은 업소용 중 일부(대략 300L 이상)는 효율등급 목록이 있어 소비전력과 등급을 모델별로 조회할 수 있다는 점입니다. 용량 대비 가격만 보지 말고 소비전력량과 품질보증 조건을 같이 확인하세요.</p>
 <div class="box tip">
