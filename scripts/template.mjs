@@ -538,6 +538,8 @@ const DETAIL_CSS = `
 @media(min-width:760px){.pd-hero-row{grid-template-columns:minmax(0,1fr) 190px;align-items:start}}
 .pd-hero{display:grid;place-items:center;aspect-ratio:16/10;background:#f3f5f8;border-radius:18px;overflow:hidden}
 .pd-hero img{width:78%;height:86%;object-fit:contain;mix-blend-mode:multiply}
+.pd-hero.gen{aspect-ratio:3/2;background:#e5edf7}
+.pd-hero.gen img{width:100%;height:100%;object-fit:cover;mix-blend-mode:normal}
 .pd-hero span{font-size:56px;font-weight:900;color:#9ca3af}
 .pd-side{border:1px solid #e5e7eb;border-radius:16px;padding:16px;background:#fff}
 @media(min-width:760px){.pd-side{position:sticky;top:76px}}
@@ -557,6 +559,7 @@ const DETAIL_CSS = `
 .pd-hero-row{gap:8px;margin:0 0 16px}
 .pd-hero{aspect-ratio:2/1}
 .pd-hero-row.has-phx:not(.vid-on) .pd-hero{display:none}
+  .pd-hero-row.has-phx:not(.vid-on) .pd-hero.gen{display:grid;aspect-ratio:3/2}
 .pd-side{display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:6px;padding:8px 10px;border-radius:14px}
 .pd-actions{display:contents}
 .pd-actions button{flex-direction:row;font-size:13px;padding:4px 6px}
@@ -573,6 +576,42 @@ const DETAIL_CSS = `
 .post-detail h1{font-size:30px;line-height:1.3;letter-spacing:-.03em;margin:10px 0 14px}
 @media(min-width:760px){.post-detail h1{font-size:34px}}
 .post-detail p{line-height:1.85;margin:0 0 16px}
+/* 가독성 보강 2026-12-17 */
+.pbody{font-size:16.5px;color:#1f2937}
+.pbody p{line-height:1.9;margin:0 0 18px}
+.pbody .answer{background:linear-gradient(135deg,#eff6ff,#f0fdf4);border:1px solid #bfdbfe;border-left:5px solid #2563eb;border-radius:14px;padding:16px 18px 6px;margin:0 0 22px}
+.pbody .answer .ans-k{display:inline-block;background:#2563eb;color:#fff;font-size:12px;font-weight:800;border-radius:999px;padding:3px 10px;margin:0 0 8px}
+.pbody .answer p{font-size:17px;font-weight:700;color:#111827;line-height:1.75;margin:0 0 10px}
+.pbody .toc{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:14px 16px;margin:0 0 26px}
+.pbody .toc b{display:block;font-size:14px;color:#2563eb;margin:0 0 8px}
+.pbody .toc ol{margin:0;padding-left:20px}
+.pbody .toc li{margin:0 0 6px;font-size:15px;line-height:1.55}
+.pbody .toc a{color:#1f2937}
+.pbody h2{font-size:21px;line-height:1.4;scroll-margin-top:80px}
+.pbody h2.num{display:flex;gap:10px;align-items:flex-start;border-top:0;padding-top:22px;margin-top:40px}
+.pbody h2 .h2n{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:34px;border-radius:10px;background:#2563eb;color:#fff;font-size:15px;font-weight:900;margin-top:-2px}
+.pbody h2.concl{background:#111827;color:#fff;border:0;border-radius:12px;padding:12px 16px;font-size:19px}
+.pbody h2.concl+p{background:#f9fafb;border:1px solid #e5e7eb;border-radius:12px;padding:14px 16px}
+.pbody>ul{list-style:none;padding:14px 16px;margin:0 0 20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px}
+.pbody>ul>li{position:relative;padding-left:26px;margin:0 0 9px;line-height:1.7}
+.pbody>ul>li:last-child{margin-bottom:0}
+.pbody>ul>li::before{content:"✓";position:absolute;left:0;top:1px;width:19px;height:19px;border-radius:50%;background:#dbeafe;color:#1d4ed8;font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.pbody ol li{line-height:1.7;margin:0 0 9px}
+.pbody .pfig{margin:8px 0 26px}
+.pbody .pfig img{display:block;width:100%;height:auto;border-radius:14px}
+.post-hero-gen{display:block;width:100%;height:auto;border-radius:16px;margin:0 0 20px;aspect-ratio:3/2;object-fit:cover}
+.pbody table.tcard{min-width:0;border-radius:12px;overflow:hidden;border:1px solid #e5e7eb}
+.pbody table.tcard th{background:#eff6ff;color:#1e3a8a}
+@media (max-width:759px){
+  .pbody{font-size:16px}
+  .pbody table.tcard,.pbody table.tcard tbody,.pbody table.tcard tr,.pbody table.tcard td{display:block;width:100%;box-sizing:border-box}
+  .pbody table.tcard{border:0;background:transparent;overflow:visible}
+  .pbody table.tcard thead{display:none}
+  .pbody table.tcard tr{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:12px 14px;margin:0 0 10px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+  .pbody table.tcard td{border:0;padding:4px 0;font-size:15px;line-height:1.6}
+  .pbody table.tcard td::before{content:attr(data-label);display:block;font-size:12px;font-weight:800;color:#2563eb;margin:0 0 1px}
+  .pbody table.tcard td:first-child{font-weight:800;font-size:16px;color:#111827;border-bottom:1px dashed #e5e7eb;padding-bottom:8px;margin-bottom:4px}
+}
 .post-detail .picks{scroll-margin-top:80px}
 `;
 
@@ -587,6 +626,49 @@ export function postModIso(post) {
   return reviewedIso ?? (hasSources && CHECKED > iso ? CHECKED : iso);
 }
 
+
+/**
+ * 가독성 보강 (2026-12-17): 모바일에서 글이 벽처럼 보이지 않게 한다.
+ * - 첫 <p><strong>…</strong></p> 답 문단 → '한 줄 답' 카드
+ * - 본문 h2(결론·출처·FAQ 제외)에 번호·앵커 → '이 글의 순서' 목차(3개 이상일 때)
+ * - 표는 열 제목을 data-label로 복사해 모바일에서 카드형으로 펼친다(3열 이상)
+ * - 결론 h2에 class, 글 전용 이미지(post.images.mid)는 두 번째 본문 h2 앞에 넣는다
+ */
+function enhanceReadability(html, post) {
+  let out = html.replace(/^\s*<p><strong>([\s\S]*?)<\/strong><\/p>/, (m, inner) =>
+    `<div class="answer" role="note" aria-label="한 줄 답"><span class="ans-k">한 줄 답</span><p>${inner}</p></div>`);
+  const items = [];
+  let n = 0;
+  out = out.replace(/<h2>([\s\S]*?)<\/h2>/g, (m, inner0) => {
+    let inner = inner0;
+    const text = inner.replace(/<[^>]+>/g, '').trim();
+    if (/^결론/.test(text)) return `<h2 class="concl">${inner}</h2>`;
+    if (/^(출처|참고|자주 묻는)/.test(text)) return m;
+    n += 1;
+    inner = inner.replace(/^\s*\d{1,2}\.\s+/, '');
+    const id = `sec${n}`;
+    items.push({ id, text: text.replace(/^\d{1,2}\.\s+/, '') });
+    return `<h2 id="${id}" class="num"><span class="h2n" aria-hidden="true">${String(n).padStart(2, '0')}</span>${inner}</h2>`;
+  });
+  if (post.images?.mid && items.length >= 2) {
+    const fig = `<figure class="pfig"><img src="${esc(post.images.mid)}" alt="${esc(post.images.midAlt || '')}" width="1200" height="800" loading="lazy" decoding="async"></figure>\n`;
+    out = out.replace('<h2 id="sec2"', fig + '<h2 id="sec2"');
+  }
+  out = out.replace(/<table>([\s\S]*?)<\/table>/g, (m, inner) => {
+    const heads = [...(inner.match(/<thead>[\s\S]*?<\/thead>/) || [''])[0].matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((x) => x[1].replace(/<[^>]+>/g, '').replace(/"/g, '').trim());
+    if (heads.length < 3) return m;
+    const body = inner.replace(/<tr>([\s\S]*?)<\/tr>/g, (tr, cells) => {
+      let i = 0;
+      return `<tr>${cells.replace(/<td>/g, () => `<td data-label="${heads[i++] || ''}">`)}</tr>`;
+    });
+    return `<table class="tcard">${body}</table>`;
+  });
+  const toc = items.length >= 3
+    ? `<nav class="toc" aria-label="이 글의 순서"><b>이 글의 순서</b><ol>${items.map((it) => `<li><a href="#${it.id}">${esc(it.text)}</a></li>`).join('')}</ol></nav>`
+    : '';
+  if (toc) out = /<\/div>/.test(out) && out.startsWith('<div class="answer"') ? out.replace('</p></div>', '</p></div>' + toc) : toc + out;
+  return { html: out, toc: '' };
+}
 
 /** 글 끝 이전 글·다음 글(같은 카테고리, 날짜순) + 많이 읽은 글. 세션당 페이지 수를 늘리려는 장치. */
 const PV_CSS = '.pd-nav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:28px 0 8px}.pd-nav a{display:block;border:1px solid #e5e7eb;border-radius:10px;padding:12px 14px;text-decoration:none;color:inherit;line-height:1.45}.pd-nav a:hover{border-color:#2563eb}.pd-nav small{display:block;color:#6b7280;font-size:12px;margin-bottom:4px}.pd-nav .nx{text-align:right}.pd-pop{margin:18px 0 8px;padding:14px 16px;background:#f8fafc;border-radius:10px}.pd-pop h2{font-size:16px;margin:0 0 8px}.pd-pop ol{margin:0;padding-left:20px}.pd-pop li{margin:4px 0}@media(max-width:560px){.pd-nav{grid-template-columns:1fr}.pd-nav .nx{text-align:left}}';
@@ -618,7 +700,8 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
         ],
       })
     : '';
-  const heroImg = thumbForPost(post);
+  // 글 전용 생성 이미지(post.images.hero)가 있으면 대표 이미지로 쓴다. 없으면 기존 제품 썸네일.
+  const heroImg = post.images?.hero || thumbForPost(post);
   const vid = videoForPost(post);
   const hasPicks = post.body.includes('class="picks"');
   const picksHref = hasPicks ? '#picks' : '#weekly';
@@ -631,6 +714,7 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
     .replace('<div class="picks">', '<div class="picks" id="picks">')
     .replace('<p class="cta-strip"', '<p class="cta-strip" id="cta1"');
   const hasCta = /id="cta1"/.test(bodyHtml);
+  const { html: readable, toc } = enhanceReadability(bodyHtml, post);
 
   const iso = post.date.replace(/\./g, '-');
   const hasSources = Boolean(post.sources?.length || (POST_SOURCES[post.slug] ?? []).length);
@@ -681,7 +765,7 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
       canonical: url,
       keywords: post.keywords.join(', '),
       noindex: options.noindex ?? false,
-      image: post.thumb || (String(post.body).match(/src="(\/img\/(?!btn_)[^"]+)"/) || [])[1] || (String(post.body).match(/<img[^>]+src="(https:\/\/[^"]+)"/) || [])[1] || heroImg || '',
+      image: post.images?.hero || post.thumb || (String(post.body).match(/src="(\/img\/(?!btn_)[^"]+)"/) || [])[1] || (String(post.body).match(/<img[^>]+src="(https:\/\/[^"]+)"/) || [])[1] || heroImg || '',
     }) +
     header(post.category) +
     `<main id="main-content"><div class="wrap post-detail" id="top">
@@ -695,7 +779,7 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
   <div class="lead" role="note" aria-label="핵심 요약"><strong class="tldr">핵심 요약</strong> ${esc(post.summary)}</div>
   ${affiliateTop(post.body + (post.hero || ''))}
   <div class="pd-hero-row${post.hero ? ' has-phx' : ''}">
-    <div class="pd-hero" data-pd-hero>${heroImg ? `<img src="${esc(heroImg)}" alt="${esc(post.title)} 대표 이미지">` : `<span aria-hidden="true">${esc(catName(post.category).slice(0, 1))}</span>`}</div>
+    <div class="pd-hero${post.images?.hero ? ' gen' : ''}" data-pd-hero>${heroImg ? `<img src="${esc(heroImg)}" alt="${esc(post.images?.heroAlt || post.title + ' 대표 이미지')}"${post.images?.hero ? ' width="1200" height="800" fetchpriority="high"' : ''}>` : `<span aria-hidden="true">${esc(catName(post.category).slice(0, 1))}</span>`}</div>
     <aside class="pd-side">
       <div class="pd-actions">
         <button type="button" data-pd-bookmark aria-pressed="false"><i aria-hidden="true">🔖</i>북마크</button>
@@ -717,7 +801,8 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
           : '일반적인 확인 순서를 정리한 안내입니다. 개별 모델을 직접 시험하거나 고장을 진단한 결과가 아니며, 작업 전 해당 모델의 설명서와 서비스센터 안내를 확인하세요.'
     }</p>
   </div>
-  ${bodyHtml}
+  ${toc}
+  <div class="pbody">${readable}</div>
   ${faqSection(faqList)}
   ${sourcesSection(post)}
   ${byline(iso, modIso)}

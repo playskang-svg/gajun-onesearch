@@ -15,6 +15,22 @@ import { addPhotos } from '../content/post-photos.mjs';
 import { PINDA_PRODUCTS } from '../content/pinda-products.mjs';
 import { expandCoupangCards } from './article-sections.mjs';
 import { POPULAR_SLUGS } from '../content/popular.mjs';
+// 글 전용 생성 이미지(hero·mid). 파일이 실제로 있는 항목만 쓴다.
+const POST_IMAGES = (() => {
+  const p = resolve(dirname(fileURLToPath(import.meta.url)), '../content/post-images.json');
+  if (!existsSync(p)) return {};
+  const pub = resolve(dirname(fileURLToPath(import.meta.url)), '../public');
+  const raw = JSON.parse(readFileSync(p, 'utf8'));
+  const out = {};
+  for (const [slug, v] of Object.entries(raw)) {
+    const ok = (u) => u && existsSync(pub + u);
+    const img = {};
+    if (ok(v.hero)) { img.hero = v.hero; img.heroAlt = v.heroAlt || ''; }
+    if (ok(v.mid)) { img.mid = v.mid; img.midAlt = v.midAlt || ''; }
+    if (img.hero || img.mid) out[slug] = img;
+  }
+  return out;
+})();
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = resolve(ROOT, 'dist');
@@ -94,7 +110,7 @@ for (const post of posts.filter((p) => !redirected(p))) {
   const rel = relatedFor(post);
   write(
     `guide/${post.slug}/index.html`,
-    unlinkHeld(renderPost(addPhotos(visualize(withPinda({ ...post, body: expandCoupangCards(post.body) }, publicSlugSet))), rel, fig, faqs[post.slug]?.length ? faqs[post.slug] : post.faq ?? [], { noindex, ...(noindex ? {} : neighbors(post)), popular: noindex ? [] : popularFor(post, rel) }))
+    unlinkHeld(renderPost(addPhotos(visualize(withPinda({ ...post, ...(POST_IMAGES[post.slug] ? { images: POST_IMAGES[post.slug] } : {}), body: expandCoupangCards(post.body) }, publicSlugSet))), rel, fig, faqs[post.slug]?.length ? faqs[post.slug] : post.faq ?? [], { noindex, ...(noindex ? {} : neighbors(post)), popular: noindex ? [] : popularFor(post, rel) }))
   );
 }
 
