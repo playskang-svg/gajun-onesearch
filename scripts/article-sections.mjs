@@ -95,7 +95,10 @@ export function articleListSection({ posts, uid = 'articles', heading = '함께 
 
 /** 관련 유튜브: 썸네일+재생 버튼, 클릭하면 유튜브 새 탭. iframe 임베드는 쓰지 않는다. */
 export function youtubeSection({ categoryKey, keyword, uid = 'videos', limit = 4 }) {
-  const videos = videosFor(categoryKey, limit);
+  // 글 주제와 맞는 영상만 보여준다(공통 영상으로 채우지 않음). 노트북 글에 로봇청소기 영상이 뜨던 문제 수정.
+  // '가전 공통 상식'은 영상 묶음이 여러 제품이 섞인 공통 목록이라 주제와 어긋난다. 이 카테고리는 영상 섹션을 생략한다.
+  if (categoryKey === 'common') return '';
+  const videos = videosFor(categoryKey, limit, { fill: false });
   if (!videos.length) return '';
   const more = `https://www.youtube.com/results?search_query=${encodeURIComponent(`${keyword || '가전'} 비교 성능테스트`)}`;
   const cards = videos.map((v) => `<a class="ap-yt" href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener"><span class="ap-yt-thumb"><img src="https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg" alt="" loading="lazy"><i aria-hidden="true">▶</i></span><b>${esc(v.title)}</b><span class="ap-chan">${esc(v.channel)} · 유튜브</span></a>`).join('');
@@ -121,7 +124,9 @@ export function weeklyProducts({ pindaCat = '', postCategory = '', limit = 4 } =
   const seen = new Set();
   const take = (list) => { for (const p of list) { if (!seen.has(p.slug) && picked.length < limit) { seen.add(p.slug); picked.push(p); } } };
   take(PINDA_PRODUCTS.filter((p) => cats.includes(p.category)).sort(byReviews));
-  take([...PINDA_PRODUCTS].sort(byReviews));
+  // 주제와 맞는 상품이 없는 글(노트북·TV·냉장고 등)에 히터·가습기를 채우지 않는다.
+  // 일부만 맞으면 그대로 적게 보여 주고, 완전히 비면 섹션을 숨긴다(weeklySection).
+  if (!picked.length && !(postCategory in CAT_PINDA)) take([...PINDA_PRODUCTS].sort(byReviews));
   return picked;
 }
 
@@ -164,8 +169,9 @@ export function afterPicksStack({ posts, categoryKey, keyword, pindaCat = '', po
   return `<style>${AP_CSS}</style>`
     + (skipWeekly ? '' : weeklySection({ pindaCat, postCategory, limit: productLimit, moreHref: weeklyMore }))
     + articleListSection({ posts, moreHref: articleMore, banners })
-    + youtubeSection({ categoryKey, keyword })
-    + guideSection({ items: guideItems || guideItemsFromPosts(posts) });
+    + guideSection({ items: guideItems || guideItemsFromPosts(posts) })
+    // 외부 유튜브는 사이트 안 글·가이드를 다 본 뒤 맨 끝에 둔다(이탈 최소화)
+    + youtubeSection({ categoryKey, keyword });
 }
 
 export const AP_CSS = `

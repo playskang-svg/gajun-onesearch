@@ -83,11 +83,11 @@ const ALIAS = {
 };
 
 /** 카테고리에 맞는 영상 먼저, 부족하면 공통 영상으로 채워 limit개. 중복 제거. */
-export function videosFor(key, limit = 4) {
+export function videosFor(key, limit = 4, { fill = true } = {}) {
   const primary = YOUTUBE_VIDEOS[ALIAS[key]] || [];
   const seen = new Set();
   const out = [];
-  for (const v of [...primary, ...YOUTUBE_VIDEOS.common]) {
+  for (const v of fill ? [...primary, ...YOUTUBE_VIDEOS.common] : primary) {
     if (seen.has(v.id)) continue;
     seen.add(v.id);
     out.push(v);

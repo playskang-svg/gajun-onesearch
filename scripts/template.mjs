@@ -549,8 +549,26 @@ const DETAIL_CSS = `
 .pd-pick-btn:hover{background:#eef4ff;text-decoration:none}
 .pd-hero.playing{aspect-ratio:16/9;background:#000}
 .pd-hero iframe{width:100%;height:100%;border:0;display:block}
-.pd-vcap{font-size:12px;color:#6b7280;text-align:center;margin:8px 0 0;line-height:1.5}
-.pd-vcap a{color:#2563eb;font-weight:700}
+.pd-vid-btn{display:block;width:100%;margin:8px 0 0;border:0;background:none;font:inherit;font-size:13px;font-weight:700;color:#6b7280;cursor:pointer;min-height:40px}
+.pd-vid-btn:hover{color:#111827}
+.post-detail h1,.post-detail h2,.post-detail h3,.post-detail p,.post-detail li,.post-detail td,.post-detail th,.post-detail .lead,.post-detail .phx,.post-detail .notice,.post-detail .cta-strip{word-break:keep-all;overflow-wrap:break-word}
+.post-detail .phx,.post-detail .picks,.post-detail .ap-sec{scroll-margin-top:80px}
+@media(max-width:759px){
+.pd-hero-row{gap:8px;margin:0 0 16px}
+.pd-hero{aspect-ratio:2/1}
+.pd-hero-row.has-phx:not(.vid-on) .pd-hero{display:none}
+.pd-side{display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:6px;padding:8px 10px;border-radius:14px}
+.pd-actions{display:contents}
+.pd-actions button{flex-direction:row;font-size:13px;padding:4px 6px}
+.pd-actions i{font-size:16px}
+.pd-pick-btn{padding:8px 10px;font-size:14px}
+.pd-vid-btn{grid-column:1/-1;margin:0;min-height:34px}
+.pd-share-msg{grid-column:1/-1;margin:0}
+.pd-share-msg:empty{display:none}
+.post-detail h1{font-size:25px;margin:6px 0 12px}
+.pd-cat{margin:2px 0 6px}.pd-cat summary{font-size:19px}
+.pd-tabs{margin:0 0 12px;justify-content:flex-start}
+}
 .pd-share-msg{font-size:12px;color:#6b7280;text-align:center;margin:8px 0 0;min-height:1em}
 .post-detail h1{font-size:30px;line-height:1.3;letter-spacing:-.03em;margin:10px 0 14px}
 @media(min-width:760px){.post-detail h1{font-size:34px}}
@@ -605,9 +623,14 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
   const hasPicks = post.body.includes('class="picks"');
   const picksHref = hasPicks ? '#picks' : '#weekly';
   // 픽 블록은 <section class="picks"> 로 나가므로 section/div 양쪽에 id를 붙인다 (#picks 앵커)
-  const bodyHtml = placeCoupangCtas(markSponsored(insertFigure(post.body, figure)), hasPicks)
+  const hasWeekly = /id="weekly"/.test(rel);
+  // 상단 고지(affiliateTop)가 있으면 본문 안의 같은 한 줄 고지는 빼서 중복을 없앤다
+  const stripDupDisclosure = (html) => html.replace(/<p>\s*이 글에는 (?:쿠팡 파트너스|네이버 쇼핑 커넥트)[^<]{0,40}링크가 포함되어 있으며,?\s*구매 시 일정액의 수수료를 제공받습니다\.?\s*<\/p>\s*/g, '');
+  const bodyHtml = stripDupDisclosure(placeCoupangCtas(markSponsored(insertFigure(post.body, figure)), hasPicks))
     .replace('<section class="picks"', '<section class="picks" id="picks"')
-    .replace('<div class="picks">', '<div class="picks" id="picks">');
+    .replace('<div class="picks">', '<div class="picks" id="picks">')
+    .replace('<p class="cta-strip"', '<p class="cta-strip" id="cta1"');
+  const hasCta = /id="cta1"/.test(bodyHtml);
 
   const iso = post.date.replace(/\./g, '-');
   const hasSources = Boolean(post.sources?.length || (POST_SOURCES[post.slug] ?? []).length);
@@ -664,32 +687,34 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
     `<main id="main-content"><div class="wrap post-detail" id="top">
   <style>${DETAIL_CSS}</style>
   <details class="pd-cat"><summary>${esc(catName(post.category))} <span aria-hidden="true">▾</span></summary><nav>${CATEGORIES.map((c) => `<a href="/guide/category/${c.id}/">${esc(c.name)}</a>`).join('')}</nav></details>
-  <nav class="pd-tabs" aria-label="글 안 이동"><a href="#top" class="on">통합</a><a href="${picksHref}">픽</a><a href="#weekly">랭킹</a><a href="#articles">탐색</a><a href="#guides">구매가이드</a></nav>
-  <div class="pd-hero-row">
+  <nav class="pd-tabs" aria-label="글 안 이동"><a href="#top" class="on">통합</a>${hasPicks ? '<a href="#picks">추천제품</a>' : ''}${hasWeekly ? '<a href="#weekly">인기상품</a>' : ''}${rel ? '<a href="#articles">관련 글</a><a href="#guides">구매가이드</a>' : ''}</nav>
+  <div class="meta"><span class="chip">${esc(catName(post.category))}</span><span>${esc(
+      post.date
+    )} 작성</span>${post.reviewed ? `<span>${esc(post.reviewed)} 내용 수정</span>` : ''}<a href="/guide/editorial/">가전비교연구소 · 편집 기준</a></div>
+  <h1>${esc(post.title)}</h1>
+  <div class="lead" role="note" aria-label="핵심 요약"><strong class="tldr">핵심 요약</strong> ${esc(post.summary)}</div>
+  ${affiliateTop(post.body + (post.hero || ''))}
+  <div class="pd-hero-row${post.hero ? ' has-phx' : ''}">
     <div class="pd-hero" data-pd-hero>${heroImg ? `<img src="${esc(heroImg)}" alt="${esc(post.title)} 대표 이미지">` : `<span aria-hidden="true">${esc(catName(post.category).slice(0, 1))}</span>`}</div>
     <aside class="pd-side">
       <div class="pd-actions">
         <button type="button" data-pd-bookmark aria-pressed="false"><i aria-hidden="true">🔖</i>북마크</button>
         <button type="button" data-pd-share><i aria-hidden="true">↗</i>공유</button>
       </div>
-      <a class="pd-pick-btn" href="https://www.youtube.com/watch?v=${esc(vid.id)}" target="_blank" rel="noopener" data-pd-video="${esc(vid.id)}" data-pd-picks="${picksHref}" title="${esc(vid.title)}">▶ 추천제품 보기</a>
-      <p class="pd-vcap" data-pd-vcap hidden>${esc(vid.channel)} · 유튜브 영상<br><a href="${picksHref}">추천제품 목록 보기 ↓</a></p>
-      <p class="pd-share-msg" data-pd-msg role="status"></p>
+      ${(hasPicks || post.hero || hasWeekly || hasCta) ? `<a class="pd-pick-btn" href="${hasPicks ? '#picks' : post.hero ? '#phx' : hasCta ? '#cta1' : '#weekly'}" data-pd-jump>추천제품 보기 ↓</a>` : ''}
+      ${vid ? `<button type="button" class="pd-vid-btn" data-pd-video="${esc(vid.id)}" title="${esc(vid.title)}">▶ 관련 영상 보기</button>` : ''}
+      <p class="pd-share-msg" data-pd-msg role="status" aria-live="polite"></p>
     </aside>
   </div>
-  <div class="meta"><span class="chip">${esc(catName(post.category))}</span><span>${esc(
-      post.date
-    )} 작성</span>${post.reviewed ? `<span>${esc(post.reviewed)} 내용 수정</span>` : ''}<a href="/guide/editorial/">가전비교연구소 · 편집 기준</a></div>
-  <h1>${esc(post.title)}</h1>
-  ${post.hero || ''}
-  <div class="lead" role="note" aria-label="핵심 요약"><strong class="tldr">핵심 요약</strong> ${esc(post.summary)}</div>
-  ${affiliateTop(post.body)}
+  ${post.hero ? post.hero.replace('<section class="phx"', '<section class="phx" id="phx"') : ''}
   <div class="box tip" aria-label="글 검증 정보">
     <div class="bt">${hasSources ? '확인한 출처와 확인일' : '이 글의 기준'}</div>
     <p style="margin:0">${
       hasSources
         ? '참고한 자료와 확인일은 글 하단에 적었습니다. 공개 자료를 바탕으로 정리한 안내이며 자체 시험·실사용 후기가 아닙니다. 모델별 설명서와 다른 경우 해당 제품의 공식 안내를 우선하세요.'
-        : '일반적인 확인 순서를 정리한 안내입니다. 개별 모델을 직접 시험하거나 고장을 진단한 결과가 아니며, 작업 전 해당 모델의 설명서와 서비스센터 안내를 확인하세요.'
+        : post.category === 'digital' || /추천|비교|vs|고르는|구매|가성비/i.test(post.title)
+          ? '제조사 공개 사양과 판매처 정보를 바탕으로 고르는 기준을 정리한 안내입니다. 개별 모델을 직접 시험한 결과가 아니며, 가격·구성은 구매 전 판매처에서 다시 확인하세요.'
+          : '일반적인 확인 순서를 정리한 안내입니다. 개별 모델을 직접 시험하거나 고장을 진단한 결과가 아니며, 작업 전 해당 모델의 설명서와 서비스센터 안내를 확인하세요.'
     }</p>
   </div>
   ${bodyHtml}
@@ -698,7 +723,7 @@ export function renderPost(post, related = [], figure = '', faqList = [], option
   ${byline(iso, modIso)}
   <style>${PV_CSS}</style>${pvNav(options.prev, options.next)}${pvPopular(options.popular)}
   ${rel}
-  <script>(function(){var vb=document.querySelector('[data-pd-video]'),hero=document.querySelector('[data-pd-hero]');if(vb&&hero)vb.addEventListener('click',function(e){if(vb.dataset.played){vb.removeAttribute('target');return}e.preventDefault();vb.dataset.played='1';var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+vb.dataset.pdVideo+'?autoplay=1&rel=0&playsinline=1';f.title=vb.title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;hero.innerHTML='';hero.classList.add('playing');hero.appendChild(f);vb.href=vb.dataset.pdPicks;vb.textContent='추천제품 목록 보기 ↓';var c=document.querySelector('[data-pd-vcap]');if(c)c.hidden=false;if(hero.getBoundingClientRect().top<0)hero.scrollIntoView({behavior:'smooth',block:'start'})});var msg=document.querySelector('[data-pd-msg]');var share=document.querySelector('[data-pd-share]');if(share)share.addEventListener('click',function(){var data={title:document.title,url:location.href};if(navigator.share){navigator.share(data).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(function(){msg.textContent='링크를 복사했습니다.'}).catch(function(){msg.textContent='주소창의 링크를 복사해 공유하세요.'})}else{msg.textContent='주소창의 링크를 복사해 공유하세요.'}});var bm=document.querySelector('[data-pd-bookmark]');if(bm){var key='pd-bookmark:'+location.pathname;try{bm.setAttribute('aria-pressed',localStorage.getItem(key)?'true':'false')}catch(e){}bm.addEventListener('click',function(){var on=bm.getAttribute('aria-pressed')!=='true';bm.setAttribute('aria-pressed',String(on));try{on?localStorage.setItem(key,'1'):localStorage.removeItem(key)}catch(e){}msg.textContent=on?'이 브라우저에 북마크했습니다.':'북마크를 해제했습니다.'})}})()</script>
+  <script>(function(){var msg=document.querySelector('[data-pd-msg]');function say(t){if(msg){msg.textContent='';setTimeout(function(){msg.textContent=t},30)}}var jb=document.querySelector('[data-pd-jump]');if(jb)jb.addEventListener('click',function(e){var t=document.querySelector(jb.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'',jb.getAttribute('href'))}});var vb=document.querySelector('[data-pd-video]'),hero=document.querySelector('[data-pd-hero]');if(vb&&hero)vb.addEventListener('click',function(){if(vb.dataset.played)return;vb.dataset.played='1';var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+vb.dataset.pdVideo+'?autoplay=1&rel=0&playsinline=1';f.title=vb.title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;hero.innerHTML='';hero.classList.add('playing');hero.parentNode.classList.add('vid-on');hero.appendChild(f);vb.hidden=true;hero.scrollIntoView({behavior:'smooth',block:'center'})});var share=document.querySelector('[data-pd-share]');if(share)share.addEventListener('click',function(){var data={title:document.title,url:location.href};var mobile=matchMedia('(pointer:coarse)').matches;if(mobile&&navigator.share){navigator.share(data).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(function(){say('링크를 복사했습니다. 붙여넣어 공유하세요.')}).catch(function(){say('주소창의 링크를 복사해 공유하세요.')})}else{say('주소창의 링크를 복사해 공유하세요.')}});var bm=document.querySelector('[data-pd-bookmark]');if(bm){var key='pd-bookmark:'+location.pathname;try{bm.setAttribute('aria-pressed',localStorage.getItem(key)?'true':'false')}catch(e){}bm.addEventListener('click',function(){var on=bm.getAttribute('aria-pressed')!=='true';bm.setAttribute('aria-pressed',String(on));try{on?localStorage.setItem(key,'1'):localStorage.removeItem(key)}catch(e){}say(on?'이 브라우저에 북마크했습니다.':'북마크를 해제했습니다.')})}})()</script>
 </div></main>` +
     `<script type="application/ld+json">${JSON.stringify(ld)}</script>` +
     footer()
