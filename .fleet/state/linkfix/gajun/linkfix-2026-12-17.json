@@ -1,0 +1,57 @@
+{
+  "site": "gajun",
+  "label": "가전비교연구소",
+  "domain": "gajun.kr",
+  "repo": "playskang-svg/gajun-onesearch",
+  "scannedAt": "2026-12-17T03:33:08.102Z",
+  "pagesCrawled": 200,
+  "sitemapUrls": 533,
+  "externalChecked": 264,
+  "summary": {
+    "medium": 1,
+    "low": 2
+  },
+  "occurrences": 3,
+  "findings": [
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://gajun.kr/compare",
+      "href": "https://eep.energy.or.kr/certification/certi_intro.aspx",
+      "status": 404,
+      "refs": 1,
+      "text": "한국에너지공단 효율등급 제품검색",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "low",
+      "kind": "title-too-long",
+      "page": "https://gajun.kr/guide/rtx-5070-vs-rx-9070-xt",
+      "title": "RTX 5070 vs RX 9070 XT, 어떤 걸 살까? 메모리 12GB·16GB와 파워 650W·750W 차이로 고르는 법 | 가전비교연구소",
+      "length": 80
+    },
+    {
+      "severity": "low",
+      "kind": "title-too-long",
+      "page": "https://gajun.kr/guide/rtx-5060-vs-5060-ti",
+      "title": "RTX 5060 vs 5060 Ti, 차이가 얼마나 날까? 8GB·16GB 선택과 파워 550W·600W 기준 | 가전비교연구소",
+      "length": 71
+    }
+  ],
+  "detail": {},
+  "autoFixable": [
+    "dead-anchor",
+    "empty-href",
+    "javascript-void",
+    "placeholder-url",
+    "http-to-https",
+    "double-slash"
+  ],
+  "reportOnly": [
+    "dead-external-link",
+    "external-unreachable",
+    "orphan-page",
+    "redirect-chain",
+    "noindex"
+  ]
+}
