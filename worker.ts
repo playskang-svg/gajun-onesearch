@@ -93,6 +93,14 @@ export default {
       '/editorial': '/guide/editorial/',
       '/disclosure': '/guide/disclosure/',
       '/sitemap_index.xml': '/sitemap.xml',
+      // 2026-12-20 서치콘솔 노출 주소 중 사라진 7개 연결
+      '/guide/no-drill-wall-mount': '/guide/category/tv/',
+      '/category/power-consumption': '/guide/electricity-cost/',
+      '/guide/washer-drum-vs-top': '/category/washing-machine',
+      '/brand': '/category/',
+      '/category/kitchen-appliance': '/guide/category/kitchen/',
+      '/guide/ice-maker-guide': '/guide/ice-maker-electricity-cost/',
+      '/guide/air-purifier-filter': '/guide/air-purifier-compatible-filter-guide/',
     };
     const shortKey = url.pathname.length > 1 ? url.pathname.replace(/\/+$/, '') : url.pathname;
     if (SHORT_PATHS[shortKey] && (request.method === 'GET' || request.method === 'HEAD')) {
