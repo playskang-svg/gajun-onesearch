@@ -4,155 +4,453 @@
   "domain": "gajun.kr",
   "repo": "playskang-svg/gajun-onesearch",
   "type": "affiliate",
-  "createdAt": "2026-12-19T23:13:10.792Z",
-  "createdBy": "actions/50552027785",
+  "createdAt": "2026-12-20T23:43:26.125Z",
+  "createdBy": "actions/50695995126",
   "networks": [
     "쿠팡파트너스(가전)"
   ],
   "disclosure": "이 글에는 제휴 링크가 포함되어 있으며, 구매 시 일정액의 수수료를 받을 수 있습니다.",
   "coupangEnabled": true,
   "slice": {
-    "day": 2,
+    "day": 3,
     "of": 7,
-    "files": 11
+    "files": 13
   },
   "existingLinks": [
     {
-      "file": "content/posts-cleaner.mjs",
+      "file": "content/posts-dec10.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/a/inlweGwAOy"
+      "url": "https://link.coupang.com/a/jm6H6hsWU8"
     },
     {
-      "file": "content/posts-cleaner.mjs",
+      "file": "content/posts-dec10.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/a/inlvZCTsHd"
+      "url": "https://link.coupang.com/a/jm6H6hsWU8"
     },
     {
-      "file": "content/posts-cleaner.mjs",
+      "file": "content/posts-dec10.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/a/jm6bOFZIGG"
+      "url": "https://link.coupang.com/a/inlo5aekzk"
     },
     {
-      "file": "content/posts-cleaner.mjs",
+      "file": "content/posts-dec10.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/a/inlnaZIVoa"
+      "url": "https://link.coupang.com/a/jm6eOXySaa"
     },
     {
-      "file": "content/posts-cleaner.mjs",
+      "file": "content/posts-dec10.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/a/inlmVV69rU"
+      "url": "https://link.coupang.com/a/jm6eOXySaa"
     },
     {
-      "file": "content/posts-cleaner.mjs",
+      "file": "content/posts-dec10.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/a/inlmHT7GUe"
+      "url": "https://link.coupang.com/a/inlukOYMUu"
     },
     {
-      "file": "content/posts-cleaner.mjs",
+      "file": "content/posts-dec14-b.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/a/inlvZCTsHd"
+      "url": "https://link.coupang.com/a/${code}"
     },
     {
-      "file": "content/posts-cleaner.mjs",
+      "file": "content/posts-fridge.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/a/inlnaZIVoa"
+      "url": "https://link.coupang.com/a/jr0bcrpueH"
     },
     {
-      "file": "content/posts-cleaner.mjs",
+      "file": "content/posts-fridge.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/a/inlnaZIVoa"
+      "url": "https://link.coupang.com/a/jr0cujEaU8"
     },
     {
-      "file": "content/posts-cleaner.mjs",
+      "file": "content/posts-fridge.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/a/inlmVV69rU"
+      "url": "https://link.coupang.com/a/jr0bcrpueH"
     },
     {
-      "file": "content/posts-cleaner.mjs",
+      "file": "content/posts-fridge.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/a/jr0wTKi5vM"
+      "url": "https://link.coupang.com/a/jr0cujEaU8"
     },
     {
-      "file": "content/posts-cleaner.mjs",
+      "file": "content/posts-fridge.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/a/jr0yi7ET36"
+      "url": "https://link.coupang.com/a/jr0bcrpueH"
     },
     {
-      "file": "content/posts-cleaner.mjs",
+      "file": "content/posts-fridge.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/a/inlmHT7GUe"
+      "url": "https://link.coupang.com/a/inlrGmZiG4"
     },
     {
-      "file": "content/posts-cleaner.mjs",
+      "file": "content/posts-fridge.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/a/inlnaZIVoa"
+      "url": "https://link.coupang.com/a/jr0ePmfhka"
     },
     {
-      "file": "content/posts-dec02-c.mjs",
+      "file": "content/posts-fridge.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/a/inltRl5mDc"
+      "url": "https://link.coupang.com/a/jr0fXm7Aw8"
     },
     {
-      "file": "content/posts-dec02-c.mjs",
+      "file": "content/posts-fridge.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/a/inltRl5mDc"
+      "url": "https://link.coupang.com/a/jr0cujEaU8"
     },
     {
-      "file": "content/posts-dec02-c.mjs",
+      "file": "content/posts-fridge.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/a/inlwHKHPEa"
+      "url": "https://link.coupang.com/a/jr0fXm7Aw8"
     },
     {
-      "file": "content/posts-dec02-c.mjs",
+      "file": "content/posts-fridge.mjs",
       "network": "coupang",
       "label": "쿠팡파트너스",
-      "url": "https://link.coupang.com/a/inlwHKHPEa"
+      "url": "https://link.coupang.com/a/jr0ePmfhka"
+    },
+    {
+      "file": "content/posts-fridge.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jr0fXm7Aw8"
+    },
+    {
+      "file": "content/posts-fridge.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jr0fXm7Aw8"
+    },
+    {
+      "file": "content/posts-fridge.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jr0cujEaU8"
+    },
+    {
+      "file": "content/posts-fridge.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jm6gWd1uxw"
+    },
+    {
+      "file": "content/posts-fridge.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jr0cujEaU8"
+    },
+    {
+      "file": "content/posts-heating.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jm6mZvTmEe"
+    },
+    {
+      "file": "content/posts-heating.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jm6mZvTmEe"
+    },
+    {
+      "file": "content/posts-heating.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/inlpiRxeSq"
+    },
+    {
+      "file": "content/posts-heating.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jm6k4zobwi"
+    },
+    {
+      "file": "content/posts-heating.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/inlpiRxeSq"
+    },
+    {
+      "file": "content/posts-heating.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/inlnSQMXFk"
+    },
+    {
+      "file": "content/posts-heating.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/inlnEip9ae"
+    },
+    {
+      "file": "content/posts-heating.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/inlukOYMUu"
+    },
+    {
+      "file": "content/posts-heating.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/inlt6gI7Ge"
+    },
+    {
+      "file": "content/posts-heating.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jr0zAcJsOa"
+    },
+    {
+      "file": "content/posts-heating.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/inli9jd9tA"
+    },
+    {
+      "file": "content/posts-heating.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jm6eOXySaa"
+    },
+    {
+      "file": "content/posts-heating.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jm6eOXySaa"
+    },
+    {
+      "file": "content/posts-heating.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jrZ7ccwsrQ"
+    },
+    {
+      "file": "content/posts-nov15.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/inlnpoP7RY"
+    },
+    {
+      "file": "content/posts-nov15.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/inlnEip9ae"
+    },
+    {
+      "file": "content/posts-nov15.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/inlmebDpBs"
+    },
+    {
+      "file": "content/posts-nov15.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/inllZkNAv6"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jrZ7ccwsrQ"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jrZ4y45ZuK"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jrZ7ccwsrQ"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jrZ1BOTzvo"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jrZ7ccwsrQ"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/inllhjkmaW"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jrZ7ccwsrQ"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jrZ4y45ZuK"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jrZ7ccwsrQ"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jrZ1BOTzvo"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/inllhjkmaW"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/inllvRuhvE"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jrZ4y45ZuK"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jrZ1BOTzvo"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/inllvRuhvE"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/inllhjkmaW"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jm6hUZTp1M"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jm6hUZTp1M"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/inlwWvl6HI"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jrZ5MOmwJo"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jrZ3ks93yC"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jrZ1BOTzvo"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jrZ3ks93yC"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jm6hUZTp1M"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/jm6hUZTp1M"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/inllvRuhvE"
+    },
+    {
+      "file": "content/posts-washer.mjs",
+      "network": "coupang",
+      "label": "쿠팡파트너스",
+      "url": "https://link.coupang.com/a/inllhjkmaW"
     }
   ],
   "productIds": [],
   "barePages": [
-    "content/faqs-dec02-c.mjs",
-    "content/faqs-dec11-e.mjs",
-    "content/faqs-dec14.mjs",
-    "content/faqs-dec16-kw-d.mjs",
-    "content/posts-cleaner.mjs",
-    "content/posts-dec02-c.mjs",
-    "content/posts-dec11-e.mjs",
-    "content/posts-dec15.mjs",
-    "content/posts-dec16-kw-d.mjs",
-    "content/posts-dec17-info-b.mjs",
-    "content/site.mjs"
+    "content/faqs-dec11-g.mjs",
+    "content/faqs-dec14-b.mjs",
+    "content/faqs-dec16-kw-f.mjs",
+    "content/faqs-dec16.mjs",
+    "content/post-photos.mjs",
+    "content/posts-dec10.mjs",
+    "content/posts-dec11-g.mjs",
+    "content/posts-dec14-b.mjs",
+    "content/posts-dec16-kw-f.mjs",
+    "content/posts-fridge.mjs",
+    "content/posts-heating.mjs",
+    "content/posts-nov15.mjs",
+    "content/posts-washer.mjs"
   ],
   "newKeywords": [
     {
-      "keyword": "SMARTTV",
-      "volume": 1390
-    },
-    {
-      "keyword": "55INCHTV",
-      "volume": 1360
-    },
-    {
       "keyword": "에어컨2IN1",
+      "volume": 1500
+    },
+    {
+      "keyword": "에어컨청소업체",
       "volume": 1490
     }
   ],
-  "instructions": "# 제휴링크 갱신 — 가전비교연구소\n\n너는 맥에서 무인으로 돌고 있다. 사람에게 물어볼 수 없다.\n\n## 규칙\n\n1. **제휴 URL을 지어내지 않는다.** 새 링크가 필요하면 반드시 아래 명령으로 실제 링크를 받아온다:\n   ```\n   node /home/runner/work/gajun-onesearch/gajun-onesearch/_agents/agents/linkmgr/scripts/linkmgr.mjs collect --site gajun --kw \"<키워드>\" --coupang\n   ```\n2. 가격·재고를 본문에 단정해 쓰지 않는다. \"현재 39,900원\" 같은 문장은 다음 주에 거짓이 된다.\n   가격대나 조건으로 쓴다 — \"3만 원대\", \"로켓배송 여부는 링크에서 확인\".\n3. 제휴링크를 넣은 글에는 고지 문구가 반드시 있어야 한다:\n   > 이 글에는 제휴 링크가 포함되어 있으며, 구매 시 일정액의 수수료를 받을 수 있습니다.\n4. **한 글에 제휴링크는 최대 4개.** 이미 그만큼 있으면 추가하지 말고 교체만 한다.\n   링크 하나당 본문 700자 이상이어야 한다 — 짧은 글에 여러 개 넣지 않는다.\n5. 글의 흐름과 무관한 자리에 링크를 끼워 넣지 않는다. 독자가 그 상품을 필요로 하는 문단에만 넣는다.\n   링크가 촘촘하면 독자는 광고글로 읽고 되돌아간다.\n6. 커밋하지 않는다. 배포하지 않는다.\n\n## 1. 제휴링크가 없는 글 (11건)\n\n아래 글에는 제휴링크가 하나도 없다. 글 주제에 **자연스럽게 맞는 것만** 붙인다.\n맞는 상품이 없으면 붙이지 않는다 — 억지로 넣은 링크는 이탈률만 올린다.\n\n- `content/faqs-dec02-c.mjs`\n- `content/faqs-dec11-e.mjs`\n- `content/faqs-dec14.mjs`\n- `content/faqs-dec16-kw-d.mjs`\n- `content/posts-cleaner.mjs`\n- `content/posts-dec02-c.mjs`\n- `content/posts-dec11-e.mjs`\n- `content/posts-dec15.mjs`\n- `content/posts-dec16-kw-d.mjs`\n- `content/posts-dec17-info-b.mjs`\n- `content/site.mjs`\n\n## 2. 이미 붙어 있는 제휴링크 (18건 — 쿠팡파트너스 18건)\n\n아래 링크가 걸린 문단을 확인한다. **품절·단종된 상품을 가리키는 문장**이 있으면\nlinkmgr 로 대체 상품을 받아 교체한다. 대체할 것이 없으면 그 링크와 상품 설명을 걷어낸다.\n\n가격·재고를 단정한 문장(\"현재 O원\", \"품절 임박\", \"단 O개 남음\")은 전부 조건 표현으로 바꾼다.\n\n- `content/posts-cleaner.mjs` — 쿠팡파트너스\n- `content/posts-cleaner.mjs` — 쿠팡파트너스\n- `content/posts-cleaner.mjs` — 쿠팡파트너스\n- `content/posts-cleaner.mjs` — 쿠팡파트너스\n- `content/posts-cleaner.mjs` — 쿠팡파트너스\n- `content/posts-cleaner.mjs` — 쿠팡파트너스\n- `content/posts-cleaner.mjs` — 쿠팡파트너스\n- `content/posts-cleaner.mjs` — 쿠팡파트너스\n- `content/posts-cleaner.mjs` — 쿠팡파트너스\n- `content/posts-cleaner.mjs` — 쿠팡파트너스\n- `content/posts-cleaner.mjs` — 쿠팡파트너스\n- `content/posts-cleaner.mjs` — 쿠팡파트너스\n- `content/posts-cleaner.mjs` — 쿠팡파트너스\n- `content/posts-cleaner.mjs` — 쿠팡파트너스\n- `content/posts-dec02-c.mjs` — 쿠팡파트너스\n- `content/posts-dec02-c.mjs` — 쿠팡파트너스\n- `content/posts-dec02-c.mjs` — 쿠팡파트너스\n- `content/posts-dec02-c.mjs` — 쿠팡파트너스\n\n## 3. 새로 발굴된 키워드 (3건)\n\ngoldkey 가 새로 찾은 키워드다. 이 주제를 다루는 **기존 글이 이미 있다면**\n그 글에 해당 키워드용 제휴링크가 붙어 있는지 보고, 없으면 붙인다.\n기존 글이 없으면 아무것도 하지 않는다 — 새 글은 postgen 몫이다.\n\n- SMARTTV (월 1390)\n- 55INCHTV (월 1360)\n- 에어컨2IN1 (월 1490)\n\n---\n\n끝나면 `git diff --stat` 으로 무엇을 바꿨는지 출력한다."
+  "instructions": "# 제휴링크 갱신 — 가전비교연구소\n\n너는 맥에서 무인으로 돌고 있다. 사람에게 물어볼 수 없다.\n\n## 규칙\n\n1. **제휴 URL을 지어내지 않는다.** 새 링크가 필요하면 반드시 아래 명령으로 실제 링크를 받아온다:\n   ```\n   node /home/runner/work/gajun-onesearch/gajun-onesearch/_agents/agents/linkmgr/scripts/linkmgr.mjs collect --site gajun --kw \"<키워드>\" --coupang\n   ```\n2. 가격·재고를 본문에 단정해 쓰지 않는다. \"현재 39,900원\" 같은 문장은 다음 주에 거짓이 된다.\n   가격대나 조건으로 쓴다 — \"3만 원대\", \"로켓배송 여부는 링크에서 확인\".\n3. 제휴링크를 넣은 글에는 고지 문구가 반드시 있어야 한다:\n   > 이 글에는 제휴 링크가 포함되어 있으며, 구매 시 일정액의 수수료를 받을 수 있습니다.\n4. **한 글에 제휴링크는 최대 4개.** 이미 그만큼 있으면 추가하지 말고 교체만 한다.\n   링크 하나당 본문 700자 이상이어야 한다 — 짧은 글에 여러 개 넣지 않는다.\n5. 글의 흐름과 무관한 자리에 링크를 끼워 넣지 않는다. 독자가 그 상품을 필요로 하는 문단에만 넣는다.\n   링크가 촘촘하면 독자는 광고글로 읽고 되돌아간다.\n6. 커밋하지 않는다. 배포하지 않는다.\n\n## 1. 제휴링크가 없는 글 (13건)\n\n아래 글에는 제휴링크가 하나도 없다. 글 주제에 **자연스럽게 맞는 것만** 붙인다.\n맞는 상품이 없으면 붙이지 않는다 — 억지로 넣은 링크는 이탈률만 올린다.\n\n- `content/faqs-dec11-g.mjs`\n- `content/faqs-dec14-b.mjs`\n- `content/faqs-dec16-kw-f.mjs`\n- `content/faqs-dec16.mjs`\n- `content/post-photos.mjs`\n- `content/posts-dec10.mjs`\n- `content/posts-dec11-g.mjs`\n- `content/posts-dec14-b.mjs`\n- `content/posts-dec16-kw-f.mjs`\n- `content/posts-fridge.mjs`\n- `content/posts-heating.mjs`\n- `content/posts-nov15.mjs`\n- `content/posts-washer.mjs`\n\n## 2. 이미 붙어 있는 제휴링크 (68건 — 쿠팡파트너스 68건)\n\n아래 링크가 걸린 문단을 확인한다. **품절·단종된 상품을 가리키는 문장**이 있으면\nlinkmgr 로 대체 상품을 받아 교체한다. 대체할 것이 없으면 그 링크와 상품 설명을 걷어낸다.\n\n가격·재고를 단정한 문장(\"현재 O원\", \"품절 임박\", \"단 O개 남음\")은 전부 조건 표현으로 바꾼다.\n\n- `content/posts-dec10.mjs` — 쿠팡파트너스\n- `content/posts-dec10.mjs` — 쿠팡파트너스\n- `content/posts-dec10.mjs` — 쿠팡파트너스\n- `content/posts-dec10.mjs` — 쿠팡파트너스\n- `content/posts-dec10.mjs` — 쿠팡파트너스\n- `content/posts-dec10.mjs` — 쿠팡파트너스\n- `content/posts-dec14-b.mjs` — 쿠팡파트너스\n- `content/posts-fridge.mjs` — 쿠팡파트너스\n- `content/posts-fridge.mjs` — 쿠팡파트너스\n- `content/posts-fridge.mjs` — 쿠팡파트너스\n- `content/posts-fridge.mjs` — 쿠팡파트너스\n- `content/posts-fridge.mjs` — 쿠팡파트너스\n- `content/posts-fridge.mjs` — 쿠팡파트너스\n- `content/posts-fridge.mjs` — 쿠팡파트너스\n- `content/posts-fridge.mjs` — 쿠팡파트너스\n- `content/posts-fridge.mjs` — 쿠팡파트너스\n- `content/posts-fridge.mjs` — 쿠팡파트너스\n- `content/posts-fridge.mjs` — 쿠팡파트너스\n- `content/posts-fridge.mjs` — 쿠팡파트너스\n- `content/posts-fridge.mjs` — 쿠팡파트너스\n- `content/posts-fridge.mjs` — 쿠팡파트너스\n- `content/posts-fridge.mjs` — 쿠팡파트너스\n- `content/posts-fridge.mjs` — 쿠팡파트너스\n- `content/posts-heating.mjs` — 쿠팡파트너스\n- `content/posts-heating.mjs` — 쿠팡파트너스\n- `content/posts-heating.mjs` — 쿠팡파트너스\n- `content/posts-heating.mjs` — 쿠팡파트너스\n- `content/posts-heating.mjs` — 쿠팡파트너스\n- `content/posts-heating.mjs` — 쿠팡파트너스\n- `content/posts-heating.mjs` — 쿠팡파트너스\n- `content/posts-heating.mjs` — 쿠팡파트너스\n- `content/posts-heating.mjs` — 쿠팡파트너스\n- `content/posts-heating.mjs` — 쿠팡파트너스\n- `content/posts-heating.mjs` — 쿠팡파트너스\n- `content/posts-heating.mjs` — 쿠팡파트너스\n- `content/posts-heating.mjs` — 쿠팡파트너스\n- `content/posts-heating.mjs` — 쿠팡파트너스\n- `content/posts-nov15.mjs` — 쿠팡파트너스\n- `content/posts-nov15.mjs` — 쿠팡파트너스\n- `content/posts-nov15.mjs` — 쿠팡파트너스\n- … 외 28건\n\n## 3. 새로 발굴된 키워드 (2건)\n\ngoldkey 가 새로 찾은 키워드다. 이 주제를 다루는 **기존 글이 이미 있다면**\n그 글에 해당 키워드용 제휴링크가 붙어 있는지 보고, 없으면 붙인다.\n기존 글이 없으면 아무것도 하지 않는다 — 새 글은 postgen 몫이다.\n\n- 에어컨2IN1 (월 1500)\n- 에어컨청소업체 (월 1490)\n\n---\n\n끝나면 `git diff --stat` 으로 무엇을 바꿨는지 출력한다."
 }
