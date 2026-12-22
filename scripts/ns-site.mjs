@@ -353,11 +353,30 @@ ${others.length ? `<section class="hsec">${secH(`같이 비교한 ${pname(c)}`, 
 ${howtoProduct(p, c)}
 ${guides.length ? `<section class="hsec">${secH('관련 구매가이드', `/category/${c.id}/guide/`)}<div class="glist">${guides.map((g) => postCard(g, kindOf(g) === 'buy' ? '구매가이드' : '가전백과')).join('')}</div></section>` : ''}
 </div>`;
+    const hasVerifiedPrice = p.verifiedAt === PRICE_VERIFIED_AT && Number.isFinite(p.salePrice) && p.salePrice > 0;
+    const productLd = hasVerifiedPrice
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'Product',
+          name: p.name,
+          brand: { '@type': 'Brand', name: p.brand },
+          model: p.model,
+          image: img(p),
+          category: c.name,
+          offers: {
+            '@type': 'Offer',
+            price: p.salePrice,
+            priceCurrency: 'KRW',
+            availability: 'https://schema.org/InStock',
+            url: `${SITE.domain}/product/${p.slug}/`,
+          },
+        }
+      : undefined;
     write(`product/${p.slug}/index.html`, page({
       title: `${p.name} 후기·장단점, 만족도 ${sc}점 | ${SITE.name}`,
       description: `${p.brand} ${KW(c).head} ${p.model} 후기 ${fmt(p.reviewCount)}개 분석: 만족도 ${sc}점, 판매량 ${p.rank}위. 장단점, 주요 스펙, 이런 분께 맞는지와 구매자 원문 후기.`,
       canonical: `${SITE.domain}/product/${p.slug}/`, tab: 'store', body, image: img(p),
-      ld: { '@context': 'https://schema.org', '@type': 'Product', name: p.name, brand: { '@type': 'Brand', name: p.brand }, model: p.model, image: img(p), category: c.name },
+      ld: productLd,
     }));
     urls.push({ loc: `${SITE.domain}/product/${p.slug}/`, pri: '0.7', freq: 'monthly' });
   }
