@@ -31,6 +31,7 @@ import { faqsDec22 } from './faqs-dec22.mjs';
 import { faqsDec24 } from './faqs-dec24.mjs';
 import { faqsDec24Evening } from './faqs-dec24-evening.mjs';
 import { faqsDec25Morning } from './faqs-dec25-morning.mjs';
+import { faqsDec25Midday } from './faqs-dec25-midday.mjs';
 
 // slug → 자주 묻는 질문. 검색에서 실제로 붙는 질의를 다루고,
 // 본문에서 못 다룬 실질 정보를 담는다. FAQPage 구조화 데이터로도 쓰인다.
@@ -1104,4 +1105,4 @@ export const faqs = {
   ],
 };
 
-Object.assign(faqs, faqsDec02A, faqsDec02B, faqsDec02C, faqsDec05, faqsDec10, faqsDec11A, faqsDec11B, faqsDec11C, faqsDec11D, faqsDec11E, faqsDec11F, faqsDec11G, faqsDec11H, faqsDec14, faqsDec14b, faqsDec14B, faqsDec15, faqsDec15b, faqsDec16, faqsDec16KwA, faqsDec16KwB, faqsDec16KwC, faqsDec16KwD, faqsDec16KwE, faqsDec16KwF, faqsDec16KwG, faqsDec16KwH, faqsDec16Weather, faqsDec17, faqsDec22, faqsDec24, faqsDec24Evening, faqsDec25Morning);
+Object.assign(faqs, faqsDec02A, faqsDec02B, faqsDec02C, faqsDec05, faqsDec10, faqsDec11A, faqsDec11B, faqsDec11C, faqsDec11D, faqsDec11E, faqsDec11F, faqsDec11G, faqsDec11H, faqsDec14, faqsDec14b, faqsDec14B, faqsDec15, faqsDec15b, faqsDec16, faqsDec16KwA, faqsDec16KwB, faqsDec16KwC, faqsDec16KwD, faqsDec16KwE, faqsDec16KwF, faqsDec16KwG, faqsDec16KwH, faqsDec16Weather, faqsDec17, faqsDec22, faqsDec24, faqsDec24Evening, faqsDec25Morning, faqsDec25Midday);
