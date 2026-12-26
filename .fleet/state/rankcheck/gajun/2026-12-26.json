@@ -1,7 +1,7 @@
 {
   "site": "gajun",
   "domain": "gajun.kr",
-  "checkedAt": "2026-12-26T00:13:08.166Z",
+  "checkedAt": "2026-12-26T23:45:56.945Z",
   "engine": "naver",
   "results": [
     {
@@ -22,11 +22,7 @@
     },
     {
       "keyword": "제습기",
-      "hit": true,
-      "rank": null,
-      "block": "본문언급(링크아님)",
-      "title": null,
-      "urls": []
+      "hit": false
     },
     {
       "keyword": "가습기",
